@@ -1,0 +1,59 @@
+# Deliberately invalid content, used by loader.test.js to prove loadBank
+# reports EVERY problem in one pass rather than stopping at the first.
+#
+# Planted faults:
+#   english-bad  -- `domain` does not resolve, and `job_task` belongs to a
+#                   different section than the one declared.
+#   reading-bad  -- one option is missing its rationale, and one knowledge tag
+#                   is a subtopic with no accompanying top-level area.
+questions:
+  - id: english-bad
+    type: multiple_choice
+    domain: not-a-real-section
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, commas]
+    difficulty: 1
+    stem: |
+      The committee announced its decision on Tuesday, however the vote itself
+      remained sealed until Friday.
+
+      Which choice best corrects the underlined portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "Tuesday; however, the vote"
+        correct: true
+        rationale: "Two independent clauses joined by a conjunctive adverb need a semicolon before it and a comma after."
+      - text: "Tuesday, however the vote"
+        correct: false
+        rationale: "This is a comma splice -- a comma alone cannot join two independent clauses."
+      - text: "Tuesday however, the vote"
+        correct: false
+        rationale: "Dropping the first mark leaves the clauses fused and misplaces the pause."
+      - text: "Tuesday: however, the vote"
+        correct: false
+        rationale: "A colon introduces an explanation or list, not a contrast between two full clauses."
+
+  - id: reading-bad
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [vocabulary-in-context]
+    difficulty: 1
+    stem: |
+      "The old bridge had grown temperamental in its final decade, groaning
+       under trucks it had once carried without complaint."
+
+      As used in the passage, "temperamental" most nearly means:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "unpredictable"
+        correct: true
+        rationale: "The bridge now groans under loads it once bore easily, so its behavior has become inconsistent."
+      - text: "artistic"
+        correct: false
+      - text: "irritable"
+        correct: false
+        rationale: "This is the common human sense of the word, not how it applies to a structure."
+      - text: "ancient"
+        correct: false
+        rationale: "Age is established separately by 'old' and 'final decade'; the word describes behavior, not age."

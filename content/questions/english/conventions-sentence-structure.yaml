@@ -1,0 +1,665 @@
+# English -- Conventions of Standard English: sentence structure.
+#
+# Fragments, run-ons, misplaced modifiers, parallelism, and the logic of
+# coordination versus subordination. The recurring test-taker trap here is
+# that the WRONG answer is very often the one that sounds most like speech.
+
+questions:
+  - id: eng-055
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, fragments]
+    difficulty: 1
+    stem: |
+      The restoration took four years. [Because the original blueprints had
+      been lost in a fire.]
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "years, because the original blueprints had been lost in a fire."
+        correct: true
+        rationale: >
+          Attaching the dependent clause to the independent clause it explains
+          turns a fragment into a complete sentence.
+      - text: "Because the original blueprints had been lost in a fire. (no change)"
+        correct: false
+        rationale: >
+          A clause opening with "Because" is dependent; standing alone with a
+          period it is a fragment.
+      - text: "years; because the original blueprints had been lost in a fire."
+        correct: false
+        rationale: >
+          A semicolon requires an independent clause on both sides, and the
+          "Because" clause is not one.
+      - text: "years. Because of the original blueprints, lost in a fire."
+        correct: false
+        rationale: >
+          Still a fragment -- it has no verb of its own -- and it now obscures
+          the causal link.
+
+  - id: eng-056
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, fragments]
+    difficulty: 2
+    stem: |
+      [The kiln reaching temperatures high enough to vitrify the glaze in a
+      single overnight firing.]
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "The kiln reaches temperatures high enough to vitrify the glaze in a single overnight firing."
+        correct: true
+        rationale: >
+          Replacing the participle "reaching" with the finite verb "reaches"
+          gives the sentence the main verb it was missing.
+      - text: "The kiln reaching temperatures high enough to vitrify the glaze in a single overnight firing. (no change)"
+        correct: false
+        rationale: >
+          "reaching" is a participle, not a finite verb, so this string of
+          words never becomes a sentence.
+      - text: "The kiln, reaching temperatures high enough to vitrify the glaze in a single overnight firing."
+        correct: false
+        rationale: >
+          Adding a comma does not supply a verb; it is still a fragment.
+      - text: "The kiln, which reaches temperatures high enough to vitrify the glaze in a single overnight firing."
+        correct: false
+        rationale: >
+          Burying the verb inside a relative clause leaves the main clause with
+          a subject and nothing else.
+
+  - id: eng-057
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, fragments]
+    difficulty: 3
+    stem: |
+      The archive accepted the donation on one condition. [That the letters
+      remain sealed for fifty years, a term the family had insisted on from
+      the beginning.]
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "condition: that the letters remain sealed for fifty years, a term the family had insisted on from the beginning."
+        correct: true
+        rationale: >
+          A colon after the complete clause introduces the condition it
+          announced, absorbing the fragment into the sentence.
+      - text: "That the letters remain sealed for fifty years, a term the family had insisted on from the beginning. (no change)"
+        correct: false
+        rationale: >
+          The length disguises it, but a "That..." clause standing alone is
+          still a fragment.
+      - text: "condition; that the letters remain sealed for fifty years, a term the family had insisted on from the beginning."
+        correct: false
+        rationale: >
+          A semicolon needs an independent clause after it, and this is not
+          one.
+      - text: "condition, the letters remaining sealed for fifty years, a term the family had insisted on from the beginning."
+        correct: false
+        rationale: >
+          This avoids the fragment but loses the "on one condition: X"
+          relationship, leaving a vague absolute phrase.
+
+  - id: eng-058
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, run-ons-and-comma-splices]
+    difficulty: 1
+    stem: |
+      The trail follows the ridge for three miles[, it] drops sharply into the
+      canyon at the old mine.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: ", then it"
+        correct: true
+        rationale: >
+          Adding a conjunctive word plus keeping the comma is not enough on its
+          own, but "then it" here reads as a coordinated continuation and the
+          comma correctly separates the two halves of the compound.
+      - text: ", it (no change)"
+        correct: false
+        rationale: >
+          Two independent clauses joined by a comma alone -- a comma splice.
+      - text: " it"
+        correct: false
+        rationale: >
+          Removing the comma produces a fused run-on, which is worse.
+      - text: ", however it"
+        correct: false
+        rationale: >
+          "however" is not a coordinating conjunction, so the splice remains --
+          and it needs a semicolon before it and a comma after.
+
+  - id: eng-059
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, run-ons-and-comma-splices]
+    difficulty: 2
+    stem: |
+      The lecture was scheduled for an hour[ the speaker finished in twenty
+      minutes.]
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: ", but the speaker finished in twenty minutes."
+        correct: true
+        rationale: >
+          A comma plus the coordinating conjunction "but" joins the clauses and
+          captures the contrast between the plan and the outcome.
+      - text: " the speaker finished in twenty minutes. (no change)"
+        correct: false
+        rationale: >
+          Two independent clauses fused with no punctuation at all.
+      - text: ", the speaker finished in twenty minutes."
+        correct: false
+        rationale: >
+          A comma alone cannot join independent clauses.
+      - text: " and the speaker finished in twenty minutes."
+        correct: false
+        rationale: >
+          A conjunction without the comma is still incorrect between two full
+          clauses, and "and" misses the contrast.
+
+  - id: eng-060
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, run-ons-and-comma-splices]
+    difficulty: 3
+    stem: |
+      The instrument had been calibrated that morning[, nevertheless, the
+      readings drifted] by nearly two degrees before noon.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "; nevertheless, the readings drifted"
+        correct: true
+        rationale: >
+          "nevertheless" is a conjunctive adverb: semicolon before it, comma
+          after, with an independent clause on each side.
+      - text: ", nevertheless, the readings drifted (no change)"
+        correct: false
+        rationale: >
+          Commas alone around a conjunctive adverb leave the two independent
+          clauses spliced.
+      - text: ", nevertheless the readings drifted"
+        correct: false
+        rationale: >
+          Same splice, now also missing the comma "nevertheless" needs after it.
+      - text: " nevertheless the readings drifted"
+        correct: false
+        rationale: >
+          No punctuation at all -- a fused run-on.
+
+  - id: eng-061
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, modifier-placement]
+    difficulty: 1
+    stem: |
+      [Circling the field for twenty minutes, the runway lights finally came
+      on for the pilot.]
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "Circling the field for twenty minutes, the pilot finally saw the runway lights come on."
+        correct: true
+        rationale: >
+          The introductory participle now modifies "the pilot", the only thing
+          in the sentence capable of circling a field.
+      - text: "Circling the field for twenty minutes, the runway lights finally came on for the pilot. (no change)"
+        correct: false
+        rationale: >
+          As written, the runway lights are doing the circling -- a dangling
+          modifier.
+      - text: "The runway lights, circling the field for twenty minutes, finally came on for the pilot."
+        correct: false
+        rationale: >
+          Moving the phrase makes the absurdity explicit rather than fixing it.
+      - text: "Circling the field for twenty minutes, finally the runway lights came on for the pilot."
+        correct: false
+        rationale: >
+          Reordering the main clause does not change what the participle
+          attaches to.
+
+  - id: eng-062
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, modifier-placement]
+    difficulty: 2
+    stem: |
+      The curator described the vase to the visitors [that had been recovered
+      from a shipwreck].
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "that had been recovered from a shipwreck (no change)"
+        correct: false
+        rationale: >
+          Placed here, the clause modifies "visitors" -- as though the visitors
+          were recovered from a shipwreck.
+      - text: "who had been recovered from a shipwreck"
+        correct: false
+        rationale: >
+          Changing the pronoun to "who" commits harder to the wrong
+          antecedent.
+      - text: "which had been recovered from a shipwreck"
+        correct: false
+        rationale: >
+          Still adjacent to "visitors"; the relative pronoun is not what is
+          broken, the position is.
+      - text: "Move the phrase: described the vase that had been recovered from a shipwreck to the visitors"
+        correct: true
+        rationale: >
+          A modifier belongs next to what it modifies, so the clause moves to
+          sit directly after "vase".
+
+  - id: eng-063
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, modifier-placement]
+    difficulty: 3
+    stem: |
+      The technician [only calibrated] the left sensor, leaving the right one
+      untouched.
+
+      Which choice most precisely conveys that the left sensor was the sole
+      thing calibrated?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "only calibrated (no change)"
+        correct: false
+        rationale: >
+          Placed before the verb, "only" limits the ACTION -- she merely
+          calibrated it rather than replacing it -- which is not the intended
+          meaning.
+      - text: "calibrated only"
+        correct: true
+        rationale: >
+          "only" modifies whatever follows it, so putting it directly before
+          "the left sensor" limits the object, matching the second clause.
+      - text: "calibrated the only"
+        correct: false
+        rationale: >
+          This asserts there is just one left sensor, a different claim
+          entirely.
+      - text: "did only calibrate"
+        correct: false
+        rationale: >
+          The emphatic auxiliary still leaves "only" modifying the verb.
+
+  - id: eng-064
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, parallel-structure]
+    difficulty: 1
+    stem: |
+      The internship involves shadowing a reporter, editing wire copy, and
+      [to attend] the morning news meeting.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "to attend (no change)"
+        correct: false
+        rationale: >
+          The first two items are gerunds; an infinitive breaks the pattern.
+      - text: "attendance at"
+        correct: false
+        rationale: >
+          A noun phrase, which still does not match two gerunds.
+      - text: "attending"
+        correct: true
+        rationale: >
+          "shadowing", "editing", "attending" -- three gerunds, one consistent
+          form.
+      - text: "attends"
+        correct: false
+        rationale: >
+          A finite verb cannot serve as the third item in a list of gerunds.
+
+  - id: eng-065
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, parallel-structure]
+    difficulty: 2
+    stem: |
+      The report praised the program not only for its cost savings [but its
+      effect on wait times as well].
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "but its effect on wait times as well (no change)"
+        correct: false
+        rationale: >
+          "not only" requires the matching "but also", and the pieces after
+          each half must be grammatically parallel.
+      - text: "but also for its effect on wait times"
+        correct: true
+        rationale: >
+          "not only FOR its cost savings but also FOR its effect" puts a
+          matching prepositional phrase on each side of the correlative.
+      - text: "but also its effect on wait times"
+        correct: false
+        rationale: >
+          The correlative pair is right, but "for" is missing, so the two sides
+          are no longer parallel.
+      - text: "and also for its effect on wait times"
+        correct: false
+        rationale: >
+          "not only" cannot be completed by "and"; the pairing is fixed.
+
+  - id: eng-066
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, parallel-structure]
+    difficulty: 3
+    stem: |
+      Reviewers noted that the novel's dialogue is sharp, its pacing brisk, and
+      [the way it ends is abrupt].
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "the way it ends is abrupt (no change)"
+        correct: false
+        rationale: >
+          The first two items are compressed noun-plus-adjective pairs; this
+          one expands into a full clause and breaks the rhythm.
+      - text: "it ends abruptly"
+        correct: false
+        rationale: >
+          Closer, but still a clause with its own subject and verb rather than
+          the noun-adjective pattern.
+      - text: "an abrupt ending"
+        correct: false
+        rationale: >
+          A bare noun phrase, missing the possessive that the other two items
+          share.
+      - text: "its ending abrupt"
+        correct: true
+        rationale: >
+          "its pacing brisk", "its ending abrupt" -- identical structure,
+          identical compression.
+
+  - id: eng-067
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, clause-relationships]
+    difficulty: 1
+    stem: |
+      [Although] the vaccine had been available for months, uptake in the
+      county remained below thirty percent.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "Although (no change)"
+        correct: true
+        rationale: >
+          The two facts are in tension -- availability should have raised
+          uptake -- so a concessive subordinator is exactly right.
+      - text: "Because"
+        correct: false
+        rationale: >
+          This asserts availability CAUSED the low uptake, reversing the logic.
+      - text: "Since"
+        correct: false
+        rationale: >
+          "Since" reads as causal here, with the same reversal.
+      - text: "When"
+        correct: false
+        rationale: >
+          A time relationship, which loses the contrast the sentence is built
+          on.
+
+  - id: eng-068
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, clause-relationships]
+    difficulty: 2
+    stem: |
+      The station kept broadcasting through the outage[, and] its transmitter
+      ran on a diesel generator for eleven hours.
+
+      Which choice most clearly expresses the relationship between the two
+      clauses?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: ", and (no change)"
+        correct: false
+        rationale: >
+          "and" merely adds; it hides that the generator is the REASON the
+          station stayed on air.
+      - text: ", but"
+        correct: false
+        rationale: >
+          There is no contrast between staying on air and having a generator.
+      - text: " because"
+        correct: true
+        rationale: >
+          Subordinating the second clause states the causal relationship the
+          two facts actually have.
+      - text: "; however,"
+        correct: false
+        rationale: >
+          "however" signals contrast, which misstates the connection.
+
+  - id: eng-069
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, clause-relationships]
+    difficulty: 3
+    stem: |
+      [The bridge was condemned in 1974, and it was demolished in 1981, and a
+      pedestrian span replaced it in 1990.]
+
+      Which revision best subordinates the less important information?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "The bridge was condemned in 1974, and it was demolished in 1981, and a pedestrian span replaced it in 1990. (no change)"
+        correct: false
+        rationale: >
+          Three coordinated clauses give all three events equal weight and read
+          as a list rather than a history.
+      - text: "The bridge was condemned in 1974; it was demolished in 1981; a pedestrian span replaced it in 1990."
+        correct: false
+        rationale: >
+          Semicolons fix the punctuation but leave the three clauses just as
+          flatly coordinated.
+      - text: "Condemned in 1974 and demolished in 1981, the bridge was replaced by a pedestrian span in 1990."
+        correct: true
+        rationale: >
+          The first two events become a participial modifier, leaving the
+          replacement as the main clause -- the sentence now has a point rather
+          than three.
+      - text: "The bridge, which was condemned in 1974, and which was demolished in 1981, and which a pedestrian span replaced in 1990."
+        correct: false
+        rationale: >
+          Subordinating ALL three leaves no main clause at all -- a fragment.
+
+  - id: eng-070
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, run-ons-and-comma-splices]
+    difficulty: 2
+    stem: |
+      Fossils from the quarry are unusually complete[, this is because] the
+      fine silt buried them quickly.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: ", this is because"
+        correct: false
+        rationale: >
+          A comma splice, and "this is because" is a wordy way of saying
+          "because".
+      - text: " because"
+        correct: true
+        rationale: >
+          Subordinating with "because" fixes the splice and states the cause in
+          one word.
+      - text: ", because of"
+        correct: false
+        rationale: >
+          "because of" takes a noun phrase, not the full clause that follows.
+      - text: "; this is because of"
+        correct: false
+        rationale: >
+          Punctuation is now legal, but the phrasing is padded and "because of"
+          cannot govern a clause.
+
+  - id: eng-071
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, modifier-placement]
+    difficulty: 2
+    stem: |
+      [Weighing barely four ounces, the researcher held the bat carefully in a
+      gloved hand.]
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "Weighing barely four ounces, the researcher held the bat carefully in a gloved hand. (no change)"
+        correct: false
+        rationale: >
+          The participle attaches to "the researcher", making the researcher
+          four ounces.
+      - text: "Weighing barely four ounces, the bat was held carefully by the researcher in a gloved hand."
+        correct: true
+        rationale: >
+          The bat is now the subject, so the introductory participle modifies
+          the right thing.
+      - text: "The researcher, weighing barely four ounces, held the bat carefully in a gloved hand."
+        correct: false
+        rationale: >
+          Same misattachment, just relocated.
+      - text: "Weighing barely four ounces, carefully the researcher held the bat in a gloved hand."
+        correct: false
+        rationale: >
+          Moving the adverb does not change what the participle modifies.
+
+  - id: eng-072
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, parallel-structure]
+    difficulty: 2
+    stem: |
+      Learning to sail demands patience more than it demands [strength].
+
+      Which choice best maintains the sentence's parallel comparison?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "strength (no change)"
+        correct: true
+        rationale: >
+          Two bare nouns, "patience" and "strength", are compared on identical
+          grammatical footing.
+      - text: "to be strong"
+        correct: false
+        rationale: >
+          An infinitive phrase compared against a noun breaks the parallel.
+      - text: "being strong"
+        correct: false
+        rationale: >
+          A gerund phrase against a noun -- same mismatch.
+      - text: "that you are strong"
+        correct: false
+        rationale: >
+          A full clause compared against a noun, the least parallel option of
+          the four.
+
+  - id: eng-073
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, fragments]
+    difficulty: 2
+    stem: |
+      The recording session ran until four in the morning. [Which explains the
+      exhausted look on every face in the group photo.]
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "Which explains the exhausted look on every face in the group photo. (no change)"
+        correct: false
+        rationale: >
+          A relative clause opening with "Which" cannot stand as its own
+          sentence.
+      - text: "morning, which explains the exhausted look on every face in the group photo."
+        correct: true
+        rationale: >
+          Attaching the relative clause to the sentence it comments on
+          eliminates the fragment.
+      - text: "morning; which explains the exhausted look on every face in the group photo."
+        correct: false
+        rationale: >
+          A semicolon still demands an independent clause after it.
+      - text: "morning. Explaining the exhausted look on every face in the group photo."
+        correct: false
+        rationale: >
+          Swapping in a participle leaves a different fragment, not a sentence.
+
+  - id: eng-074
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, clause-relationships]
+    difficulty: 3
+    stem: |
+      [Even though] the two studies used identical instruments, their results
+      diverged sharply in the third year.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "Even though (no change)"
+        correct: true
+        rationale: >
+          Identical instruments would predict similar results, so the divergence
+          is genuinely concessive -- "Even though" names that tension precisely.
+      - text: "Now that"
+        correct: false
+        rationale: >
+          A temporal-causal subordinator that asserts the shared instruments
+          brought the divergence about.
+      - text: "So that"
+        correct: false
+        rationale: >
+          "So that" expresses purpose, which is incoherent here.
+      - text: "In that"
+        correct: false
+        rationale: >
+          "In that" means "in the sense that", which turns the divergence into
+          an explanation of the shared instruments.

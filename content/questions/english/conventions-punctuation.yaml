@@ -1,0 +1,882 @@
+# English -- Conventions of Standard English: punctuation.
+#
+# Format note: the real ACT prints a passage with numbered, underlined
+# portions and offers "NO CHANGE" as choice A. This bank marks the portion
+# under test with [brackets] inside a self-contained stem instead, and spells
+# out the unchanged text rather than writing "NO CHANGE", because a question
+# drawn at random by a spaced-repetition scheduler has no surrounding passage
+# for "NO CHANGE" to refer back to.
+
+questions:
+  - id: eng-001
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, commas]
+    difficulty: 1
+    stem: |
+      The library, which opened in 1912[,] still houses the original card
+      catalog in its east reading room.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: ", (no change)"
+        correct: true
+        rationale: >
+          "which opened in 1912" is a nonessential clause, and a nonessential
+          clause needs a comma on BOTH sides. The opening comma is already
+          there, so the closing comma is required to match it.
+      - text: "(delete the comma)"
+        correct: false
+        rationale: >
+          Deleting it leaves the nonessential clause with an opening comma and
+          no closing one -- the most common comma error on the test.
+      - text: ";"
+        correct: false
+        rationale: >
+          A semicolon separates independent clauses. "still houses the original
+          card catalog" has no subject of its own, so it cannot stand alone.
+      - text: " --"
+        correct: false
+        rationale: >
+          A dash could close the interrupter only if a dash had opened it.
+          Punctuation surrounding an interrupter must match.
+
+  - id: eng-002
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, commas]
+    difficulty: 1
+    stem: |
+      By the time the storm reached the coast[ it] had already weakened to a
+      tropical depression.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: " it (no change)"
+        correct: false
+        rationale: >
+          An introductory dependent clause must be separated from the main
+          clause that follows it by a comma.
+      - text: ", it"
+        correct: true
+        rationale: >
+          "By the time the storm reached the coast" is an introductory
+          dependent clause; a comma marks where it ends and the main clause
+          begins.
+      - text: "; it"
+        correct: false
+        rationale: >
+          A semicolon joins two independent clauses. The opening clause is
+          dependent, so it cannot sit on one side of a semicolon.
+      - text: ", and it"
+        correct: false
+        rationale: >
+          "and" would make this a compound of two independent clauses, but the
+          first half is dependent -- the conjunction has nothing to coordinate.
+
+  - id: eng-003
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, commas]
+    difficulty: 2
+    stem: |
+      The chemist ordered [three, glass beakers, a magnetic stirrer and] a
+      digital scale.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "three, glass beakers, a magnetic stirrer and (no change)"
+        correct: false
+        rationale: >
+          The comma after "three" wrongly splits a number from the noun it
+          counts, and the series itself is missing its final comma.
+      - text: "three glass beakers, a magnetic stirrer and"
+        correct: false
+        rationale: >
+          This fixes the first error but still runs the last two items of the
+          series together without a comma before "and".
+      - text: "three glass beakers, a magnetic stirrer, and"
+        correct: true
+        rationale: >
+          Items in a series are separated by commas, and no comma belongs
+          between "three" and the noun it modifies.
+      - text: "three glass beakers a magnetic stirrer, and"
+        correct: false
+        rationale: >
+          Dropping the comma after "beakers" fuses the first two items into
+          one unreadable phrase.
+
+  - id: eng-004
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, commas]
+    difficulty: 2
+    stem: |
+      Every violinist [who auditioned, that morning] was asked to sight-read
+      the same unfamiliar passage.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "who auditioned, that morning (no change)"
+        correct: false
+        rationale: >
+          A single comma here separates the verb "auditioned" from the phrase
+          modifying it, for no grammatical reason.
+      - text: "who auditioned that morning"
+        correct: true
+        rationale: >
+          "who auditioned that morning" is an essential clause -- it identifies
+          WHICH violinists -- so it takes no commas at all.
+      - text: ", who auditioned that morning,"
+        correct: false
+        rationale: >
+          Commas on both sides would mark the clause as nonessential, implying
+          every violinist auditioned that morning, which changes the meaning.
+      - text: "who auditioned; that morning"
+        correct: false
+        rationale: >
+          Neither side of that semicolon is an independent clause.
+
+  - id: eng-005
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, commas]
+    difficulty: 2
+    stem: |
+      The mural was painted by Diego Ruiz[ a muralist] whose earlier work
+      covers three walls of the old train station.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: " a muralist (no change)"
+        correct: false
+        rationale: >
+          An appositive renaming "Diego Ruiz" needs to be set off from the
+          name; running it in unpunctuated leaves the sentence garbled.
+      - text: ", a muralist"
+        correct: true
+        rationale: >
+          "a muralist" is a nonessential appositive. A comma before it is
+          enough here because "whose earlier work..." continues to modify it
+          rather than resuming the main clause.
+      - text: " -- a muralist,"
+        correct: false
+        rationale: >
+          Mixing a dash on one side with a comma on the other is exactly the
+          mismatched-pair error the test looks for.
+      - text: ": a muralist"
+        correct: false
+        rationale: >
+          A colon must follow a complete independent clause. "The mural was
+          painted by Diego Ruiz" is complete, but a colon here would announce a
+          list or explanation, not rename the subject mid-sentence.
+
+  - id: eng-006
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, commas]
+    difficulty: 3
+    stem: |
+      Marisol packed the field notebooks[,] and the sample jars into the truck
+      before dawn.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: ", (no change)"
+        correct: false
+        rationale: >
+          "and the sample jars into the truck" is not an independent clause --
+          it has no subject and no verb of its own -- so no comma belongs
+          before "and".
+      - text: "(delete the comma)"
+        correct: true
+        rationale: >
+          "the field notebooks and the sample jars" is a compound direct
+          object, not two clauses. A compound object takes no comma.
+      - text: ";"
+        correct: false
+        rationale: >
+          A semicolon requires an independent clause on each side, and there is
+          only one clause in this sentence.
+      - text: " --"
+        correct: false
+        rationale: >
+          A dash would signal an interruption or an emphatic break; nothing is
+          being interrupted between the two objects of the same verb.
+
+  - id: eng-007
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, commas]
+    difficulty: 3
+    stem: |
+      Having studied glaciology for a decade[ Dr. Okafor] could read the
+      history of a valley in the shape of its walls.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: " Dr. Okafor (no change)"
+        correct: false
+        rationale: >
+          An introductory participial phrase must be followed by a comma before
+          the subject it modifies.
+      - text: ", Dr. Okafor,"
+        correct: false
+        rationale: >
+          The second comma would wrongly separate the subject from its verb
+          "could read".
+      - text: ", Dr. Okafor"
+        correct: true
+        rationale: >
+          One comma closes the introductory phrase; the subject then runs
+          straight into its verb, as it must.
+      - text: " -- Dr. Okafor"
+        correct: false
+        rationale: >
+          A single dash after an introductory phrase is not standard; the
+          convention for a leading modifier is a comma.
+
+  - id: eng-008
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, commas]
+    difficulty: 3
+    stem: |
+      The committee reviewed the proposal[, which the board had rejected twice
+      before, and] approved it unanimously.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: ", which the board had rejected twice before, and (no change)"
+        correct: true
+        rationale: >
+          The nonessential clause is correctly fenced by a pair of commas, and
+          "and approved it unanimously" completes a compound predicate that
+          needs no further punctuation.
+      - text: ", which the board had rejected twice before and"
+        correct: false
+        rationale: >
+          Dropping the closing comma leaves the nonessential clause open on one
+          end -- the pair must be complete.
+      - text: " which the board had rejected twice before, and"
+        correct: false
+        rationale: >
+          The same mismatch in the other direction: closed but never opened.
+      - text: ", which the board had rejected twice before, and,"
+        correct: false
+        rationale: >
+          The extra comma after "and" cuts the conjunction off from the verb it
+          introduces.
+
+  - id: eng-009
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, apostrophes]
+    difficulty: 1
+    stem: |
+      The two geologists compared [their] readings before filing the report.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "their (no change)"
+        correct: true
+        rationale: >
+          "their" is the possessive pronoun, which is what the readings belong
+          to the geologists requires. Possessive pronouns never take an
+          apostrophe.
+      - text: "they're"
+        correct: false
+        rationale: >
+          "they're" is the contraction of "they are" -- "compared they are
+          readings" is not a sentence.
+      - text: "there"
+        correct: false
+        rationale: >
+          "there" indicates place or serves as an expletive subject; it cannot
+          show possession.
+      - text: "their's"
+        correct: false
+        rationale: >
+          "their's" is not a word in standard English in any context.
+
+  - id: eng-010
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, apostrophes]
+    difficulty: 2
+    stem: |
+      The [students] essays were returned with detailed margin notes on every
+      page.
+
+      Which choice best corrects the bracketed portion, given that more than
+      one student wrote an essay?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "students (no change)"
+        correct: false
+        rationale: >
+          Without an apostrophe this is a plural noun, not a possessive, so the
+          essays belong to nobody.
+      - text: "student's"
+        correct: false
+        rationale: >
+          This is singular possessive -- one student -- which contradicts the
+          stated condition that several wrote essays.
+      - text: "students'"
+        correct: true
+        rationale: >
+          A plural noun already ending in -s takes only a trailing apostrophe
+          to become possessive.
+      - text: "students's"
+        correct: false
+        rationale: >
+          Adding -'s to a plural already ending in -s is not standard.
+
+  - id: eng-011
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, apostrophes]
+    difficulty: 2
+    stem: |
+      [Its] been three seasons since the observatory last recorded a
+      measurable meteor shower.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "Its (no change)"
+        correct: false
+        rationale: >
+          "Its" is possessive. "Its been three seasons" leaves the sentence
+          with no verb.
+      - text: "It's"
+        correct: true
+        rationale: >
+          "It's" is the contraction of "it has" here, which the perfect
+          construction "been three seasons" requires.
+      - text: "Its'"
+        correct: false
+        rationale: >
+          "Its'" is not a word in standard English.
+      - text: "It is"
+        correct: false
+        rationale: >
+          "It is been three seasons" is ungrammatical; the auxiliary the
+          participle "been" needs is "has", not "is".
+
+  - id: eng-012
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, apostrophes]
+    difficulty: 3
+    stem: |
+      The [childrens'] wing of the museum reopened with an exhibit on desert
+      insects.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "childrens' (no change)"
+        correct: false
+        rationale: >
+          "childrens" is not a word. "Children" is already plural, so there is
+          nothing for the trailing apostrophe to attach to.
+      - text: "children's"
+        correct: true
+        rationale: >
+          An irregular plural that does not end in -s forms the possessive the
+          same way a singular does: add -'s.
+      - text: "childrens"
+        correct: false
+        rationale: >
+          This has no apostrophe at all and so shows no possession -- and
+          "childrens" is not a word besides.
+      - text: "childs'"
+        correct: false
+        rationale: >
+          "childs" is not the plural of "child"; the irregular plural is
+          "children".
+
+  - id: eng-013
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, apostrophes]
+    difficulty: 3
+    stem: |
+      Neither the mayor nor the council members would say [whose] proposal had
+      the votes.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "whose (no change)"
+        correct: true
+        rationale: >
+          "whose" is the possessive form, and the sentence asks which person's
+          proposal has the votes.
+      - text: "who's"
+        correct: false
+        rationale: >
+          "who's" contracts "who is" or "who has" -- "who is proposal" is not
+          a sentence.
+      - text: "whos"
+        correct: false
+        rationale: >
+          Not a word in standard English.
+      - text: "whom's"
+        correct: false
+        rationale: >
+          Not a word; "whom" is an object pronoun and has no contracted
+          possessive form.
+
+  - id: eng-014
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, semicolons-and-colons]
+    difficulty: 1
+    stem: |
+      The rehearsal ran two hours past schedule[,] nobody complained.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: ", (no change)"
+        correct: false
+        rationale: >
+          This is a comma splice: two independent clauses joined by nothing
+          stronger than a comma.
+      - text: ";"
+        correct: true
+        rationale: >
+          A semicolon is the correct mark for joining two closely related
+          independent clauses with no conjunction.
+      - text: ":"
+        correct: false
+        rationale: >
+          A colon promises that what follows explains or itemizes what came
+          before. "Nobody complained" is a contrast, not an explanation.
+      - text: "(delete the punctuation)"
+        correct: false
+        rationale: >
+          Removing the mark fuses the two clauses into a run-on, which is worse
+          than the splice it replaces.
+
+  - id: eng-015
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, semicolons-and-colons]
+    difficulty: 2
+    stem: |
+      The expedition carried only what three people could portage[:] tents,
+      dried food, a stove, and a single folding saw.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: ": (no change)"
+        correct: true
+        rationale: >
+          A complete independent clause precedes the mark, and what follows is
+          the list it announces -- exactly the colon's job.
+      - text: ";"
+        correct: false
+        rationale: >
+          A semicolon needs an independent clause after it, and a bare list of
+          nouns is not one.
+      - text: ","
+        correct: false
+        rationale: >
+          A comma is too weak to introduce a formal list after a complete
+          clause.
+      - text: "(delete the punctuation)"
+        correct: false
+        rationale: >
+          Without any mark, the list runs directly into "portage" and reads as
+          though the crew portaged four things called tents, dried food, a
+          stove, and a saw -- losing the announcement entirely.
+
+  - id: eng-016
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, semicolons-and-colons]
+    difficulty: 2
+    stem: |
+      The recipe calls for[:] flour, butter, and coarse salt.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: ": (no change)"
+        correct: false
+        rationale: >
+          "The recipe calls for" is not a complete clause -- it ends on a
+          preposition with no object -- so no colon may follow it.
+      - text: ";"
+        correct: false
+        rationale: >
+          A semicolon has the same requirement a colon does here and fails it
+          for the same reason.
+      - text: ","
+        correct: false
+        rationale: >
+          A comma between a preposition and its object is unnecessary
+          punctuation.
+      - text: "(delete the punctuation)"
+        correct: true
+        rationale: >
+          When the list is itself the grammatical object of the sentence, no
+          mark separates it from the words that introduce it.
+
+  - id: eng-017
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, semicolons-and-colons]
+    difficulty: 3
+    stem: |
+      The tour visited Lima, Peru[,] Quito, Ecuador; and Bogota, Colombia.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: ", (no change)"
+        correct: false
+        rationale: >
+          The list already uses semicolons to separate items; switching to a
+          comma for one of them makes it unclear where an item ends.
+      - text: ";"
+        correct: true
+        rationale: >
+          When the items in a series contain internal commas, semicolons
+          separate the items themselves. Every separator must be consistent.
+      - text: ":"
+        correct: false
+        rationale: >
+          A colon introduces a list once; it does not separate items within
+          one.
+      - text: "(delete the punctuation)"
+        correct: false
+        rationale: >
+          Without a separator, "Peru Quito" reads as a single place.
+
+  - id: eng-018
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, semicolons-and-colons]
+    difficulty: 3
+    stem: |
+      The results were unambiguous[; therefore] the team published without
+      waiting for the second trial.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "; therefore (no change)"
+        correct: false
+        rationale: >
+          A conjunctive adverb that opens a clause takes a comma after it as
+          well as the semicolon before it.
+      - text: ", therefore,"
+        correct: false
+        rationale: >
+          "therefore" is not a coordinating conjunction, so a comma alone
+          cannot join the two independent clauses -- this is a comma splice.
+      - text: "; therefore,"
+        correct: true
+        rationale: >
+          Semicolon before the conjunctive adverb, comma after it: the standard
+          pattern for joining independent clauses with "therefore", "however",
+          "moreover", and the rest.
+      - text: " therefore"
+        correct: false
+        rationale: >
+          With no punctuation at all the two clauses fuse into a run-on.
+
+  - id: eng-019
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, semicolons-and-colons]
+    difficulty: 2
+    stem: |
+      One detail settled the argument[:] the letter was postmarked two days
+      after the meeting it supposedly summarized.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: ": (no change)"
+        correct: true
+        rationale: >
+          A colon may introduce an explanatory independent clause as well as a
+          list, provided a complete clause precedes it -- and one does.
+      - text: ","
+        correct: false
+        rationale: >
+          A comma between two independent clauses with no conjunction is a
+          splice.
+      - text: " --"
+        correct: false
+        rationale: >
+          A dash is not wrong for an abrupt break, but the colon is the precise
+          mark when the second clause explains the first, and only one choice
+          can be correct.
+      - text: "(delete the punctuation)"
+        correct: false
+        rationale: >
+          Removing the mark produces a run-on.
+
+  - id: eng-020
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, dashes-and-parentheses]
+    difficulty: 1
+    stem: |
+      The three finalists[ -- all of them first-time entrants -- ]spent the
+      afternoon rehearsing in separate rooms.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: " -- all of them first-time entrants -- (no change)"
+        correct: true
+        rationale: >
+          A pair of dashes correctly encloses an emphatic interrupter, and both
+          marks match.
+      - text: " -- all of them first-time entrants, "
+        correct: false
+        rationale: >
+          Opening with a dash and closing with a comma is a mismatched pair.
+      - text: ", all of them first-time entrants -- "
+        correct: false
+        rationale: >
+          The same mismatch in the other direction.
+      - text: " all of them first-time entrants "
+        correct: false
+        rationale: >
+          With no punctuation the interrupter collides with the verb and the
+          sentence loses its main structure.
+
+  - id: eng-021
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, dashes-and-parentheses]
+    difficulty: 2
+    stem: |
+      The survey found one surprise[ -- ]more households kept bees than kept
+      chickens.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: " -- (no change)"
+        correct: true
+        rationale: >
+          A single dash sets off an emphatic explanation at the end of a
+          sentence, and a complete clause precedes it.
+      - text: ", "
+        correct: false
+        rationale: >
+          A comma cannot join two independent clauses without a conjunction.
+      - text: "; -- "
+        correct: false
+        rationale: >
+          Stacking two marks that do the same job is never correct.
+      - text: "(delete the punctuation)"
+        correct: false
+        rationale: >
+          Without any mark the two clauses fuse into a run-on.
+
+  - id: eng-022
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, dashes-and-parentheses]
+    difficulty: 2
+    stem: |
+      The archive holds every issue of the paper [(including the four printed
+      during the 1934 flood)] on microfilm.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "(including the four printed during the 1934 flood) (no change)"
+        correct: true
+        rationale: >
+          Parentheses correctly enclose a quiet aside, and the sentence reads
+          correctly with the parenthetical removed -- the test for whether it
+          is properly set off.
+      - text: "(including the four printed during the 1934 flood,)"
+        correct: false
+        rationale: >
+          A comma inside the closing parenthesis has nothing to separate.
+      - text: "(including the four printed during the 1934 flood"
+        correct: false
+        rationale: >
+          An opened parenthesis must be closed.
+      - text: ", including the four printed during the 1934 flood)"
+        correct: false
+        rationale: >
+          A comma cannot open what a parenthesis closes; the marks must match.
+
+  - id: eng-023
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, dashes-and-parentheses]
+    difficulty: 3
+    stem: |
+      Two of the machines[ -- the lathe and the drill press,] which the shop
+      bought secondhand, still run daily.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: " -- the lathe and the drill press, (no change)"
+        correct: false
+        rationale: >
+          A dash opens the interrupter and a comma closes it -- mismatched
+          marks.
+      - text: " -- the lathe and the drill press --"
+        correct: false
+        rationale: >
+          Matching dashes would be correct, but this version deletes the comma
+          that the nonessential "which" clause still needs after it.
+      - text: ", the lathe and the drill press,"
+        correct: true
+        rationale: >
+          A matching pair of commas encloses the appositive, and the "which"
+          clause that follows keeps its own comma -- every element correctly
+          fenced.
+      - text: " (the lathe and the drill press,"
+        correct: false
+        rationale: >
+          An unclosed parenthesis, plus the same stray comma.
+
+  - id: eng-024
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, unnecessary-punctuation]
+    difficulty: 1
+    stem: |
+      The oldest tree in the grove[,] is a bristlecone pine that predates the
+      pyramids.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: ", (no change)"
+        correct: false
+        rationale: >
+          A comma never separates a subject from its verb.
+      - text: "(delete the comma)"
+        correct: true
+        rationale: >
+          "The oldest tree in the grove" is the complete subject and "is" is
+          its verb; nothing belongs between them.
+      - text: ";"
+        correct: false
+        rationale: >
+          A semicolon between a subject and its verb leaves two fragments.
+      - text: ":"
+        correct: false
+        rationale: >
+          A colon has the same problem, and nothing is being announced.
+
+  - id: eng-025
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, unnecessary-punctuation]
+    difficulty: 2
+    stem: |
+      The engineer explained[,] that the bridge deck expands nearly a foot on
+      the hottest days of August.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: ", (no change)"
+        correct: false
+        rationale: >
+          No comma belongs between a verb and the "that" clause serving as its
+          object.
+      - text: ":"
+        correct: false
+        rationale: >
+          A colon cannot follow an incomplete clause, and "The engineer
+          explained" leaves its object dangling.
+      - text: "(delete the comma)"
+        correct: true
+        rationale: >
+          "that the bridge deck expands..." is the direct object of
+          "explained"; a verb and its object are never split by punctuation.
+      - text: " --"
+        correct: false
+        rationale: >
+          A dash creates a break the sentence has no reason to make.
+
+  - id: eng-026
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, unnecessary-punctuation]
+    difficulty: 3
+    stem: |
+      Because the ferry runs only twice a day[,] and the crossing takes ninety
+      minutes, most visitors stay overnight.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: ", (no change)"
+        correct: false
+        rationale: >
+          Both halves joined by "and" here are dependent clauses governed by
+          the single "Because" -- a comma before "and" wrongly implies an
+          independent clause follows.
+      - text: "; "
+        correct: false
+        rationale: >
+          A semicolon demands an independent clause on each side, and neither
+          side qualifies.
+      - text: "(delete the comma)"
+        correct: true
+        rationale: >
+          "Because the ferry runs only twice a day and the crossing takes
+          ninety minutes" is one compound dependent clause; the comma that
+          matters is the one after "minutes", which is already there.
+      - text: ", but"
+        correct: false
+        rationale: >
+          "but" reverses the logic -- the two facts reinforce each other rather
+          than contrast.

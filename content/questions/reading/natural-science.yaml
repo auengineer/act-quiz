@@ -1,0 +1,861 @@
+# Reading -- Natural Science passages.
+#
+# Original passages. Studies, figures, and species described here are
+# illustrative and written for this bank; the questions test what the passage
+# says, never prior scientific knowledge. Where a passage reports numbers, the
+# numbers are internally consistent so that a question about them has a
+# determinate answer.
+
+questions:
+  - id: read-076
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, main-idea-and-summary, passage-genres, natural-science-passage]
+    difficulty: 1
+    stem: |
+      "Deep-sea anglerfish live where prey is so scarce that an individual may
+      encounter a meal a few times a year. Their adaptations follow from that
+      one fact. The enormous mouth and distensible stomach exist so that a
+      fish can swallow prey larger than itself, because passing one up is not
+      an option. The lure exists because hunting by pursuit costs energy the
+      fish cannot spare. Even the extreme size difference between the sexes
+      makes sense in that light: finding a mate is a problem of the same kind
+      as finding food."
+
+      The passage is primarily concerned with:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "cataloging the physical features of deep-sea anglerfish"
+        correct: false
+        rationale: >
+          Features are listed, but each is presented as a consequence rather
+          than as an entry in a catalog.
+      - text: "comparing anglerfish with other deep-sea predators"
+        correct: false
+        rationale: "No other species appears in the passage."
+      - text: "describing how anglerfish reproduce"
+        correct: false
+        rationale: >
+          Reproduction appears in the last sentence only, as one more
+          consequence of scarcity.
+      - text: "explaining how a single environmental constraint accounts for several traits"
+        correct: true
+        rationale: >
+          "Their adaptations follow from that one fact" sets up the structure,
+          and every feature named is then traced back to prey scarcity.
+
+  - id: read-077
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, explicit-detail, passage-genres, natural-science-passage]
+    difficulty: 1
+    stem: |
+      "The enormous mouth and distensible stomach exist so that a fish can
+      swallow prey larger than itself, because passing one up is not an
+      option. The lure exists because hunting by pursuit costs energy the fish
+      cannot spare."
+
+      According to the passage, the lure compensates for:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "the fish's poor eyesight"
+        correct: false
+        rationale: "Vision is never mentioned."
+      - text: "the difficulty of digesting large prey"
+        correct: false
+        rationale: >
+          Digestion is not discussed; the stomach's distensibility concerns
+          swallowing, not processing.
+      - text: "the energy cost of chasing prey"
+        correct: true
+        rationale: >
+          The passage states it directly: "hunting by pursuit costs energy the
+          fish cannot spare."
+      - text: "competition from other predators"
+        correct: false
+        rationale: "No competitors appear in the passage."
+
+  - id: read-078
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, text-structure, passage-genres, natural-science-passage]
+    difficulty: 2
+    stem: |
+      "Deep-sea anglerfish live where prey is so scarce that an individual may
+      encounter a meal a few times a year. Their adaptations follow from that
+      one fact. The enormous mouth... The lure... Even the extreme size
+      difference between the sexes makes sense in that light."
+
+      The passage is organized as:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "a chronological account of the species' evolution"
+        correct: false
+        rationale: >
+          No time sequence is given; the passage never says which trait came
+          first.
+      - text: "a problem followed by several proposed solutions"
+        correct: false
+        rationale: >
+          The traits are not proposals; they are existing features being
+          explained.
+      - text: "a governing constraint followed by traits it explains"
+        correct: true
+        rationale: >
+          Scarcity is stated first and explicitly named as the source, then
+          each trait is derived from it in turn.
+      - text: "a hypothesis followed by the experiment that tested it"
+        correct: false
+        rationale: "No experiment or test is described anywhere."
+
+  - id: read-079
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, vocabulary-in-context, passage-genres, natural-science-passage]
+    difficulty: 2
+    stem: |
+      "The reaction is robust across a wide range of temperatures, but it is
+      exquisitely sensitive to trace metals: a few parts per billion of copper
+      will arrest it entirely."
+
+      As used in the passage, "arrest" most nearly means:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "take into custody"
+        correct: false
+        rationale: >
+          The legal sense of the word, which has no application to a chemical
+          reaction.
+      - text: "slow gradually"
+        correct: false
+        rationale: >
+          "Entirely" rules out a gradual effect -- the reaction stops, it does
+          not decelerate.
+      - text: "capture and store"
+        correct: false
+        rationale: >
+          Nothing is being retained; the reaction ceases.
+      - text: "stop completely"
+        correct: true
+        rationale: >
+          "Entirely" fixes the sense: copper does not merely hinder the
+          reaction, it halts it.
+
+  - id: read-080
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, comparative-relationships, passage-genres, natural-science-passage]
+    difficulty: 2
+    stem: |
+      "The reaction is robust across a wide range of temperatures, but it is
+      exquisitely sensitive to trace metals: a few parts per billion of copper
+      will arrest it entirely."
+
+      The sentence contrasts the reaction's:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "speed with its yield"
+        correct: false
+        rationale: "Neither speed nor yield is discussed."
+      - text: "behavior in the laboratory with its behavior in industry"
+        correct: false
+        rationale: "No setting is specified for either half of the sentence."
+      - text: "cost with its usefulness"
+        correct: false
+        rationale: "Economics never enters the passage."
+      - text: "tolerance of one variable with its intolerance of another"
+        correct: true
+        rationale: >
+          Temperature can vary widely with no effect; copper at parts per
+          billion stops it. The contrast is between what the reaction shrugs
+          off and what destroys it.
+
+  - id: read-081
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, drawing-inferences, passage-genres, natural-science-passage]
+    difficulty: 3
+    stem: |
+      "The reaction is robust across a wide range of temperatures, but it is
+      exquisitely sensitive to trace metals: a few parts per billion of copper
+      will arrest it entirely."
+
+      The passage most strongly suggests that anyone running this reaction
+      would need to be especially careful about:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "maintaining a precise temperature"
+        correct: false
+        rationale: >
+          The reaction is explicitly robust to temperature, so precision there
+          buys nothing.
+      - text: "measuring the reaction's duration"
+        correct: false
+        rationale: "Timing is not discussed at any point."
+      - text: "the purity of vessels and reagents"
+        correct: true
+        rationale: >
+          Parts per billion is a contamination-level quantity. Sensitivity at
+          that scale makes what the reaction touches the controlling variable.
+      - text: "the order in which reagents are combined"
+        correct: false
+        rationale: "Sequence is never mentioned."
+
+  - id: read-082
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, sequence-of-events, passage-genres, natural-science-passage]
+    difficulty: 2
+    stem: |
+      "In the standard account, the crater formed first, the lake filled it
+      over the following two centuries, and the sediment layers accumulated
+      after that. The new dating reverses the middle two steps: the sediments
+      at the base predate the lake by roughly four hundred years, which means
+      something was depositing material in a dry crater long before there was
+      any water in it."
+
+      Under the NEW dating, which happened second?
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "the lake filled"
+        correct: false
+        rationale: >
+          Under the new dating the lake comes third, after the basal
+          sediments.
+      - text: "the crater formed"
+        correct: false
+        rationale: "The crater is first under both accounts."
+      - text: "the basal sediments were deposited"
+        correct: true
+        rationale: >
+          The new dating puts the base sediments four hundred years before the
+          lake, so the order is crater, sediments, lake.
+      - text: "the crater dried out"
+        correct: false
+        rationale: >
+          No drying event is described; the crater is dry from the start under
+          the new account.
+
+  - id: read-083
+    type: multiple_choice
+    domain: reading
+    job_task: integration-of-knowledge-and-ideas
+    knowledge: [argument-and-evidence, claims-and-support, passage-genres, natural-science-passage]
+    difficulty: 3
+    stem: |
+      "The new dating reverses the middle two steps: the sediments at the base
+      predate the lake by roughly four hundred years, which means something
+      was depositing material in a dry crater long before there was any water
+      in it."
+
+      The inference in the final clause depends on the assumption that:
+    reference: "ACT test description — Reading, Integration of Knowledge and Ideas"
+    options:
+      - text: "sediment can only be deposited by water"
+        correct: false
+        rationale: >
+          The passage assumes the opposite -- it concludes that something
+          deposited material without water.
+      - text: "the crater formed by impact rather than volcanism"
+        correct: false
+        rationale: >
+          The crater's origin is never at issue and would not affect the
+          timing argument.
+      - text: "the lake has existed continuously since it formed"
+        correct: false
+        rationale: >
+          Continuity after formation does not bear on what happened before it.
+      - text: "the dating of both the sediments and the lake is accurate"
+        correct: true
+        rationale: >
+          The whole conclusion rests on a four-hundred-year gap between two
+          dated events. If either date is wrong, the gap -- and the dry-crater
+          conclusion -- disappears.
+
+  - id: read-084
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, main-idea-and-summary, passage-genres, natural-science-passage]
+    difficulty: 2
+    stem: |
+      "Ravens cache food and then, if another raven has watched them do it,
+      return later and move it. This much has been observed repeatedly. What
+      remains contested is the interpretation. One camp holds that the bird
+      understands that the observer knows where the food is. Another holds
+      that the bird has simply learned an association between being watched
+      and losing caches, with no representation of the observer's knowledge at
+      all. The behavior is identical under both accounts, which is precisely
+      the difficulty."
+
+      The passage's central point is that:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "ravens are among the most intelligent birds"
+        correct: false
+        rationale: >
+          The passage carefully declines to settle how much the behavior
+          implies about intelligence.
+      - text: "food caching is a widespread behavior among birds"
+        correct: false
+        rationale: >
+          Only ravens are discussed, and prevalence is not the subject.
+      - text: "the observation is agreed on while its interpretation is not"
+        correct: true
+        rationale: >
+          "This much has been observed repeatedly. What remains contested is
+          the interpretation" states the structure, and the last sentence
+          explains why the dispute is hard to settle.
+      - text: "researchers have designed an experiment to resolve the question"
+        correct: false
+        rationale: >
+          The final sentence says the opposite -- identical behavior under both
+          accounts is what makes resolution difficult.
+
+  - id: read-085
+    type: multiple_choice
+    domain: reading
+    job_task: integration-of-knowledge-and-ideas
+    knowledge: [argument-and-evidence, evaluating-reasoning, passage-genres, natural-science-passage]
+    difficulty: 3
+    stem: |
+      "One camp holds that the bird understands that the observer knows where
+      the food is. Another holds that the bird has simply learned an
+      association between being watched and losing caches... The behavior is
+      identical under both accounts, which is precisely the difficulty."
+
+      Which experimental result would best distinguish the two accounts?
+    reference: "ACT test description — Reading, Integration of Knowledge and Ideas"
+    options:
+      - text: "Ravens move caches more often when many other ravens are present."
+        correct: false
+        rationale: >
+          More watchers predicts more re-caching under BOTH accounts, so the
+          result cannot separate them.
+      - text: "Ravens cache food more readily when food is abundant."
+        correct: false
+        rationale: "Abundance bears on caching in general, not on the two interpretations."
+      - text: "Ravens take longer to cache food when they are hungry."
+        correct: false
+        rationale: "Hunger is irrelevant to what the bird represents about an observer."
+      - text: "Ravens re-cache after being watched by a bird that could see them, but not after one whose view was blocked."
+        correct: true
+        rationale: >
+          A blocked observer is still an observer present, so simple
+          association predicts re-caching. Tracking whether the other bird
+          could actually SEE requires representing its knowledge -- exactly the
+          difference between the accounts.
+
+  - id: read-086
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, authors-purpose, passage-genres, natural-science-passage]
+    difficulty: 2
+    stem: |
+      "The behavior is identical under both accounts, which is precisely the
+      difficulty."
+
+      This sentence primarily serves to:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "endorse the simpler of the two accounts"
+        correct: false
+        rationale: >
+          The author names neither account as preferable; the sentence is
+          scrupulously neutral.
+      - text: "suggest the dispute is not worth pursuing"
+        correct: false
+        rationale: >
+          Calling something difficult is not dismissing it.
+      - text: "introduce a third interpretation"
+        correct: false
+        rationale: "No third account appears in the passage."
+      - text: "explain why observation alone cannot settle the question"
+        correct: true
+        rationale: >
+          If both hypotheses predict the same behavior, watching the behavior
+          gives no information about which is true -- that is the methodological
+          point the sentence makes.
+
+  - id: read-087
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, explicit-detail, passage-genres, natural-science-passage]
+    difficulty: 1
+    stem: |
+      "The glacier retreated 1.2 kilometers between 1950 and 1990, and another
+      2.8 kilometers between 1990 and 2020. Its thickness at the terminus fell
+      from 180 meters to 95 meters over the same seventy years."
+
+      By how much did the glacier retreat between 1990 and 2020?
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "1.2 kilometers"
+        correct: false
+        rationale: "That is the retreat from 1950 to 1990."
+      - text: "4.0 kilometers"
+        correct: false
+        rationale: "That is the total across the whole seventy years."
+      - text: "95 meters"
+        correct: false
+        rationale: "That is the terminus thickness in 2020, not a distance retreated."
+      - text: "2.8 kilometers"
+        correct: true
+        rationale: "The passage gives the figure directly for that interval."
+
+  - id: read-088
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, generalization, passage-genres, natural-science-passage]
+    difficulty: 2
+    stem: |
+      "The glacier retreated 1.2 kilometers between 1950 and 1990, and another
+      2.8 kilometers between 1990 and 2020."
+
+      Which statement about the rate of retreat is best supported?
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "The rate was roughly constant across the seventy years."
+        correct: false
+        rationale: >
+          0.03 km/year in the first period against 0.093 in the second is
+          triple, not constant.
+      - text: "The rate declined after 1990."
+        correct: false
+        rationale: "More retreat in fewer years means the rate rose."
+      - text: "The glacier will disappear entirely within fifty years."
+        correct: false
+        rationale: >
+          The passage gives no total length, so no exhaustion date can be
+          projected from it.
+      - text: "The rate in the later period was roughly three times the earlier rate."
+        correct: true
+        rationale: >
+          1.2 km over 40 years is 0.030 km/year; 2.8 km over 30 years is 0.093
+          km/year -- close to a threefold increase.
+
+  - id: read-089
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, point-of-view-and-tone, passage-genres, natural-science-passage]
+    difficulty: 2
+    stem: |
+      "The result was reported as a discovery. It was, at that stage, a single
+      unreplicated measurement from one instrument, and the authors said so
+      plainly in their paper. The plainness did not survive the press
+      release."
+
+      The author's attitude toward the researchers is best described as:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "sharply critical of their methods"
+        correct: false
+        rationale: >
+          No methodological objection is raised; the single measurement is
+          described as an early stage, not as bad practice.
+      - text: "skeptical that the measurement occurred at all"
+        correct: false
+        rationale: >
+          The measurement's existence is never in doubt.
+      - text: "indifferent to how the result was communicated"
+        correct: false
+        rationale: >
+          Communication is the entire subject of the last sentence.
+      - text: "sympathetic, placing the fault downstream of them"
+        correct: true
+        rationale: >
+          "The authors said so plainly in their paper" credits them, and "did
+          not survive the press release" locates the distortion after their
+          work.
+
+  - id: read-090
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, figurative-language, passage-genres, natural-science-passage]
+    difficulty: 3
+    stem: |
+      "The plainness did not survive the press release."
+
+      The phrasing of this sentence primarily conveys that:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "the press release was written after the paper was withdrawn"
+        correct: false
+        rationale: >
+          No withdrawal is mentioned, and the sentence concerns the wording,
+          not the paper's status.
+      - text: "the researchers refused to speak to reporters"
+        correct: false
+        rationale: "Nothing about their interactions with the press is described."
+      - text: "the press release was factually inaccurate in every respect"
+        correct: false
+        rationale: >
+          The claim is narrower: what was lost is the qualification, not the
+          facts.
+      - text: "the careful qualifications were dropped somewhere between the paper and the public"
+        correct: true
+        rationale: >
+          Treating "plainness" as something that could fail to survive makes
+          the honest framing a casualty of the translation to publicity.
+
+  - id: read-091
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, comparative-relationships, passage-genres, natural-science-passage]
+    difficulty: 2
+    stem: |
+      "Two groups of seedlings were grown under identical light and water. One
+      group's soil was inoculated with a fungal partner; the other's was
+      sterilized. After one season the inoculated seedlings were 40 percent
+      taller. After three seasons the difference had closed to 6 percent, and
+      the sterilized group had a higher survival rate through the fourth
+      winter."
+
+      The results suggest that the fungal partner's benefit was:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "consistent across all four years"
+        correct: false
+        rationale: >
+          The gap fell from 40 percent to 6 percent and then reversed on
+          survival -- the opposite of consistent.
+      - text: "greater for survival than for growth"
+        correct: false
+        rationale: >
+          Survival is where the inoculated group did WORSE.
+      - text: "entirely absent"
+        correct: false
+        rationale: >
+          A 40 percent height advantage in the first season is a real effect.
+      - text: "large early on but not sustained"
+        correct: true
+        rationale: >
+          Strong in season one, nearly gone by season three, and reversed on
+          fourth-winter survival.
+
+  - id: read-092
+    type: multiple_choice
+    domain: reading
+    job_task: integration-of-knowledge-and-ideas
+    knowledge: [argument-and-evidence, evaluating-reasoning, passage-genres, natural-science-passage]
+    difficulty: 3
+    stem: |
+      "After one season the inoculated seedlings were 40 percent taller. After
+      three seasons the difference had closed to 6 percent, and the sterilized
+      group had a higher survival rate through the fourth winter."
+
+      A researcher who read only the first-season result would most likely
+      make which error?
+    reference: "ACT test description — Reading, Integration of Knowledge and Ideas"
+    options:
+      - text: "concluding that the two groups were never different"
+        correct: false
+        rationale: >
+          The first-season result shows a large difference, so this is the one
+          conclusion it could not produce.
+      - text: "concluding that sterilized soil promotes growth"
+        correct: false
+        rationale: >
+          The first season shows the reverse; that error requires the later
+          data.
+      - text: "concluding that the fungal partner harms seedlings"
+        correct: false
+        rationale: >
+          Again the reverse of what one season showed.
+      - text: "concluding that the fungal partner produces a lasting advantage"
+        correct: true
+        rationale: >
+          The first season alone shows a large benefit with no information
+          about its persistence -- and the later seasons show it does not
+          persist.
+
+  - id: read-093
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, drawing-inferences, passage-genres, natural-science-passage]
+    difficulty: 2
+    stem: |
+      "The species was described from a single specimen collected in 1889 and
+      was not seen again for a hundred and twelve years. When it turned up in
+      2001 it was not in a remote valley but in a drainage ditch beside a
+      highway, forty kilometers from the original site."
+
+      The circumstances of the 2001 rediscovery most strongly suggest that:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "the species had migrated a great distance"
+        correct: false
+        rationale: >
+          Forty kilometers is given as a distance from the original site, not
+          as evidence of movement by the organism.
+      - text: "the 1889 specimen was misidentified"
+        correct: false
+        rationale: >
+          Nothing questions the original identification; the same species is
+          being rediscovered.
+      - text: "the species may have persisted unnoticed in ordinary habitats"
+        correct: true
+        rationale: >
+          A roadside ditch is exactly the kind of place nobody searches. Its
+          survival there for a century implies the absence of records reflected
+          where people looked.
+      - text: "the species was introduced to the region after 1889"
+        correct: false
+        rationale: >
+          The 1889 specimen establishes it was already present.
+
+  - id: read-094
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, text-structure, passage-genres, natural-science-passage]
+    difficulty: 2
+    stem: |
+      "When it turned up in 2001 it was not in a remote valley but in a
+      drainage ditch beside a highway, forty kilometers from the original
+      site."
+
+      The construction "not in a remote valley but in a drainage ditch"
+      primarily works by:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "listing two locations where the species was found"
+        correct: false
+        rationale: >
+          Only one location is a find; the other is explicitly ruled out.
+      - text: "establishing the precise coordinates of the rediscovery"
+        correct: false
+        rationale: >
+          The passage gives a distance and a habitat type, not coordinates.
+      - text: "explaining why the species had been overlooked"
+        correct: false
+        rationale: >
+          It invites that inference but does not state an explanation.
+      - text: "raising the expected setting in order to overturn it"
+        correct: true
+        rationale: >
+          Naming the remote valley the reader expects, then replacing it with a
+          roadside ditch, is what gives the sentence its force.
+
+  - id: read-095
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, main-idea-and-summary, passage-genres, natural-science-passage]
+    difficulty: 2
+    stem: |
+      "A material's strength and its toughness usually trade against each
+      other. Strength is resistance to deforming; toughness is resistance to
+      cracking, which generally requires the ability to deform. Glass is
+      strong and shatters. Copper is tough and bends. The interesting
+      materials are the ones that break the trade-off, and almost all of them
+      do it the same way: by being built at more than one scale at once."
+
+      The passage's main point is that:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "glass is a poorly designed material"
+        correct: false
+        rationale: >
+          Glass appears as an illustration of one end of the trade-off, not as
+          a failure.
+      - text: "toughness matters more than strength in most applications"
+        correct: false
+        rationale: >
+          The passage ranks neither property above the other.
+      - text: "materials must be tested at multiple scales"
+        correct: false
+        rationale: >
+          Multiple scales describe how such materials are BUILT, not how they
+          are tested.
+      - text: "strength and toughness usually conflict, and the exceptions share a structural strategy"
+        correct: true
+        rationale: >
+          The trade-off is defined, illustrated at both extremes, and then the
+          final sentence names the common feature of materials that escape it.
+
+  - id: read-096
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, authors-purpose, passage-genres, natural-science-passage]
+    difficulty: 2
+    stem: |
+      "Glass is strong and shatters. Copper is tough and bends."
+
+      These two sentences primarily serve to:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "identify the two most common industrial materials"
+        correct: false
+        rationale: >
+          Prevalence is not claimed; they are chosen for how cleanly they
+          illustrate the point.
+      - text: "argue that copper is superior to glass"
+        correct: false
+        rationale: >
+          Neither is preferred; each simply sits at one end of the trade-off.
+      - text: "introduce a historical account of materials science"
+        correct: false
+        rationale: "No history is offered."
+      - text: "make an abstract trade-off concrete with familiar examples"
+        correct: true
+        rationale: >
+          Strength-versus-toughness has just been defined in the abstract;
+          these two sentences attach each pole to a substance the reader has
+          handled.
+
+  - id: read-097
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, generalization, passage-genres, natural-science-passage]
+    difficulty: 3
+    stem: |
+      "The interesting materials are the ones that break the trade-off, and
+      almost all of them do it the same way: by being built at more than one
+      scale at once."
+
+      Which conclusion follows most directly?
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "Any material built at multiple scales will be both strong and tough."
+        correct: false
+        rationale: >
+          The passage runs the other way -- materials that beat the trade-off
+          share this feature, which does not make the feature sufficient.
+      - text: "The trade-off is a law with no exceptions."
+        correct: false
+        rationale: >
+          The sentence exists precisely to describe the exceptions.
+      - text: "Single-scale materials cannot be strong."
+        correct: false
+        rationale: >
+          Glass is single-scale in this framing and is described as strong.
+      - text: "A material that is both strong and tough is likely to have structure at more than one scale."
+        correct: true
+        rationale: >
+          "Almost all of them do it the same way" supports a probable inference
+          from the outcome back to the structure, which is exactly this
+          direction.
+
+  - id: read-098
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, vocabulary-in-context, passage-genres, natural-science-passage]
+    difficulty: 2
+    stem: |
+      "The instrument's readings drifted over the course of each day, so the
+      team calibrated it against a fixed standard every four hours and
+      corrected the intervening values."
+
+      As used in the passage, "drifted" most nearly means:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "floated on a current"
+        correct: false
+        rationale: >
+          The literal sense, which does not apply to instrument readings.
+      - text: "wandered aimlessly from place to place"
+        correct: false
+        rationale: >
+          The figurative sense used of people; readings are not aimless
+          travelers.
+      - text: "accumulated in a pile"
+        correct: false
+        rationale: >
+          The snowdrift sense, unrelated to measurement.
+      - text: "departed gradually from the true value"
+        correct: true
+        rationale: >
+          The recalibration against a fixed standard is what defines the sense:
+          the readings were sliding away from correctness over time.
+
+  - id: read-099
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, drawing-inferences, passage-genres, natural-science-passage]
+    difficulty: 3
+    stem: |
+      "The instrument's readings drifted over the course of each day, so the
+      team calibrated it against a fixed standard every four hours and
+      corrected the intervening values."
+
+      The correction procedure implies that the team assumed the drift was:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "caused by operator error"
+        correct: false
+        rationale: >
+          Nothing points to the operators, and operator error would not be
+          corrected by recalibration on a schedule.
+      - text: "negligible in size"
+        correct: false
+        rationale: >
+          A negligible drift would not warrant correcting every reading in
+          between.
+      - text: "confined to the first hours of each day"
+        correct: false
+        rationale: >
+          Calibrating every four hours all day indicates drift is expected
+          throughout.
+      - text: "smooth and predictable between calibration points"
+        correct: true
+        rationale: >
+          Correcting the values BETWEEN calibrations requires estimating what
+          the drift was at each intervening moment, which only works if it
+          changed regularly rather than in jumps.
+
+  - id: read-100
+    type: multiple_choice
+    domain: reading
+    job_task: integration-of-knowledge-and-ideas
+    knowledge: [argument-and-evidence, paired-passages, passage-genres, natural-science-passage]
+    difficulty: 3
+    stem: |
+      Passage A: "The correlation between the two variables is strong and has
+      held across nine independent data sets. At some point the burden shifts
+      to those who deny a causal link."
+
+      Passage B: "Nine data sets drawn from the same population will reproduce
+      the same confound nine times. Replication tests reliability, not
+      validity."
+
+      Passage B's response to Passage A rests on the point that:
+    reference: "ACT test description — Reading, Integration of Knowledge and Ideas"
+    options:
+      - text: "correlations are never evidence of causation"
+        correct: false
+        rationale: >
+          B makes a narrower and more defensible claim -- that THESE
+          replications do not settle it -- rather than a blanket denial.
+      - text: "nine data sets is too small a number"
+        correct: false
+        rationale: >
+          B's objection is about what the data sets share, not how many there
+          are.
+      - text: "Passage A's variables were poorly measured"
+        correct: false
+        rationale: "Measurement quality is not raised by either passage."
+      - text: "repeating an observation cannot rule out a shared source of error"
+        correct: true
+        rationale: >
+          If the same confound is present in every data set, every replication
+          reproduces it. That is why B distinguishes reliability -- getting the
+          same answer -- from validity -- the answer being right.

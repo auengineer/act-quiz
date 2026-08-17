@@ -1,0 +1,909 @@
+# English -- Conventions of Standard English: grammar and usage.
+#
+# The distractors here are built around the specific traps the ACT actually
+# sets: an interrupting prepositional phrase hiding the true subject, a
+# pronoun with two possible antecedents, a tense shift that only shows up
+# against a time marker elsewhere in the sentence.
+
+questions:
+  - id: eng-027
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, subject-verb-agreement]
+    difficulty: 1
+    stem: |
+      The box of old photographs [were] discovered behind a false wall during
+      the renovation.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "were (no change)"
+        correct: false
+        rationale: >
+          The verb has been matched to "photographs", which is the object of a
+          preposition and can never be the subject.
+      - text: "have been"
+        correct: false
+        rationale: >
+          Still plural, and it introduces a perfect tense the sentence has no
+          reason to use.
+      - text: "are"
+        correct: false
+        rationale: >
+          Singular, but present tense conflicts with "during the renovation",
+          which places the discovery in the past.
+      - text: "was"
+        correct: true
+        rationale: >
+          The subject is "box" -- singular -- and the past tense matches the
+          completed renovation.
+
+  - id: eng-028
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, subject-verb-agreement]
+    difficulty: 2
+    stem: |
+      Neither the director nor the producers [was] willing to discuss the
+      film's abandoned third act.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "was (no change)"
+        correct: false
+        rationale: >
+          With "neither...nor", the verb agrees with whichever subject is
+          NEARER, and the nearer subject here is the plural "producers".
+      - text: "were"
+        correct: true
+        rationale: >
+          "producers" sits closest to the verb, so the verb takes the plural
+          form.
+      - text: "is"
+        correct: false
+        rationale: >
+          Singular, and present tense clashes with the past-tense framing of
+          the abandoned act.
+      - text: "has been"
+        correct: false
+        rationale: >
+          Singular again, and the perfect tense adds a duration the sentence
+          does not describe.
+
+  - id: eng-029
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, subject-verb-agreement]
+    difficulty: 2
+    stem: |
+      There [is] a cracked support beam and two loose floorboards in the
+      upstairs hallway.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "is (no change)"
+        correct: false
+        rationale: >
+          "There" is never the subject. The real subject is the compound "a
+          cracked support beam and two loose floorboards", which is plural.
+      - text: "was"
+        correct: false
+        rationale: >
+          Singular, and it also shifts the sentence into the past for no
+          reason.
+      - text: "are"
+        correct: true
+        rationale: >
+          A compound subject joined by "and" is plural, and the verb must
+          follow it rather than the placeholder "there".
+      - text: "has been"
+        correct: false
+        rationale: >
+          Singular, and the perfect tense implies a span of time the sentence
+          does not mention.
+
+  - id: eng-030
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, subject-verb-agreement]
+    difficulty: 2
+    stem: |
+      Each of the volunteers who staffed the phone bank [have] a story about
+      the night of the vote.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "have (no change)"
+        correct: false
+        rationale: >
+          The plural verb has been pulled toward "volunteers", but that noun
+          belongs to the prepositional phrase, not the subject slot.
+      - text: "has"
+        correct: true
+        rationale: >
+          "Each" is always singular, no matter how many nouns follow it in a
+          prepositional phrase.
+      - text: "were having"
+        correct: false
+        rationale: >
+          Plural, and the progressive form misdescribes a fact that is simply
+          true rather than ongoing.
+      - text: "are having"
+        correct: false
+        rationale: >
+          Plural, and "are having a story" is not idiomatic English.
+
+  - id: eng-031
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, subject-verb-agreement]
+    difficulty: 3
+    stem: |
+      The number of applicants who complete the training within a year [have]
+      risen steadily since the program moved online.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "have (no change)"
+        correct: false
+        rationale: >
+          "applicants" is inside a modifying clause; the subject is "the
+          number", which is singular.
+      - text: "were"
+        correct: false
+        rationale: >
+          Plural, and it also breaks the perfect construction "risen...since"
+          requires.
+      - text: "are"
+        correct: false
+        rationale: >
+          Plural, and "are risen" is not a valid English construction.
+      - text: "has"
+        correct: true
+        rationale: >
+          "The number of X" is singular ("a number of X" is the plural one),
+          and "has risen" gives the present perfect that "since" demands.
+
+  - id: eng-032
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, subject-verb-agreement]
+    difficulty: 3
+    stem: |
+      Mathematics, along with the two lab sciences, [are] required of every
+      student in the program.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "are (no change)"
+        correct: false
+        rationale: >
+          "along with the two lab sciences" is a nonessential interrupter; it
+          does not make the subject compound.
+      - text: "were"
+        correct: false
+        rationale: >
+          Still plural, and the past tense contradicts the standing
+          requirement.
+      - text: "is"
+        correct: true
+        rationale: >
+          The subject is "Mathematics" alone -- singular despite the final -s,
+          and unaffected by "along with".
+      - text: "have been"
+        correct: false
+        rationale: >
+          Plural, and the perfect tense is unmotivated.
+
+  - id: eng-033
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, pronoun-agreement-and-case]
+    difficulty: 1
+    stem: |
+      The director gave the revised script to Priya and [I] the night before
+      the read-through.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "I (no change)"
+        correct: false
+        rationale: >
+          "I" is a subject pronoun, but this pronoun is an object of the
+          preposition "to".
+      - text: "myself"
+        correct: false
+        rationale: >
+          A reflexive pronoun requires that the subject and object be the same
+          person; here the subject is the director.
+      - text: "me"
+        correct: true
+        rationale: >
+          Drop the other name and the case is obvious: "gave the script to me".
+      - text: "mine"
+        correct: false
+        rationale: >
+          "mine" is possessive and has nothing to possess in this sentence.
+
+  - id: eng-034
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, pronoun-agreement-and-case]
+    difficulty: 2
+    stem: |
+      Every applicant must submit [their] transcript by the fifteenth.
+
+      Which revision most clearly resolves the agreement problem?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "their (no change)"
+        correct: false
+        rationale: >
+          The ACT still tests formal agreement here: the antecedent "applicant"
+          is singular, so a plural pronoun is scored as an error.
+      - text: "there"
+        correct: false
+        rationale: >
+          "there" is not a possessive at all -- a spelling confusion, not a fix.
+      - text: "its"
+        correct: false
+        rationale: >
+          "its" is used for things, not for a person.
+      - text: "All applicants must submit their"
+        correct: true
+        rationale: >
+          Making the antecedent plural fixes the agreement without inventing a
+          gendered pronoun the sentence has no basis for.
+
+  - id: eng-035
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, pronoun-agreement-and-case]
+    difficulty: 2
+    stem: |
+      When Anwar met with Corey, [he] admitted that the schedule had been
+      unrealistic from the start.
+
+      Which revision best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "he (no change)"
+        correct: false
+        rationale: >
+          "he" has two possible antecedents and the sentence gives no way to
+          choose between them -- an ambiguous reference.
+      - text: "they"
+        correct: false
+        rationale: >
+          This makes the reference plural but no clearer about who admitted
+          what.
+      - text: "Corey"
+        correct: true
+        rationale: >
+          Naming the person removes the ambiguity outright, which is the only
+          real fix when two antecedents compete.
+      - text: "one"
+        correct: false
+        rationale: >
+          "one" is even vaguer than "he" and shifts the register oddly.
+
+  - id: eng-036
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, pronoun-agreement-and-case]
+    difficulty: 3
+    stem: |
+      The prize went to the researcher [who] the committee believed had done
+      the most original work.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "who (no change)"
+        correct: true
+        rationale: >
+          Strip out the interrupting "the committee believed" and the clause
+          reads "who had done the most original work" -- the pronoun is the
+          subject of "had done", so the subject form is right.
+      - text: "whom"
+        correct: false
+        rationale: >
+          "whom" is the object form. It is tempting because "the committee
+          believed" looks like it needs an object, but that clause is
+          parenthetical.
+      - text: "which"
+        correct: false
+        rationale: >
+          "which" cannot refer to a person.
+      - text: "whose"
+        correct: false
+        rationale: >
+          Possessive, and nothing in the clause is being possessed.
+
+  - id: eng-037
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, pronoun-agreement-and-case]
+    difficulty: 3
+    stem: |
+      The two lead engineers disagreed about the redesign, but the final call
+      was [theirs] to make.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "theirs (no change)"
+        correct: true
+        rationale: >
+          "theirs" is the possessive pronoun standing alone as a predicate
+          nominative -- correct, and correctly written without an apostrophe.
+      - text: "their's"
+        correct: false
+        rationale: >
+          Possessive pronouns never take an apostrophe; "their's" is not a
+          word.
+      - text: "them"
+        correct: false
+        rationale: >
+          An object pronoun cannot show that the call belonged to them.
+      - text: "they're"
+        correct: false
+        rationale: >
+          A contraction of "they are", which makes no sense after "was".
+
+  - id: eng-038
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, verb-tense-and-form]
+    difficulty: 1
+    stem: |
+      Last winter the crew [rebuilds] the greenhouse frame using salvaged
+      cedar.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "rebuilds (no change)"
+        correct: false
+        rationale: >
+          "Last winter" places the action firmly in the past; the present tense
+          contradicts it.
+      - text: "rebuild"
+        correct: false
+        rationale: >
+          Still present tense, and now it also disagrees with the singular
+          "crew".
+      - text: "will rebuild"
+        correct: false
+        rationale: >
+          Future tense contradicts "Last winter" even more sharply.
+      - text: "rebuilt"
+        correct: true
+        rationale: >
+          Simple past agrees with the time marker and with the singular
+          subject.
+
+  - id: eng-039
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, verb-tense-and-form]
+    difficulty: 2
+    stem: |
+      By the time the inspectors arrived, the contractor [has already sealed]
+      the crawl space.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "has already sealed (no change)"
+        correct: false
+        rationale: >
+          Present perfect connects a past action to the PRESENT; here the
+          reference point is another past event.
+      - text: "had already sealed"
+        correct: true
+        rationale: >
+          Past perfect is the tense for an action completed before another past
+          action -- exactly what "By the time...arrived" sets up.
+      - text: "already sealed"
+        correct: false
+        rationale: >
+          Simple past loses the sequencing that makes the sentence's point.
+      - text: "will already have sealed"
+        correct: false
+        rationale: >
+          Future perfect places both events ahead of now, contradicting
+          "arrived".
+
+  - id: eng-040
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, verb-tense-and-form]
+    difficulty: 2
+    stem: |
+      The archivist catalogued the letters, scanned the photographs, and
+      [was transcribing] the diaries.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "was transcribing (no change)"
+        correct: false
+        rationale: >
+          The first two verbs are simple past; shifting the third to past
+          progressive breaks the parallel series.
+      - text: "transcribes"
+        correct: false
+        rationale: >
+          Present tense, inconsistent with the two past-tense verbs beside it.
+      - text: "transcribed"
+        correct: true
+        rationale: >
+          Simple past matches "catalogued" and "scanned", keeping all three
+          items of the series in the same form.
+      - text: "had transcribed"
+        correct: false
+        rationale: >
+          Past perfect implies this happened before the other two, which the
+          sentence does not claim.
+
+  - id: eng-041
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, verb-tense-and-form]
+    difficulty: 3
+    stem: |
+      If the funding [would have arrived] in March, the survey could have
+      finished before the rains.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "would have arrived (no change)"
+        correct: false
+        rationale: >
+          "would have" belongs in the result clause of a conditional, never in
+          the "if" clause.
+      - text: "had arrived"
+        correct: true
+        rationale: >
+          A past-unreal conditional pairs "had + past participle" in the if
+          clause with "could/would have + participle" in the result clause.
+      - text: "has arrived"
+        correct: false
+        rationale: >
+          Present perfect does not match a hypothetical that did not happen.
+      - text: "arrives"
+        correct: false
+        rationale: >
+          Present tense clashes with the past-unreal result clause.
+
+  - id: eng-042
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, verb-tense-and-form]
+    difficulty: 3
+    stem: |
+      The bridge, which [laid] unfinished for nine years, was completed only
+      after a second bond measure passed.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "laid (no change)"
+        correct: false
+        rationale: >
+          "laid" is the past of "lay", a transitive verb that requires a direct
+          object -- you lay something down.
+      - text: "lay"
+        correct: true
+        rationale: >
+          "lay" is the past tense of the intransitive "lie", meaning to rest or
+          remain, which takes no object.
+      - text: "lied"
+        correct: false
+        rationale: >
+          "lied" is the past of "lie" in the sense of telling an untruth.
+      - text: "has laid"
+        correct: false
+        rationale: >
+          Wrong verb and wrong tense: the perfect would suggest the state
+          continues, but the bridge was completed.
+
+  - id: eng-043
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, adjectives-and-adverbs]
+    difficulty: 1
+    stem: |
+      The soloist played [beautiful] despite the broken string.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "beautiful (no change)"
+        correct: false
+        rationale: >
+          An adjective cannot modify a verb; "played" needs an adverb.
+      - text: "beautifully"
+        correct: true
+        rationale: >
+          The word describes HOW she played, so the adverb form is required.
+      - text: "more beautiful"
+        correct: false
+        rationale: >
+          Still an adjective, and a comparative with nothing to compare against.
+      - text: "beauteous"
+        correct: false
+        rationale: >
+          An archaic adjective -- same part-of-speech error, worse diction.
+
+  - id: eng-044
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, adjectives-and-adverbs]
+    difficulty: 2
+    stem: |
+      Of the two proposed routes, the northern one is [most direct].
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "most direct (no change)"
+        correct: false
+        rationale: >
+          The superlative is for three or more; only two routes are being
+          compared.
+      - text: "more direct"
+        correct: true
+        rationale: >
+          Two items take the comparative form.
+      - text: "the most directest"
+        correct: false
+        rationale: >
+          A double superlative, and still the wrong degree for two items.
+      - text: "directer"
+        correct: false
+        rationale: >
+          "direct" forms its comparative with "more", not with -er.
+
+  - id: eng-045
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, adjectives-and-adverbs]
+    difficulty: 2
+    stem: |
+      The new filtration system runs [quieter] than the one it replaced.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "quieter (no change)"
+        correct: false
+        rationale: >
+          "runs" is an action verb here, so it needs an adverb, not the
+          comparative adjective.
+      - text: "quiet"
+        correct: false
+        rationale: >
+          Still an adjective, and it also drops the comparison "than" requires.
+      - text: "more quietly"
+        correct: true
+        rationale: >
+          The adverb "quietly" modifies "runs", and "more" supplies the
+          comparison "than the one it replaced" demands.
+      - text: "most quietly"
+        correct: false
+        rationale: >
+          Superlative degree cannot pair with "than".
+
+  - id: eng-046
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, adjectives-and-adverbs]
+    difficulty: 3
+    stem: |
+      After three days on the trail the water tasted [strangely] sweet to
+      everyone in the group.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "strangely (no change)"
+        correct: true
+        rationale: >
+          "strangely" modifies the adjective "sweet", not the verb -- an adverb
+          modifying an adjective is exactly right.
+      - text: "strange"
+        correct: false
+        rationale: >
+          Two adjectives stacked with no conjunction; "strange sweet" is not
+          idiomatic.
+      - text: "stranger"
+        correct: false
+        rationale: >
+          A comparative adjective with nothing to compare, and the wrong part
+          of speech besides.
+      - text: "most strangely"
+        correct: false
+        rationale: >
+          The superlative asserts a degree the sentence never establishes.
+
+  - id: eng-047
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, idioms-and-prepositions]
+    difficulty: 1
+    stem: |
+      The board was reluctant to interfere [on] a dispute between two of its
+      own committees.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "on (no change)"
+        correct: false
+        rationale: >
+          "interfere on" is not an English idiom.
+      - text: "with"
+        correct: false
+        rationale: >
+          "interfere with" is idiomatic but means to obstruct something; a
+          dispute is something one steps INTO.
+      - text: "in"
+        correct: true
+        rationale: >
+          "interfere in" is the idiom for involving oneself in a matter or
+          dispute.
+      - text: "about"
+        correct: false
+        rationale: >
+          Not an established pairing with "interfere".
+
+  - id: eng-048
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, idioms-and-prepositions]
+    difficulty: 2
+    stem: |
+      Her findings differ sharply [than] those published a decade earlier.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "than (no change)"
+        correct: false
+        rationale: >
+          "than" follows a comparative adjective or adverb; "differ" is neither.
+      - text: "from"
+        correct: true
+        rationale: >
+          "differ from" is the standard idiom when contrasting two things.
+      - text: "to"
+        correct: false
+        rationale: >
+          "differ to" is not standard American usage.
+      - text: "against"
+        correct: false
+        rationale: >
+          No such pairing exists with "differ".
+
+  - id: eng-049
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, idioms-and-prepositions]
+    difficulty: 2
+    stem: |
+      The grant is intended to provide rural clinics [of] equipment they could
+      not otherwise afford.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "of (no change)"
+        correct: false
+        rationale: >
+          "provide of" is not an idiom in any construction.
+      - text: "for"
+        correct: false
+        rationale: >
+          "provide for" means to support someone financially, which is not what
+          the sentence describes.
+      - text: "to"
+        correct: false
+        rationale: >
+          "provide equipment to clinics" works, but the word order here puts
+          the recipient first, which requires a different preposition.
+      - text: "with"
+        correct: true
+        rationale: >
+          "provide someone WITH something" is the idiom when the recipient
+          comes first.
+
+  - id: eng-050
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, idioms-and-prepositions]
+    difficulty: 3
+    stem: |
+      Critics at the time regarded the building [to be] an insult to the older
+      street it stood on.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "to be (no change)"
+        correct: false
+        rationale: >
+          "regard to be" is not idiomatic, though the parallel "consider to be"
+          makes it sound plausible.
+      - text: "as"
+        correct: true
+        rationale: >
+          "regard X as Y" is the fixed idiom.
+      - text: "for"
+        correct: false
+        rationale: >
+          "regard for" means esteem, an entirely different sense.
+      - text: "like"
+        correct: false
+        rationale: >
+          "like" introduces a comparison, weakening the claim from "it was an
+          insult" to "it resembled one".
+
+  - id: eng-051
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, commonly-confused-words]
+    difficulty: 1
+    stem: |
+      The new coating had almost no [affect] on how quickly the panels
+      corroded.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "affect (no change)"
+        correct: false
+        rationale: >
+          "affect" is almost always the verb. The article "no" marks this slot
+          as a noun.
+      - text: "effect"
+        correct: true
+        rationale: >
+          "effect" is the noun meaning result or influence -- what "no" is
+          quantifying.
+      - text: "affects"
+        correct: false
+        rationale: >
+          Still the verb, now in the third-person singular.
+      - text: "effected"
+        correct: false
+        rationale: >
+          "effected" is a verb meaning brought about, which cannot follow "no".
+
+  - id: eng-052
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, commonly-confused-words]
+    difficulty: 2
+    stem: |
+      There were far [less] entries this year than the organizers had budgeted
+      for.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "less (no change)"
+        correct: false
+        rationale: >
+          "less" is for uncountable quantities; entries are individually
+          countable.
+      - text: "lesser"
+        correct: false
+        rationale: >
+          "lesser" means inferior in importance, not smaller in number.
+      - text: "least"
+        correct: false
+        rationale: >
+          A superlative, which cannot pair with "than".
+      - text: "fewer"
+        correct: true
+        rationale: >
+          Countable nouns take "fewer".
+
+  - id: eng-053
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, commonly-confused-words]
+    difficulty: 2
+    stem: |
+      The delay was caused by an unusually large [amount] of returned ballots.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "amount (no change)"
+        correct: false
+        rationale: >
+          "amount" pairs with uncountable nouns; ballots are counted
+          individually.
+      - text: "number"
+        correct: true
+        rationale: >
+          Countable nouns take "number of".
+      - text: "quantity"
+        correct: false
+        rationale: >
+          Idiomatically closer to "amount" and equally odd with a discrete
+          count in this context.
+      - text: "deal"
+        correct: false
+        rationale: >
+          "a great deal of" is uncountable, and "a large deal of" is not
+          idiomatic at all.
+
+  - id: eng-054
+    type: multiple_choice
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, commonly-confused-words]
+    difficulty: 3
+    stem: |
+      The committee could not agree on [weather] to release the interim
+      findings.
+
+      Which choice best corrects the bracketed portion?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "weather (no change)"
+        correct: false
+        rationale: >
+          "weather" refers to atmospheric conditions -- a homophone error.
+      - text: "wether"
+        correct: false
+        rationale: >
+          "wether" is a castrated ram; a real word, and entirely out of place.
+      - text: "whether"
+        correct: true
+        rationale: >
+          "whether" introduces an indirect question about two alternatives,
+          which is what the committee is deciding between.
+      - text: "rather"
+        correct: false
+        rationale: >
+          "rather" is an adverb of preference and cannot introduce the clause.

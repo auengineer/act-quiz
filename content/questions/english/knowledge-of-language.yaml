@@ -1,0 +1,663 @@
+# English -- Knowledge of Language.
+#
+# Concision, tone, and precision. The governing principle across all three:
+# when two choices are both grammatically correct, the shorter one wins unless
+# the longer one carries information the shorter one loses. That single rule
+# decides a large share of this reporting category.
+
+questions:
+  - id: eng-115
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, concision-and-redundancy]
+    difficulty: 1
+    stem: |
+      The two stories are [similar and alike] in their treatment of exile.
+
+      Which choice is most concise while preserving the meaning?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "similar and alike (no change)"
+        correct: false
+        rationale: >
+          "Similar" and "alike" mean the same thing; using both says one thing
+          twice.
+      - text: "similar and comparable"
+        correct: false
+        rationale: >
+          Another pair of near-synonyms -- the redundancy is unchanged.
+      - text: "alike and also similar"
+        correct: false
+        rationale: >
+          Adds "also" on top of the redundancy, making it worse.
+      - text: "similar"
+        correct: true
+        rationale: >
+          One word carries the entire meaning; everything else was repetition.
+
+  - id: eng-116
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, concision-and-redundancy]
+    difficulty: 1
+    stem: |
+      At [12 noon in the middle of the day], the bells in the clock tower
+      began to ring.
+
+      Which choice is most concise while preserving the meaning?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "12 noon in the middle of the day (no change)"
+        correct: false
+        rationale: >
+          "Noon" already means twelve o'clock in the middle of the day; the
+          phrase says it three times.
+      - text: "12 noon"
+        correct: false
+        rationale: >
+          Better, but "12" and "noon" still duplicate each other.
+      - text: "noon in the middle of the day"
+        correct: false
+        rationale: >
+          Drops the numeral and keeps the wordier half of the redundancy.
+      - text: "noon"
+        correct: true
+        rationale: >
+          A single word that loses nothing.
+
+  - id: eng-117
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, concision-and-redundancy]
+    difficulty: 2
+    stem: |
+      The committee [came to the conclusion that they should decide to
+      postpone] the vote.
+
+      Which choice is most concise while preserving the meaning?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "came to the conclusion that they should decide to postpone (no change)"
+        correct: false
+        rationale: >
+          Three separate ways of saying the committee decided, stacked in a
+          row.
+      - text: "concluded that they should decide to postpone"
+        correct: false
+        rationale: >
+          Trims one layer but still concludes AND decides.
+      - text: "made the decision to postpone"
+        correct: false
+        rationale: >
+          A noun-heavy way of saying "decided", still longer than necessary.
+      - text: "decided to postpone"
+        correct: true
+        rationale: >
+          Two words carry the entire meaning of the original nine.
+
+  - id: eng-118
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, concision-and-redundancy]
+    difficulty: 2
+    stem: |
+      The samples were [returned back] to the field station on the same
+      helicopter.
+
+      Which choice is most concise while preserving the meaning?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "returned back (no change)"
+        correct: false
+        rationale: >
+          "Return" already contains the idea of going back.
+      - text: "returned back again"
+        correct: false
+        rationale: >
+          Piles a third redundancy onto the two already there.
+      - text: "sent back in return"
+        correct: false
+        rationale: >
+          Longer, and the redundancy survives in a new arrangement.
+      - text: "returned"
+        correct: true
+        rationale: >
+          The verb alone is complete.
+
+  - id: eng-119
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, concision-and-redundancy]
+    difficulty: 2
+    stem: |
+      [Due to the fact that] the river had frozen, the ferry did not run for
+      six weeks.
+
+      Which choice is most concise while preserving the meaning?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "Due to the fact that (no change)"
+        correct: false
+        rationale: >
+          A five-word phrase doing the work of one word.
+      - text: "Because"
+        correct: true
+        rationale: >
+          States the cause in a single word with no loss of meaning.
+      - text: "On account of the fact that"
+        correct: false
+        rationale: >
+          A different long phrase with the same problem.
+      - text: "In view of the fact that"
+        correct: false
+        rationale: >
+          Same padding, differently arranged.
+
+  - id: eng-120
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, concision-and-redundancy]
+    difficulty: 3
+    stem: |
+      The survey covered every household in the valley, [each and every one
+      of them without exception].
+
+      Which choice is most concise while preserving the meaning?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "each and every one of them without exception (no change)"
+        correct: false
+        rationale: >
+          "Every household" in the main clause already asserts completeness;
+          the whole appositive is redundant.
+      - text: "each one of them"
+        correct: false
+        rationale: >
+          Shorter, but still repeating what "every household" established.
+      - text: "without exception"
+        correct: false
+        rationale: >
+          The shortest redundancy is still a redundancy.
+      - text: "(delete the bracketed phrase)"
+        correct: true
+        rationale: >
+          When a phrase only restates what the sentence has already said, the
+          concise choice is to cut it entirely.
+
+  - id: eng-121
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, concision-and-redundancy]
+    difficulty: 1
+    stem: |
+      The engineer explained the failure [in a clear manner] to the review
+      board.
+
+      Which choice is most concise while preserving the meaning?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "in a clear manner (no change)"
+        correct: false
+        rationale: >
+          A four-word phrase where one adverb will do.
+      - text: "clearly"
+        correct: true
+        rationale: >
+          The adverb carries the identical meaning in one word.
+      - text: "in a manner that was clear"
+        correct: false
+        rationale: >
+          Longer than the original.
+      - text: "with clarity in his explanation"
+        correct: false
+        rationale: >
+          Longer still, and it duplicates "explained".
+
+  - id: eng-122
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, concision-and-redundancy]
+    difficulty: 3
+    stem: |
+      The archive holds letters, diaries, and ledgers, [which are all
+      documents that were written by hand].
+
+      Which choice is most concise while preserving the meaning?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "which are all documents that were written by hand (no change)"
+        correct: false
+        rationale: >
+          Nine words to say "handwritten", and "documents" merely re-labels
+          the three nouns already listed.
+      - text: "which are all handwritten documents"
+        correct: false
+        rationale: >
+          Shorter, but "documents" still restates the list.
+      - text: "all of them handwritten"
+        correct: true
+        rationale: >
+          Keeps the genuinely new information -- that they are handwritten --
+          and discards everything the sentence already said.
+      - text: "and they were all written by hand"
+        correct: false
+        rationale: >
+          Turns a modifier into a second clause, adding length for no gain.
+
+  - id: eng-123
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, tone-and-register]
+    difficulty: 1
+    stem: |
+      In a formal lab report: "The second trial produced results that were
+      [totally bonkers] compared with the first."
+
+      Which choice best matches the register of a lab report?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "totally bonkers (no change)"
+        correct: false
+        rationale: >
+          Slang, badly out of place in a formal scientific document.
+      - text: "way off"
+        correct: false
+        rationale: >
+          Still colloquial, just less colorful.
+      - text: "pretty weird"
+        correct: false
+        rationale: >
+          Informal and vague -- both problems at once.
+      - text: "markedly different"
+        correct: true
+        rationale: >
+          Formal, precise, and it describes the relationship without editorial
+          coloring.
+
+  - id: eng-124
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, tone-and-register]
+    difficulty: 2
+    stem: |
+      In a plainspoken personal essay about learning to fish with a
+      grandparent: "He [endeavored to elucidate] the difference between a riffle and a run."
+
+      Which choice best matches the essay's voice?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "endeavored to elucidate (no change)"
+        correct: false
+        rationale: >
+          Ornate diction that clashes with the plain, personal register.
+      - text: "undertook to expound upon"
+        correct: false
+        rationale: >
+          Even more elevated -- the mismatch grows.
+      - text: "tried to explain"
+        correct: true
+        rationale: >
+          Plain words for a plain voice, with no loss of meaning.
+      - text: "sought to render intelligible"
+        correct: false
+        rationale: >
+          A third variation on the same overformality.
+
+  - id: eng-125
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, tone-and-register]
+    difficulty: 2
+    stem: |
+      In a neutral news report: "The council's decision [was a slap in the
+      face to] residents who had petitioned against the rezoning."
+
+      Which choice best maintains a neutral tone?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "was a slap in the face to (no change)"
+        correct: false
+        rationale: >
+          A loaded idiom that takes the residents' side -- inappropriate in
+          straight reporting.
+      - text: "was a betrayal of"
+        correct: false
+        rationale: >
+          Equally loaded, and more explicit about it.
+      - text: "went against"
+        correct: true
+        rationale: >
+          States the relationship factually, without characterizing the
+          council's motives.
+      - text: "was a huge disappointment for"
+        correct: false
+        rationale: >
+          Reports an emotional reaction as fact and adds an intensifier.
+
+  - id: eng-126
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, tone-and-register]
+    difficulty: 3
+    stem: |
+      In a wry, understated travel piece: "The hotel's advertised sea view
+      turned out to [be a catastrophic and outrageous deception]."
+
+      Which choice best matches the piece's tone?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "be a catastrophic and outrageous deception (no change)"
+        correct: false
+        rationale: >
+          Two intensifiers and an accusation -- the opposite of understatement.
+      - text: "be an unforgivable lie"
+        correct: false
+        rationale: >
+          Still full-volume outrage.
+      - text: "be an absolute disaster"
+        correct: false
+        rationale: >
+          Hyperbole, which understated writing avoids.
+      - text: "require a certain generosity of interpretation"
+        correct: true
+        rationale: >
+          Says the view was not what was promised, dryly and by implication --
+          which is what wry understatement does.
+
+  - id: eng-127
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, tone-and-register]
+    difficulty: 2
+    stem: |
+      In a technical manual: "If the indicator flashes amber, [you should
+      probably go ahead and] shut the pump down."
+
+      Which choice best matches the register of a technical manual?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "you should probably go ahead and (no change)"
+        correct: false
+        rationale: >
+          Conversational hedging in a document whose whole purpose is
+          unambiguous instruction.
+      - text: "it would be a good idea to"
+        correct: false
+        rationale: >
+          Still hedged and still conversational.
+      - text: "maybe"
+        correct: false
+        rationale: >
+          Leaves a safety instruction optional.
+      - text: "(delete the bracketed phrase)"
+        correct: true
+        rationale: >
+          "shut the pump down" becomes a direct imperative -- the standard form
+          for a manual instruction.
+
+  - id: eng-128
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, tone-and-register]
+    difficulty: 3
+    stem: |
+      In an academic history essay: "The treaty's drafters [were basically
+      just kicking the can down the road]."
+
+      Which choice best matches the essay's register while keeping the
+      meaning?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "were basically just kicking the can down the road (no change)"
+        correct: false
+        rationale: >
+          A colloquial idiom plus two informal hedges in an academic sentence.
+      - text: "totally punted on the hard questions"
+        correct: false
+        rationale: >
+          Swaps one idiom for another and adds slang.
+      - text: "deferred the contested questions to a later settlement"
+        correct: true
+        rationale: >
+          Preserves the meaning exactly -- postponement rather than resolution
+          -- in academic register.
+      - text: "did not really deal with the tough stuff"
+        correct: false
+        rationale: >
+          Informal throughout, and vaguer than the original.
+
+  - id: eng-129
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, precise-word-choice]
+    difficulty: 1
+    stem: |
+      The medication is intended to [lessen] the tremor, not eliminate it.
+
+      Which choice is most precise?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "lessen (no change)"
+        correct: true
+        rationale: >
+          "Lessen" means to make smaller in degree, which is exactly the
+          partial effect the second half of the sentence contrasts with
+          elimination.
+      - text: "erase"
+        correct: false
+        rationale: >
+          Means to remove entirely, contradicting "not eliminate it".
+      - text: "worsen"
+        correct: false
+        rationale: >
+          The opposite of the intended effect.
+      - text: "affect"
+        correct: false
+        rationale: >
+          True but uselessly vague -- it does not say in which direction.
+
+  - id: eng-130
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, precise-word-choice]
+    difficulty: 2
+    stem: |
+      The court's ruling [inferred] that the earlier statute no longer
+      applied.
+
+      Which choice is most precise?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "inferred (no change)"
+        correct: false
+        rationale: >
+          To infer is to draw a conclusion from evidence. A ruling that
+          conveys something to its readers implies.
+      - text: "insinuated"
+        correct: false
+        rationale: >
+          "Insinuate" carries a suggestion of sly or improper hinting.
+      - text: "deduced"
+        correct: false
+        rationale: >
+          Another word for reasoning to a conclusion, so it has the same
+          direction problem as "inferred".
+      - text: "implied"
+        correct: true
+        rationale: >
+          The source of a suggestion implies; the reader infers. The ruling is
+          the source.
+
+  - id: eng-131
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, precise-word-choice]
+    difficulty: 2
+    stem: |
+      Rainfall this spring was [a lot more] than the thirty-year average.
+
+      Which choice is most precise for a scientific report?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "a lot more (no change)"
+        correct: false
+        rationale: >
+          Vague and informal; "a lot" quantifies nothing.
+      - text: "way higher"
+        correct: false
+        rationale: >
+          Equally vague and more colloquial.
+      - text: "substantially greater"
+        correct: true
+        rationale: >
+          Formal, and "greater" is the correct comparative for a measured
+          quantity.
+      - text: "bigger"
+        correct: false
+        rationale: >
+          "Bigger" describes size, not the magnitude of a measurement.
+
+  - id: eng-132
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, precise-word-choice]
+    difficulty: 3
+    stem: |
+      The two witnesses gave [disinterested] accounts of the collision.
+
+      Which choice best conveys that neither witness had a stake in the
+      outcome?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "disinterested (no change)"
+        correct: true
+        rationale: >
+          "Disinterested" means impartial, having no stake -- precisely the
+          intended meaning, and distinct from "uninterested".
+      - text: "uninterested"
+        correct: false
+        rationale: >
+          Means bored or indifferent, which says nothing about impartiality.
+      - text: "indifferent"
+        correct: false
+        rationale: >
+          Also describes lack of interest rather than lack of stake.
+      - text: "unconcerned"
+        correct: false
+        rationale: >
+          Suggests they did not care about the collision, a different claim
+          entirely.
+
+  - id: eng-133
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, precise-word-choice]
+    difficulty: 2
+    stem: |
+      The new alloy is more [resilient] than the one it replaces: it returns
+      to its original shape after being bent.
+
+      Which choice is most precise given the explanation that follows?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "resilient (no change)"
+        correct: true
+        rationale: >
+          Resilience is specifically the ability to recover shape after
+          deformation, which is what the colon goes on to define.
+      - text: "durable"
+        correct: false
+        rationale: >
+          Durability is resistance to wear over time, not recovery from
+          bending.
+      - text: "rigid"
+        correct: false
+        rationale: >
+          Rigidity means resisting bending in the first place, contradicting
+          "after being bent".
+      - text: "sturdy"
+        correct: false
+        rationale: >
+          A general strength word that does not name the recovery property.
+
+  - id: eng-134
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, precise-word-choice]
+    difficulty: 1
+    stem: |
+      The dam's failure [effected] thousands of households downstream.
+
+      Which choice is most precise?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "effected (no change)"
+        correct: false
+        rationale: >
+          "Effect" as a verb means to bring about; the failure did not bring
+          about households.
+      - text: "affected"
+        correct: true
+        rationale: >
+          "Affect" is the verb meaning to have an impact on, which is what the
+          sentence describes.
+      - text: "effectuated"
+        correct: false
+        rationale: >
+          A formal variant of "effected" with the same wrong meaning.
+      - text: "affects"
+        correct: false
+        rationale: >
+          The right verb in the wrong tense -- the failure is a past event.
+
+  - id: eng-135
+    type: multiple_choice
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, precise-word-choice]
+    difficulty: 3
+    stem: |
+      The author's early novels are [fulsome] in their descriptions of the
+      countryside.
+
+      Which choice best conveys that the descriptions are richly detailed
+      rather than insincerely excessive?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "fulsome (no change)"
+        correct: false
+        rationale: >
+          "Fulsome" means excessive to the point of being cloying or insincere
+          -- a criticism, not a compliment.
+      - text: "expansive"
+        correct: true
+        rationale: >
+          Conveys generous scope and detail with no implication of insincerity.
+      - text: "voluminous"
+        correct: false
+        rationale: >
+          Refers to sheer bulk, which describes length rather than richness.
+      - text: "gratuitous"
+        correct: false
+        rationale: >
+          Means uncalled-for, which is a sharper criticism than "fulsome".

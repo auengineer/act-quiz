@@ -1,0 +1,885 @@
+# Reading -- Social Science passages.
+#
+# Passages are original, written for this bank. Where a passage refers to a
+# study, a figure, or a historical episode, it is illustrative rather than a
+# citation of real research -- the questions test reading, not whether the
+# reader recognizes the source.
+
+questions:
+  - id: read-026
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, main-idea-and-summary, passage-genres, social-science-passage]
+    difficulty: 1
+    stem: |
+      "For most of the twentieth century, urban planners treated the street as
+      a conduit: its job was to move vehicles from one place to another as
+      efficiently as possible, and every design decision followed from that.
+      Beginning in the 1970s, a competing view gained ground. On this account
+      the street is a destination in its own right -- a place where people
+      linger, trade, and meet -- and moving traffic through it quickly is only
+      one of several things it might be asked to do."
+
+      The main idea of the passage is that:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "streets designed for speed are unsafe for pedestrians"
+        correct: false
+        rationale: >
+          Safety is never mentioned. The passage contrasts two purposes, not
+          two safety records.
+      - text: "urban planning improved substantially after 1970"
+        correct: false
+        rationale: >
+          The passage reports that a competing view gained ground, without
+          judging either as better.
+      - text: "two competing conceptions of what a street is for have shaped planning"
+        correct: true
+        rationale: >
+          The passage is built as conduit-versus-destination, and gives each
+          view its own explanation and its own era of influence.
+      - text: "most cities have abandoned traffic-focused street design"
+        correct: false
+        rationale: >
+          "Gained ground" is far weaker than abandonment, and the passage
+          never says the older view lost.
+
+  - id: read-027
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, explicit-detail, passage-genres, social-science-passage]
+    difficulty: 1
+    stem: |
+      "For most of the twentieth century, urban planners treated the street as
+      a conduit... Beginning in the 1970s, a competing view gained ground. On
+      this account the street is a destination in its own right -- a place
+      where people linger, trade, and meet."
+
+      According to the passage, the newer view treats moving traffic as:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "the street's single most important function"
+        correct: false
+        rationale: >
+          That is the OLDER view; the newer one explicitly demotes it.
+      - text: "one of several functions a street may serve"
+        correct: true
+        rationale: >
+          The passage's last clause says it directly: "only one of several
+          things it might be asked to do."
+      - text: "incompatible with commercial activity"
+        correct: false
+        rationale: >
+          Trade is listed among the street's uses, but no incompatibility is
+          claimed.
+      - text: "a concern that emerged only after 1970"
+        correct: false
+        rationale: >
+          It was the dominant concern for most of the century BEFORE 1970.
+
+  - id: read-028
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, drawing-inferences, passage-genres, social-science-passage]
+    difficulty: 2
+    stem: |
+      "Between 1954 and 1971 the county built eleven new elementary schools,
+      all of them at the edges of the existing settlement rather than within
+      it. Nobody at the time described this as a decision about where families
+      would live. In retrospect it was the most consequential such decision
+      the county made."
+
+      The passage most strongly implies that:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "the county deliberately concealed its housing policy"
+        correct: false
+        rationale: >
+          "Nobody at the time described this" indicates it went unrecognized,
+          not that it was hidden.
+      - text: "school siting shaped residential settlement without being understood as housing policy"
+        correct: true
+        rationale: >
+          The final sentence calls it a consequential decision about where
+          families would live, while the middle sentence says nobody saw it as
+          one.
+      - text: "eleven schools was too many for a county of that size"
+        correct: false
+        rationale: >
+          The passage never evaluates the number, only the locations.
+      - text: "families preferred to live at the edges of the settlement"
+        correct: false
+        rationale: >
+          The passage suggests the schools drew families outward, which is the
+          reverse of preference driving the schools.
+
+  - id: read-029
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, comparative-relationships, passage-genres, social-science-passage]
+    difficulty: 2
+    stem: |
+      "The two towns began the decade with nearly identical unemployment. One
+      responded to the mill's closure by subsidizing retraining; the other
+      spent the same sum recruiting a replacement employer. Ten years on,
+      unemployment in the retraining town had fallen by a third, and in the
+      recruiting town it was where it started -- but the recruiting town's
+      population had held steady while the other had lost a fifth of its
+      residents."
+
+      The passage suggests that comparing the two strategies is complicated
+      because:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "the two towns spent different amounts of money"
+        correct: false
+        rationale: >
+          The passage states they spent "the same sum", removing that
+          difference deliberately.
+      - text: "the mill closed at different times in each town"
+        correct: false
+        rationale: "The passage gives no separate timing for the two closures."
+      - text: "each town improved on a measure the other did not"
+        correct: true
+        rationale: >
+          Retraining lowered unemployment but lost population; recruiting held
+          population but not unemployment. Neither dominates on both measures.
+      - text: "unemployment is an unreliable statistic"
+        correct: false
+        rationale: >
+          The passage uses the statistic without questioning it; the difficulty
+          is that a second measure disagrees with it.
+
+  - id: read-030
+    type: multiple_choice
+    domain: reading
+    job_task: integration-of-knowledge-and-ideas
+    knowledge: [argument-and-evidence, evaluating-reasoning, passage-genres, social-science-passage]
+    difficulty: 3
+    stem: |
+      "Ten years on, unemployment in the retraining town had fallen by a
+      third, and in the recruiting town it was where it started -- but the
+      recruiting town's population had held steady while the other had lost a
+      fifth of its residents."
+
+      Which of these, if true, would MOST weaken the case that retraining
+      reduced unemployment?
+    reference: "ACT test description — Reading, Integration of Knowledge and Ideas"
+    options:
+      - text: "The residents who left the retraining town were overwhelmingly those who had been unemployed."
+        correct: true
+        rationale: >
+          If the jobless left rather than found work, the unemployment rate
+          would fall for reasons having nothing to do with retraining -- the
+          improvement would be an artifact of who remained.
+      - text: "The recruiting town eventually attracted a replacement employer."
+        correct: false
+        rationale: >
+          This speaks to the other town's strategy and does not bear on why
+          unemployment fell where it did.
+      - text: "Retraining programs are expensive to administer."
+        correct: false
+        rationale: >
+          Cost is a separate question from whether the program worked.
+      - text: "Both towns received state assistance during the decade."
+        correct: false
+        rationale: >
+          Aid given equally to both cannot explain a difference between them.
+
+  - id: read-031
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, vocabulary-in-context, passage-genres, social-science-passage]
+    difficulty: 2
+    stem: |
+      "The survey's findings were robust: they held when the researchers
+      excluded the largest city, when they restricted the sample to renters,
+      and when they reweighted for age."
+
+      As used in the passage, "robust" most nearly means:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "physically strong"
+        correct: false
+        rationale: >
+          The primary sense of the word, which does not apply to findings.
+      - text: "surprising"
+        correct: false
+        rationale: >
+          Nothing in the sentence indicates the findings were unexpected.
+      - text: "unchanged under different analytical choices"
+        correct: true
+        rationale: >
+          The colon introduces exactly what the word means here: the findings
+          survived three separate changes to how the data were handled.
+      - text: "based on a very large sample"
+        correct: false
+        rationale: >
+          Sample size is never given; what is described is repeated
+          re-analysis.
+
+  - id: read-032
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, text-structure, passage-genres, social-science-passage]
+    difficulty: 2
+    stem: |
+      "Historians long attributed the guild's collapse to the arrival of
+      mechanized looms. The dates, however, do not cooperate: membership had
+      already fallen by half before the first powered loom reached the region.
+      A likelier account begins two decades earlier, with the tariff of 1811."
+
+      The passage is organized as:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "a claim, a chronological objection to it, and a proposed alternative"
+        correct: true
+        rationale: >
+          Sentence one gives the standard account, sentence two shows the dates
+          contradict it, sentence three points to a different cause.
+      - text: "a narrative of the guild's decline in chronological order"
+        correct: false
+        rationale: >
+          The passage moves backward in time, not forward -- from the looms to
+          an earlier tariff.
+      - text: "two competing accounts presented with equal support"
+        correct: false
+        rationale: >
+          The first account is undermined; the passage plainly prefers the
+          second.
+      - text: "a definition followed by three examples"
+        correct: false
+        rationale: "Nothing is defined and no examples are listed."
+
+  - id: read-033
+    type: multiple_choice
+    domain: reading
+    job_task: integration-of-knowledge-and-ideas
+    knowledge: [argument-and-evidence, claims-and-support, passage-genres, social-science-passage]
+    difficulty: 3
+    stem: |
+      "Historians long attributed the guild's collapse to the arrival of
+      mechanized looms. The dates, however, do not cooperate: membership had
+      already fallen by half before the first powered loom reached the region."
+
+      The evidence about dates undermines the traditional account because:
+    reference: "ACT test description — Reading, Integration of Knowledge and Ideas"
+    options:
+      - text: "it shows the looms were less efficient than believed"
+        correct: false
+        rationale: >
+          The looms' efficiency is never discussed; only their arrival date is.
+      - text: "it shows that guild membership was poorly recorded"
+        correct: false
+        rationale: >
+          The argument relies on the membership figures being accurate, not on
+          doubting them.
+      - text: "a proposed cause cannot postdate the effect it is supposed to explain"
+        correct: true
+        rationale: >
+          Half the decline happened before the looms existed in the region, so
+          the looms cannot account for that half.
+      - text: "it establishes that the tariff of 1811 caused the collapse"
+        correct: false
+        rationale: >
+          The date evidence rules the looms OUT; the tariff is offered as a
+          candidate, not proved.
+
+  - id: read-034
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, sequence-of-events, passage-genres, social-science-passage]
+    difficulty: 2
+    stem: |
+      "The commission was appointed in March, held public hearings through the
+      summer, and delivered its report in November. The legislature adopted
+      three of its eleven recommendations the following spring, and a fourth
+      -- the one the commission had called most urgent -- eleven years later."
+
+      Which of these occurred SECOND?
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "the legislature's adoption of three recommendations"
+        correct: false
+        rationale: "That happened the spring after the report, which is fourth in sequence."
+      - text: "the delivery of the report"
+        correct: false
+        rationale: "The report came in November, after the hearings."
+      - text: "the public hearings"
+        correct: true
+        rationale: >
+          The order is: appointment in March, hearings through the summer,
+          report in November, adoption the following spring.
+      - text: "the appointment of the commission"
+        correct: false
+        rationale: "That is first, in March."
+
+  - id: read-035
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, authors-purpose, passage-genres, social-science-passage]
+    difficulty: 3
+    stem: |
+      "The legislature adopted three of its eleven recommendations the
+      following spring, and a fourth -- the one the commission had called most
+      urgent -- eleven years later."
+
+      The clause set off by dashes primarily serves to:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "identify which recommendation was adopted last"
+        correct: false
+        rationale: >
+          It does identify it, but merely naming it would not require the
+          emphatic dashes or the word "urgent".
+      - text: "sharpen the contrast between the recommendation's priority and the delay in acting on it"
+        correct: true
+        rationale: >
+          "Most urgent" placed immediately before "eleven years later" makes
+          the eleven years read as a failure rather than as a neutral fact.
+      - text: "explain why the legislature rejected seven recommendations"
+        correct: false
+        rationale: >
+          The rejected seven are never accounted for.
+      - text: "suggest that the commission's priorities were mistaken"
+        correct: false
+        rationale: >
+          The passage's implicit criticism falls on the legislature's pace, not
+          on the commission's judgment.
+
+  - id: read-036
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, generalization, passage-genres, social-science-passage]
+    difficulty: 3
+    stem: |
+      "In four separate cities, researchers found the same pattern: households
+      that gained access to a nearby transit line reduced their car ownership
+      within three years, but only where street parking was also priced.
+      Where parking remained free, the transit line drew riders without
+      changing what anyone owned."
+
+      Which generalization is best supported by the passage?
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "Transit access alone is sufficient to reduce car ownership."
+        correct: false
+        rationale: >
+          The passage says the opposite: where parking stayed free, ownership
+          did not change.
+      - text: "Priced parking reduces car ownership regardless of transit access."
+        correct: false
+        rationale: >
+          Every case described includes a new transit line, so the passage
+          cannot speak to parking pricing on its own.
+      - text: "Transit access reduces car ownership only in combination with parking pricing."
+        correct: true
+        rationale: >
+          The pattern held in four cities and reversed wherever the pricing was
+          absent -- the two conditions together are what produced the effect.
+      - text: "Riders prefer transit to driving when both are available."
+        correct: false
+        rationale: >
+          Ridership rose in both conditions, so preference cannot distinguish
+          them; the passage is about ownership.
+
+  - id: read-037
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, main-idea-and-summary, passage-genres, social-science-passage]
+    difficulty: 2
+    stem: |
+      "The census taker's job in 1880 was not to count people but to describe
+      them. The schedule ran to dozens of columns -- occupation, literacy,
+      marital status, whether the household kept boarders -- and each entry was
+      filled in by a person walking door to door and forming a judgment. The
+      resulting record is extraordinarily rich and, for exactly the same
+      reason, extraordinarily uneven."
+
+      The passage's central point is that:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "the 1880 census was more accurate than later ones"
+        correct: false
+        rationale: >
+          The passage calls it uneven, which is a claim about inconsistency
+          rather than superior accuracy.
+      - text: "the same feature that makes the record valuable also makes it unreliable"
+        correct: true
+        rationale: >
+          Human judgment door to door produced the detail AND the unevenness --
+          "for exactly the same reason" states the link outright.
+      - text: "census takers in 1880 were poorly trained"
+        correct: false
+        rationale: >
+          Training is never mentioned; the issue is the nature of the task.
+      - text: "modern censuses collect too little information"
+        correct: false
+        rationale: >
+          No modern census is described anywhere in the passage.
+
+  - id: read-038
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, point-of-view-and-tone, passage-genres, social-science-passage]
+    difficulty: 2
+    stem: |
+      "The resulting record is extraordinarily rich and, for exactly the same
+      reason, extraordinarily uneven. Historians who use it well treat every
+      column as a small act of interpretation performed by a stranger in a
+      hurry."
+
+      The author's attitude toward the 1880 census record is best described
+      as:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "dismissive of its usefulness"
+        correct: false
+        rationale: >
+          The author calls it extraordinarily rich and describes how to use it
+          well.
+      - text: "appreciative but alert to its limits"
+        correct: true
+        rationale: >
+          "Extraordinarily rich" is genuine praise; "a stranger in a hurry" is
+          a clear-eyed caution. Both appear in the same breath.
+      - text: "uncritically enthusiastic"
+        correct: false
+        rationale: >
+          "Uneven" and "a stranger in a hurry" are not the language of
+          uncritical enthusiasm.
+      - text: "indifferent to its historical value"
+        correct: false
+        rationale: >
+          The author's whole concern is how historians should handle it.
+
+  - id: read-039
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, figurative-language, passage-genres, social-science-passage]
+    difficulty: 3
+    stem: |
+      "Historians who use it well treat every column as a small act of
+      interpretation performed by a stranger in a hurry."
+
+      The phrase "a stranger in a hurry" primarily conveys that the census
+      taker:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "was hostile toward the households he surveyed"
+        correct: false
+        rationale: >
+          Being unfamiliar is not the same as being hostile, and nothing
+          suggests antagonism.
+      - text: "worked without pay"
+        correct: false
+        rationale: "Compensation is not addressed anywhere in the passage."
+      - text: "lacked both familiarity with the household and time to check his impressions"
+        correct: true
+        rationale: >
+          "Stranger" supplies the missing familiarity and "in a hurry" the
+          missing time -- the two conditions under which a judgment goes wrong.
+      - text: "was not from the region he surveyed"
+        correct: false
+        rationale: >
+          A literal reading of "stranger" that misses its function: he is a
+          stranger to the HOUSEHOLD, which is what makes his judgments shaky.
+
+  - id: read-040
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, explicit-detail, passage-genres, social-science-passage]
+    difficulty: 1
+    stem: |
+      "The cooperative began in 1922 with fourteen member farms and a single
+      shared thresher. By 1935 it had ninety members, three warehouses, and a
+      credit fund that lent more in a year than the county bank. It dissolved
+      in 1958, four years after the last of its founders died."
+
+      How many member farms did the cooperative have at its founding?
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "fourteen"
+        correct: true
+        rationale: >
+          The first sentence states it directly: "began in 1922 with fourteen
+          member farms."
+      - text: "ninety"
+        correct: false
+        rationale: "That was the membership by 1935, not at founding."
+      - text: "three"
+        correct: false
+        rationale: "Three is the number of warehouses in 1935."
+      - text: "four"
+        correct: false
+        rationale: >
+          Four is the number of years between the last founder's death and the
+          dissolution.
+
+  - id: read-041
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, drawing-inferences, passage-genres, social-science-passage]
+    difficulty: 3
+    stem: |
+      "It dissolved in 1958, four years after the last of its founders died."
+
+      The way the final sentence links the two events most strongly suggests
+      that the author believes:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "the founders had mismanaged the cooperative"
+        correct: false
+        rationale: >
+          The passage credits them with substantial growth and levels no
+          criticism.
+      - text: "the cooperative's survival depended on its original generation"
+        correct: true
+        rationale: >
+          Mentioning the founders' deaths in the same sentence as the
+          dissolution, with the interval measured, invites the reader to
+          connect them.
+      - text: "the cooperative dissolved for purely financial reasons"
+        correct: false
+        rationale: >
+          No financial cause is given, and the passage last described the
+          credit fund as thriving.
+      - text: "the founders opposed the cooperative's expansion"
+        correct: false
+        rationale: >
+          The expansion happened during their lifetimes with no sign of
+          resistance.
+
+  - id: read-042
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, comparative-relationships, passage-genres, social-science-passage]
+    difficulty: 2
+    stem: |
+      "In the first survey, respondents were asked whether they supported 'aid
+      to the poor.' Sixty-eight percent said yes. In the second, conducted the
+      same week with an equivalent sample, they were asked about 'welfare.'
+      Support fell to thirty-one percent."
+
+      The comparison between the two surveys primarily demonstrates:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "that public opinion shifted rapidly during that week"
+        correct: false
+        rationale: >
+          The surveys were simultaneous and the samples equivalent -- the
+          design rules out a shift over time.
+      - text: "that the second sample was unrepresentative"
+        correct: false
+        rationale: >
+          The passage states the samples were equivalent, which removes this
+          explanation.
+      - text: "that the wording of a question can change the answer it receives"
+        correct: true
+        rationale: >
+          Everything else was held constant, so the thirty-seven-point gap can
+          only be attributed to the two phrasings.
+      - text: "that most respondents did not understand either term"
+        correct: false
+        rationale: >
+          Comprehension is not tested or discussed; the responses were clear in
+          both cases.
+
+  - id: read-043
+    type: multiple_choice
+    domain: reading
+    job_task: integration-of-knowledge-and-ideas
+    knowledge: [argument-and-evidence, claims-and-support, passage-genres, social-science-passage]
+    difficulty: 3
+    stem: |
+      "In the first survey, respondents were asked whether they supported 'aid
+      to the poor.' Sixty-eight percent said yes. In the second, conducted the
+      same week with an equivalent sample, they were asked about 'welfare.'
+      Support fell to thirty-one percent."
+
+      Which detail is MOST essential to the passage's argument?
+    reference: "ACT test description — Reading, Integration of Knowledge and Ideas"
+    options:
+      - text: "the exact percentages reported"
+        correct: false
+        rationale: >
+          The size of the gap is striking, but any large gap would make the
+          same point.
+      - text: "that the surveys used equivalent samples in the same week"
+        correct: true
+        rationale: >
+          This is what eliminates every rival explanation. Without it, the gap
+          could be a different population or a changing mood, and the wording
+          claim collapses.
+      - text: "that one survey used the word 'poor'"
+        correct: false
+        rationale: >
+          The specific words matter to the illustration but the argument is
+          about wording effects in general.
+      - text: "that support was measured as a percentage"
+        correct: false
+        rationale: >
+          The unit of measurement is incidental to the reasoning.
+
+  - id: read-044
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, vocabulary-in-context, passage-genres, social-science-passage]
+    difficulty: 2
+    stem: |
+      "The reform was popular in the abstract and unpopular in every concrete
+      instance. Voters endorsed 'consolidating small districts' by wide
+      margins and then defeated, one by one, each proposal to consolidate
+      theirs."
+
+      As used in the passage, "abstract" most nearly means:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "difficult to understand"
+        correct: false
+        rationale: >
+          Voters clearly understood it well enough to endorse it by wide
+          margins.
+      - text: "considered in general rather than in a particular case"
+        correct: true
+        rationale: >
+          The second sentence supplies the contrast: general endorsement versus
+          rejection of each specific proposal.
+      - text: "summarized briefly"
+        correct: false
+        rationale: >
+          The noun sense of "abstract" -- a summary -- which does not fit the
+          adjective's use here.
+      - text: "unrealistic"
+        correct: false
+        rationale: >
+          The reform was evidently achievable; voters simply declined it case
+          by case.
+
+  - id: read-045
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, generalization, passage-genres, social-science-passage]
+    difficulty: 2
+    stem: |
+      "The reform was popular in the abstract and unpopular in every concrete
+      instance. Voters endorsed 'consolidating small districts' by wide
+      margins and then defeated, one by one, each proposal to consolidate
+      theirs."
+
+      Which conclusion about public opinion does the passage best support?
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "Support for a policy in general may not predict support for its specific applications."
+        correct: true
+        rationale: >
+          That is precisely the pattern described: wide general margins, defeat
+          in every particular case.
+      - text: "Voters rarely understand the policies they are asked about."
+        correct: false
+        rationale: >
+          Their behavior is consistent, not confused -- they favored the idea
+          and rejected its cost to themselves.
+      - text: "Consolidation is an unpopular policy."
+        correct: false
+        rationale: >
+          It was popular in the abstract, so a flat verdict on its popularity
+          misses the point.
+      - text: "Ballot measures produce more reliable results than surveys."
+        correct: false
+        rationale: >
+          The passage compares general to specific, not one measurement method
+          to another.
+
+  - id: read-046
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, main-idea-and-summary, passage-genres, social-science-passage]
+    difficulty: 2
+    stem: |
+      "Anthropologists once described gift exchange as an economy without
+      money, which turned out to be exactly backwards. In the societies
+      studied most closely, what circulated was not value but obligation: the
+      gift created a debt, the debt created a relationship, and the
+      relationship was the point. Settling the debt promptly and exactly was
+      the one move that could end it."
+
+      The passage's central claim is that gift exchange:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "is an inefficient substitute for currency"
+        correct: false
+        rationale: >
+          The passage rejects the framing of gift exchange as a form of
+          economy at all.
+      - text: "functions to create and sustain relationships rather than to transfer value"
+        correct: true
+        rationale: >
+          "The relationship was the point", and prompt settlement -- the
+          efficient economic move -- is what ends it.
+      - text: "occurs only in societies without a monetary system"
+        correct: false
+        rationale: >
+          The passage says nothing about whether these societies had money.
+      - text: "requires that gifts be of roughly equal value"
+        correct: false
+        rationale: >
+          Exact settlement is described as the thing to AVOID, not the
+          requirement.
+
+  - id: read-047
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, authors-purpose, passage-genres, social-science-passage]
+    difficulty: 3
+    stem: |
+      "Settling the debt promptly and exactly was the one move that could end
+      it."
+
+      This sentence primarily serves to:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "warn readers against a common social error"
+        correct: false
+        rationale: >
+          The passage is descriptive anthropology, not advice to the reader.
+      - text: "explain why gift economies eventually disappeared"
+        correct: false
+        rationale: >
+          No historical decline is described anywhere in the passage.
+      - text: "show that the exchange's purpose is the opposite of a transaction's"
+        correct: true
+        rationale: >
+          A transaction succeeds by closing cleanly; here closing cleanly
+          destroys the thing the exchange existed to build. The sentence
+          inverts the economic frame the passage opened by rejecting.
+      - text: "identify the most efficient way to participate in gift exchange"
+        correct: false
+        rationale: >
+          It identifies the move that ENDS the relationship, which is the
+          opposite of participating well.
+
+  - id: read-048
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, sequence-of-events, passage-genres, social-science-passage]
+    difficulty: 1
+    stem: |
+      "The neighborhood's transformation followed a familiar order. First the
+      artists arrived, drawn by cheap studio space. Then came the cafes and
+      galleries that served them. Rents rose, and the artists left. Only then
+      did the developers appear, marketing the neighborhood on a reputation
+      its originators could no longer afford to inhabit."
+
+      According to the passage, which happened immediately BEFORE the
+      developers appeared?
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "the artists arrived"
+        correct: false
+        rationale: "That is the first stage of the sequence."
+      - text: "cafes and galleries opened"
+        correct: false
+        rationale: "Those came second, before the rent increases."
+      - text: "rents rose and the artists left"
+        correct: true
+        rationale: >
+          The passage says "Only then did the developers appear," placing them
+          directly after the rent increase and departure.
+      - text: "the neighborhood gained a reputation"
+        correct: false
+        rationale: >
+          The reputation is what the developers marketed, mentioned after their
+          arrival rather than as the preceding stage.
+
+  - id: read-049
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, point-of-view-and-tone, passage-genres, social-science-passage]
+    difficulty: 3
+    stem: |
+      "Only then did the developers appear, marketing the neighborhood on a
+      reputation its originators could no longer afford to inhabit."
+
+      The author's tone in this sentence is best described as:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "openly outraged"
+        correct: false
+        rationale: >
+          The sentence is measured; no word in it raises its voice.
+      - text: "neutral and purely descriptive"
+        correct: false
+        rationale: >
+          "Could no longer afford to inhabit" places a judgment inside the
+          description.
+      - text: "quietly critical"
+        correct: true
+        rationale: >
+          The irony is delivered without a raised voice: the developers profit
+          from a reputation built by people the process displaced.
+      - text: "nostalgic for the neighborhood's past"
+        correct: false
+        rationale: >
+          The passage looks at a mechanism, not at a lost era it mourns.
+
+  - id: read-050
+    type: multiple_choice
+    domain: reading
+    job_task: integration-of-knowledge-and-ideas
+    knowledge: [argument-and-evidence, paired-passages, passage-genres, social-science-passage]
+    difficulty: 3
+    stem: |
+      Passage A: "Rent control preserves neighborhoods. Without it, longtime
+      residents are priced out and the community that made a place desirable
+      disperses."
+
+      Passage B: "Rent control preserves buildings' occupants at the cost of
+      their buildings. Landlords with capped revenue defer maintenance, and
+      thirty years on the housing itself is gone."
+
+      The two passages disagree primarily about:
+    reference: "ACT test description — Reading, Integration of Knowledge and Ideas"
+    options:
+      - text: "whether longtime residents deserve protection"
+        correct: false
+        rationale: >
+          Passage B does not dispute that residents are protected; it disputes
+          what that protection costs.
+      - text: "whether rent control keeps residents in place"
+        correct: false
+        rationale: >
+          Both accept that it does -- B's opening clause concedes it
+          explicitly.
+      - text: "which effects of rent control matter most over the long run"
+        correct: true
+        rationale: >
+          A weighs the preservation of community; B weighs the deterioration of
+          the housing stock across thirty years. They emphasize different
+          consequences of the same policy.
+      - text: "whether landlords are entitled to a fair return"
+        correct: false
+        rationale: >
+          Entitlement is never raised; B's argument runs through maintenance
+          behavior, not through fairness to landlords.

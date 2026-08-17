@@ -1,0 +1,869 @@
+# Reading -- Humanities passages.
+#
+# Original passages on art, music, architecture, philosophy, and craft. As
+# elsewhere in this bank, works and figures named in a passage are invented
+# for the purpose; the questions test what the passage says, never outside
+# knowledge of a real artist or work.
+
+questions:
+  - id: read-051
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, main-idea-and-summary, passage-genres, humanities-passage]
+    difficulty: 1
+    stem: |
+      "It is tempting to describe the restoration as a return: the chapel as
+      it was in 1520, the overpaint stripped away, four centuries of candle
+      soot lifted from the plaster. But no such state ever existed for a
+      viewer. The pigments have shifted, the windows were reglazed in 1740,
+      and the room is now lit at a level no sixteenth-century worshipper would
+      have seen. What the restorers produced is not the past. It is a careful,
+      defensible, entirely new thing."
+
+      The passage's central claim is that:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "the restoration was carried out incompetently"
+        correct: false
+        rationale: >
+          The author calls the result "careful" and "defensible" -- the
+          objection is conceptual, not about the quality of the work.
+      - text: "restorations should not be attempted on old buildings"
+        correct: false
+        rationale: >
+          No recommendation against restoration appears; the author objects
+          only to how it is described.
+      - text: "the chapel should have been left in its 1740 condition"
+        correct: false
+        rationale: >
+          1740 is cited as one more alteration, not as a preferable state.
+      - text: "a restoration creates something new rather than recovering an original"
+        correct: true
+        rationale: >
+          The final two sentences state it outright, and the middle of the
+          passage supplies the reasons -- shifted pigments, new glazing, modern
+          light levels.
+
+  - id: read-052
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, explicit-detail, passage-genres, humanities-passage]
+    difficulty: 1
+    stem: |
+      "The pigments have shifted, the windows were reglazed in 1740, and the
+      room is now lit at a level no sixteenth-century worshipper would have
+      seen."
+
+      According to the passage, the windows were reglazed in:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "1520"
+        correct: false
+        rationale: "1520 is the year the chapel's original state is dated to."
+      - text: "the sixteenth century"
+        correct: false
+        rationale: >
+          The sixteenth century is invoked for the worshipper, not for the
+          glazing.
+      - text: "1740"
+        correct: true
+        rationale: "The passage names the year directly."
+      - text: "during the restoration"
+        correct: false
+        rationale: >
+          The reglazing is listed as a pre-existing alteration the restorers
+          had to contend with.
+
+  - id: read-053
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, authors-purpose, passage-genres, humanities-passage]
+    difficulty: 3
+    stem: |
+      "It is tempting to describe the restoration as a return... But no such
+      state ever existed for a viewer."
+
+      The author begins by describing the tempting view primarily in order to:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "endorse it before adding minor qualifications"
+        correct: false
+        rationale: >
+          "But" reverses it entirely; nothing that follows qualifies it gently.
+      - text: "demonstrate the author's own expertise in restoration"
+        correct: false
+        rationale: >
+          The opening describes a common assumption, not the author's
+          credentials.
+      - text: "concede that most restorers hold that view"
+        correct: false
+        rationale: >
+          The passage attributes the view to nobody in particular -- it is
+          framed as a temptation, not as a position restorers take.
+      - text: "state clearly the assumption the rest of the passage will dismantle"
+        correct: true
+        rationale: >
+          Naming the appealing view first makes the reversal at "But" land
+          harder, and every subsequent detail exists to undo it.
+
+  - id: read-054
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, vocabulary-in-context, passage-genres, humanities-passage]
+    difficulty: 2
+    stem: |
+      "The quartet's early recordings have a bracing quality: fast tempos, no
+      vibrato, and a refusal to linger anywhere the score does not explicitly
+      ask them to."
+
+      As used in the passage, "bracing" most nearly means:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "supportive or reinforcing"
+        correct: false
+        rationale: >
+          The structural sense of the word, which does not describe a
+          performance style.
+      - text: "preparing for impact"
+        correct: false
+        rationale: >
+          The reflexive sense -- bracing oneself -- which the sentence does not
+          use.
+      - text: "invigorating in its austerity"
+        correct: true
+        rationale: >
+          The colon defines it: fast, unadorned, unsentimental. The word
+          conveys a stimulating severity, not a defect.
+      - text: "unpleasantly harsh"
+        correct: false
+        rationale: >
+          The description is admiring; "bracing" carries approval that "harsh"
+          would not.
+
+  - id: read-055
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, comparative-relationships, passage-genres, humanities-passage]
+    difficulty: 2
+    stem: |
+      "The quartet's early recordings have a bracing quality: fast tempos, no
+      vibrato, and a refusal to linger. Their late recordings of the same
+      works run eight to twelve minutes longer and are full of hesitations
+      that the score does not mark. Neither set sounds like a compromise. They
+      sound like two different convictions held wholeheartedly, twenty years
+      apart."
+
+      The passage suggests that the difference between the early and late
+      recordings reflects:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "a decline in the players' technical ability"
+        correct: false
+        rationale: >
+          Nothing suggests decline; the late recordings are described as
+          wholehearted, not diminished.
+      - text: "a change in what the musicians believed the works required"
+        correct: true
+        rationale: >
+          "Two different convictions held wholeheartedly" names it directly:
+          the change is in belief, not in capability or circumstance.
+      - text: "the influence of a new recording technology"
+        correct: false
+        rationale: "No technical or production factor is mentioned."
+      - text: "disagreements among the four players"
+        correct: false
+        rationale: >
+          Both sets are described as unified; the difference is between eras,
+          not among members.
+
+  - id: read-056
+    type: multiple_choice
+    domain: reading
+    job_task: integration-of-knowledge-and-ideas
+    knowledge: [argument-and-evidence, claims-and-support, passage-genres, humanities-passage]
+    difficulty: 3
+    stem: |
+      "Neither set sounds like a compromise. They sound like two different
+      convictions held wholeheartedly, twenty years apart."
+
+      Which observation would MOST support the author's claim?
+    reference: "ACT test description — Reading, Integration of Knowledge and Ideas"
+    options:
+      - text: "The late recordings sold better than the early ones."
+        correct: false
+        rationale: "Commercial success says nothing about conviction."
+      - text: "Critics were divided about both sets."
+        correct: false
+        rationale: >
+          Critical division bears on reception, not on whether the performers
+          were committed.
+      - text: "Both sets are internally consistent, applying their approach without hedging from first bar to last."
+        correct: true
+        rationale: >
+          A compromise shows up as inconsistency -- some passages fast, some
+          indulgent. Uniform commitment throughout each set is the direct
+          evidence for "wholehearted".
+      - text: "The quartet changed one of its four members between the two sets."
+        correct: false
+        rationale: >
+          A personnel change would offer a competing explanation for the shift,
+          weakening rather than supporting the claim about conviction.
+
+  - id: read-057
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, drawing-inferences, passage-genres, humanities-passage]
+    difficulty: 2
+    stem: |
+      "Sabatier published nothing for the last nineteen years of his life.
+      Colleagues assumed the work had stopped. The nine notebooks found in his
+      desk, dated continuously through that period, suggest otherwise -- as
+      does the fact that not one of them contains a fair copy."
+
+      The absence of fair copies most strongly suggests that Sabatier:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "had lost the ability to write clearly"
+        correct: false
+        rationale: >
+          Nothing indicates a physical or mental decline; the notebooks are
+          continuous.
+      - text: "was destroying his work as he produced it"
+        correct: false
+        rationale: >
+          Nine notebooks survived intact, which is the opposite of destruction.
+      - text: "had abandoned the project early in the nineteen years"
+        correct: false
+        rationale: >
+          The notebooks are "dated continuously through that period", which
+          rules this out.
+      - text: "was working steadily but never preparing anything for publication"
+        correct: true
+        rationale: >
+          A fair copy is the step taken to make work presentable. Continuous
+          notebooks with no fair copy anywhere describes sustained private work
+          that was never being readied for anyone else.
+
+  - id: read-058
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, text-structure, passage-genres, humanities-passage]
+    difficulty: 2
+    stem: |
+      "Sabatier published nothing for the last nineteen years of his life.
+      Colleagues assumed the work had stopped. The nine notebooks found in his
+      desk, dated continuously through that period, suggest otherwise."
+
+      The passage is structured as:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "an observation, the inference drawn from it, and evidence against that inference"
+        correct: true
+        rationale: >
+          Silence is observed, colleagues infer the work stopped, and the
+          notebooks contradict the inference.
+      - text: "a biography told in chronological order"
+        correct: false
+        rationale: >
+          The notebooks are discovered after his death but describe the same
+          period, so the passage is not moving forward in time.
+      - text: "a thesis supported by three examples"
+        correct: false
+        rationale: "There is one piece of evidence, not three examples."
+      - text: "a comparison between Sabatier and his colleagues"
+        correct: false
+        rationale: >
+          The colleagues appear only as the source of the mistaken assumption.
+
+  - id: read-059
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, main-idea-and-summary, passage-genres, humanities-passage]
+    difficulty: 2
+    stem: |
+      "The building is usually praised for its facade, which is genuinely
+      remarkable, and this praise has done it a quiet disservice. Photographs
+      of the facade are everywhere; almost nobody who has not been inside
+      knows that the architect spent four years on the stair. It is the stair,
+      not the front, that the building was designed around, and the stair
+      cannot be photographed."
+
+      The passage's main point is that:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "the building's facade is overrated by critics"
+        correct: false
+        rationale: >
+          The author grants the facade is "genuinely remarkable"; the objection
+          is about what the attention crowds out.
+      - text: "architectural photography has improved public taste"
+        correct: false
+        rationale: >
+          Photography appears here as the source of the distortion, not as an
+          improvement.
+      - text: "the building's most important feature is the one photographs cannot capture"
+        correct: true
+        rationale: >
+          The stair took four years, the building was designed around it, and
+          it cannot be photographed -- which is exactly why the facade absorbed
+          the attention.
+      - text: "the architect regretted the design of the facade"
+        correct: false
+        rationale: "The architect's opinion of the facade is never mentioned."
+
+  - id: read-060
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, point-of-view-and-tone, passage-genres, humanities-passage]
+    difficulty: 2
+    stem: |
+      "The building is usually praised for its facade, which is genuinely
+      remarkable, and this praise has done it a quiet disservice."
+
+      The phrase "quiet disservice" suggests that the harm done is:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "severe but easily reversed"
+        correct: false
+        rationale: >
+          Nothing suggests severity, and no remedy is offered.
+      - text: "intentional on the part of critics"
+        correct: false
+        rationale: >
+          "Quiet" cuts against intent -- praise is not a deliberate injury.
+      - text: "financial rather than artistic"
+        correct: false
+        rationale: >
+          The passage is entirely about attention and understanding, not money.
+      - text: "unintended and largely unnoticed"
+        correct: true
+        rationale: >
+          The harm comes from praise, so nobody meant it, and "quiet" says it
+          has gone unremarked -- which is why the passage needs to point it
+          out.
+
+  - id: read-061
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, generalization, passage-genres, humanities-passage]
+    difficulty: 3
+    stem: |
+      "Photographs of the facade are everywhere; almost nobody who has not
+      been inside knows that the architect spent four years on the stair. It
+      is the stair, not the front, that the building was designed around, and
+      the stair cannot be photographed."
+
+      Which generalization does the passage best support?
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "Reputations are shaped by what can be easily reproduced and circulated."
+        correct: true
+        rationale: >
+          The facade's fame follows from its photographability and the stair's
+          obscurity from its lack of it -- a general mechanism, illustrated by
+          one case.
+      - text: "Interiors are always more significant than exteriors."
+        correct: false
+        rationale: >
+          The passage makes a claim about ONE building's design, and offers no
+          basis for an always.
+      - text: "Photography is an unreliable record of physical detail."
+        correct: false
+        rationale: >
+          The photographs of the facade are not said to be inaccurate; the
+          problem is what goes unphotographed.
+      - text: "Architects should design with photography in mind."
+        correct: false
+        rationale: >
+          The passage's sympathy runs the other way, toward the feature that
+          ignored photography entirely.
+
+  - id: read-062
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, figurative-language, passage-genres, humanities-passage]
+    difficulty: 3
+    stem: |
+      "A translation is a performance, not a photograph. The translator does
+      not copy the original; she plays it, on a different instrument, for a
+      room the composer never saw."
+
+      The comparison to performance primarily conveys that translation:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "requires an audience present in the room"
+        correct: false
+        rationale: >
+          The room is figurative -- it stands for the new readership, not for a
+          literal audience.
+      - text: "necessarily involves interpretive choices for a new context"
+        correct: true
+        rationale: >
+          "Different instrument" and "a room the composer never saw" both point
+          to changed conditions requiring the translator's own decisions, which
+          copying would not.
+      - text: "is inferior to reading the original"
+        correct: false
+        rationale: >
+          Performances are not treated as inferior to scores; the comparison
+          carries no ranking.
+      - text: "should aim for a faithful, note-for-note reproduction"
+        correct: false
+        rationale: >
+          The passage rejects copying explicitly -- "does not copy the
+          original".
+
+  - id: read-063
+    type: multiple_choice
+    domain: reading
+    job_task: integration-of-knowledge-and-ideas
+    knowledge: [argument-and-evidence, evaluating-reasoning, passage-genres, humanities-passage]
+    difficulty: 3
+    stem: |
+      "A translation is a performance, not a photograph. The translator does
+      not copy the original; she plays it, on a different instrument, for a
+      room the composer never saw."
+
+      A critic who wanted to challenge this view would most likely argue that:
+    reference: "ACT test description — Reading, Integration of Knowledge and Ideas"
+    options:
+      - text: "translators should be paid as well as performers"
+        correct: false
+        rationale: >
+          A point about compensation leaves the analogy itself untouched.
+      - text: "few translators are trained musicians"
+        correct: false
+        rationale: >
+          Taking the analogy literally rather than engaging with what it
+          claims.
+      - text: "some works have been translated many times"
+        correct: false
+        rationale: >
+          Multiple translations would if anything SUPPORT the performance
+          analogy, since works are performed many times too.
+      - text: "the analogy licenses too much latitude and excuses inaccuracy"
+        correct: true
+        rationale: >
+          The natural objection: if translation is interpretation rather than
+          copying, the standard of fidelity becomes hard to enforce. That
+          attacks the analogy's consequence, not its surface.
+
+  - id: read-064
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, sequence-of-events, passage-genres, humanities-passage]
+    difficulty: 1
+    stem: |
+      "The technique reached the workshop in three stages. Traveling merchants
+      brought back finished pieces in the 1560s, which local craftsmen
+      imitated without knowing the method. A single apprenticeship in Antwerp
+      in 1591 brought back the method itself. Only after 1620, when the clay
+      needed was found locally, did production become continuous."
+
+      Which happened FIRST?
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "a local source of clay was found"
+        correct: false
+        rationale: "That is the last stage, after 1620."
+      - text: "an apprentice returned from Antwerp"
+        correct: false
+        rationale: "That is the second stage, in 1591."
+      - text: "finished pieces were imported and imitated"
+        correct: true
+        rationale: >
+          The 1560s imports are the earliest date given and the first stage
+          named.
+      - text: "production became continuous"
+        correct: false
+        rationale: "That is the outcome of the third stage."
+
+  - id: read-065
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, drawing-inferences, passage-genres, humanities-passage]
+    difficulty: 2
+    stem: |
+      "Traveling merchants brought back finished pieces in the 1560s, which
+      local craftsmen imitated without knowing the method. A single
+      apprenticeship in Antwerp in 1591 brought back the method itself."
+
+      The passage implies that the imitations made before 1591:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "were indistinguishable from the imported pieces"
+        correct: false
+        rationale: >
+          Craftsmen working "without knowing the method" would be unlikely to
+          match them, and nothing claims they did.
+      - text: "were produced in larger quantities than later work"
+        correct: false
+        rationale: >
+          Continuous production comes only after 1620, so volume rose later.
+      - text: "reproduced the appearance without the underlying technique"
+        correct: true
+        rationale: >
+          They imitated finished PIECES while not knowing the method -- copying
+          what could be seen, not how it was made.
+      - text: "were made by craftsmen trained in Antwerp"
+        correct: false
+        rationale: >
+          The Antwerp apprenticeship happens in 1591, after this period.
+
+  - id: read-066
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, vocabulary-in-context, passage-genres, humanities-passage]
+    difficulty: 2
+    stem: |
+      "His late essays are studiously plain. The vocabulary narrows, the
+      sentences shorten, and the effect is not simplicity but a simplicity
+      arrived at -- something worked for rather than possessed."
+
+      As used in the passage, "studiously" most nearly means:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "in a scholarly manner"
+        correct: false
+        rationale: >
+          A related sense, but the passage is describing plainness, which is
+          the opposite of scholarly display.
+      - text: "with apparent effort"
+        correct: false
+        rationale: >
+          The effort is precisely what the essays conceal -- the plainness
+          reads as plain, and only the author sees the work behind it.
+      - text: "deliberately and with care"
+        correct: true
+        rationale: >
+          "Worked for rather than possessed" defines it: the plainness is
+          achieved on purpose rather than natural.
+      - text: "excessively"
+        correct: false
+        rationale: >
+          Nothing in the passage suggests the plainness is overdone; it is
+          admired.
+
+  - id: read-067
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, comparative-relationships, passage-genres, humanities-passage]
+    difficulty: 2
+    stem: |
+      "His late essays are studiously plain... the effect is not simplicity
+      but a simplicity arrived at -- something worked for rather than
+      possessed."
+
+      The distinction the author draws is between:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "early work and late work"
+        correct: false
+        rationale: >
+          The lateness is context, but the distinction inside the sentence is
+          between two kinds of simplicity.
+      - text: "essays and other forms of writing"
+        correct: false
+        rationale: "No other form is mentioned."
+      - text: "clarity of style and clarity of thought"
+        correct: false
+        rationale: >
+          Thought is not separated from style anywhere in the passage.
+      - text: "an unearned plainness and a hard-won one"
+        correct: true
+        rationale: >
+          "Worked for rather than possessed" contrasts a plainness achieved
+          through labor with one that comes for free.
+
+  - id: read-068
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, explicit-detail, passage-genres, humanities-passage]
+    difficulty: 1
+    stem: |
+      "The museum's collection of prints numbers about 40,000, of which
+      roughly 300 are exhibited in any given year. The rest are stored flat,
+      in the dark, at a fixed humidity, and are brought out only for
+      researchers who request them by catalog number."
+
+      Approximately what fraction of the print collection is exhibited
+      annually?
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "about a third"
+        correct: false
+        rationale: "300 of 40,000 is far smaller than a third."
+      - text: "about a tenth"
+        correct: false
+        rationale: "A tenth would be 4,000 prints."
+      - text: "about a hundredth"
+        correct: false
+        rationale: "A hundredth would be 400, which is closer but still too large."
+      - text: "well under one percent"
+        correct: true
+        rationale: >
+          300 out of 40,000 is 0.75%, which is under one percent.
+
+  - id: read-069
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, authors-purpose, passage-genres, humanities-passage]
+    difficulty: 2
+    stem: |
+      "The rest are stored flat, in the dark, at a fixed humidity, and are
+      brought out only for researchers who request them by catalog number."
+
+      The accumulation of storage details primarily serves to:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "criticize the museum for hoarding its collection"
+        correct: false
+        rationale: >
+          The details describe careful preservation, which reads as diligence
+          rather than as hoarding.
+      - text: "explain why prints deteriorate over time"
+        correct: false
+        rationale: >
+          Deterioration is implied as the thing being prevented, but it is
+          never explained.
+      - text: "convey how much of the collection exists in conditions no visitor sees"
+        correct: true
+        rationale: >
+          Flat, dark, humidity-controlled, request-only: each detail moves the
+          prints further from public view, which is the point the fraction in
+          the previous sentence set up.
+      - text: "argue for expanding the museum's exhibition space"
+        correct: false
+        rationale: >
+          No recommendation is made, and the storage is presented as necessary
+          rather than as a space problem.
+
+  - id: read-070
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, character-and-motivation, passage-genres, humanities-passage]
+    difficulty: 3
+    stem: |
+      "Asked why she had turned down the commission, the sculptor said only
+      that the site was wrong. Pressed, she said the plaza faced north.
+      Pressed again, she said that a north-facing plaza gets no direct light
+      between November and February, and that a piece meant to be seen in
+      bronze would be a piece meant to be seen as a silhouette for a third of
+      every year."
+
+      The sculptor's successive answers suggest that she:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "had not thought carefully about the commission"
+        correct: false
+        rationale: >
+          Her final answer is precise about orientation, season, and material,
+          which is the opposite of unconsidered.
+      - text: "changed her reasoning under questioning"
+        correct: false
+        rationale: >
+          Each answer expands the previous one; none contradicts it.
+      - text: "was reluctant to discuss the project publicly"
+        correct: false
+        rationale: >
+          She answers each time she is asked, and her answers get fuller rather
+          than more evasive.
+      - text: "had a fully worked-out reason she saw no need to volunteer"
+        correct: true
+        rationale: >
+          The complete argument was available all along -- it emerges intact
+          under pressing -- but she offered only its conclusion until asked
+          twice more.
+
+  - id: read-071
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, text-structure, passage-genres, humanities-passage]
+    difficulty: 2
+    stem: |
+      "Asked why she had turned down the commission, the sculptor said only
+      that the site was wrong. Pressed, she said the plaza faced north.
+      Pressed again, she said that a north-facing plaza gets no direct light
+      between November and February..."
+
+      The passage's structure is best described as:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "a chronological account of a project's failure"
+        correct: false
+        rationale: >
+          The three answers happen in one conversation, not across the life of
+          a project.
+      - text: "a series of increasingly detailed answers to the same question"
+        correct: true
+        rationale: >
+          Each "pressed" marks a repetition of the same question drawing a
+          fuller version of the same reason.
+      - text: "a debate between the sculptor and an interviewer"
+        correct: false
+        rationale: >
+          The interviewer only presses; no counter-position is advanced.
+      - text: "a technical explanation followed by a personal anecdote"
+        correct: false
+        rationale: >
+          The order is reversed -- the technical explanation comes last -- and
+          nothing here is anecdotal.
+
+  - id: read-072
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, main-idea-and-summary, passage-genres, humanities-passage]
+    difficulty: 2
+    stem: |
+      "For two centuries the folk songs of the valley were transmitted by
+      singing and by nothing else. When collectors arrived in 1904 with
+      notebooks, they wrote down what they heard and, in doing so, fixed it.
+      The versions they recorded became the versions taught, and the tradition
+      of variation that had produced those songs stopped within a generation."
+
+      The passage is primarily about:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "the collectors' failure to record the songs accurately"
+        correct: false
+        rationale: >
+          The passage does not question their accuracy -- it questions the
+          effect of writing anything down at all.
+      - text: "the musical characteristics of the valley's folk songs"
+        correct: false
+        rationale: "No musical feature of the songs is described."
+      - text: "how the act of preserving a tradition altered it"
+        correct: true
+        rationale: >
+          Writing the songs down fixed them, and fixing them ended the
+          variation that had generated them -- preservation as the cause of
+          change.
+      - text: "why folk songs declined in popularity after 1904"
+        correct: false
+        rationale: >
+          The songs continued to be taught; what stopped was their variation.
+
+  - id: read-073
+    type: multiple_choice
+    domain: reading
+    job_task: integration-of-knowledge-and-ideas
+    knowledge: [argument-and-evidence, claims-and-support, passage-genres, humanities-passage]
+    difficulty: 3
+    stem: |
+      "The versions they recorded became the versions taught, and the
+      tradition of variation that had produced those songs stopped within a
+      generation."
+
+      Which finding would MOST support this claim?
+    reference: "ACT test description — Reading, Integration of Knowledge and Ideas"
+    options:
+      - text: "Recordings made in 1950 show far less variation between singers than accounts from the 1890s describe."
+        correct: true
+        rationale: >
+          It measures the thing claimed -- variation -- on both sides of 1904,
+          which is what turns the assertion into a demonstrated change.
+      - text: "The 1904 collectors published their notebooks in a widely sold volume."
+        correct: false
+        rationale: >
+          This establishes reach, which makes the mechanism plausible without
+          showing the effect occurred.
+      - text: "Several of the songs are still sung in the valley today."
+        correct: false
+        rationale: >
+          Survival says nothing about whether variation stopped.
+      - text: "The collectors were trained musicians."
+        correct: false
+        rationale: >
+          Their training bears on accuracy, not on the tradition's subsequent
+          rigidity.
+
+  - id: read-074
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, point-of-view-and-tone, passage-genres, humanities-passage]
+    difficulty: 3
+    stem: |
+      "When collectors arrived in 1904 with notebooks, they wrote down what
+      they heard and, in doing so, fixed it."
+
+      The author's attitude toward the collectors is best described as:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "grateful for their preservation of the songs"
+        correct: false
+        rationale: >
+          Gratitude is absent; the sentence dwells on the cost of what they
+          did.
+      - text: "contemptuous of their methods"
+        correct: false
+        rationale: >
+          No word criticizes their competence or their intent.
+      - text: "amused by their earnestness"
+        correct: false
+        rationale: >
+          The passage carries no humor and does not characterize their manner.
+      - text: "detached, noting a consequence they did not intend"
+        correct: true
+        rationale: >
+          "In doing so" attributes the effect to the act rather than to the
+          actors' judgment -- an observation about consequences, delivered
+          without blame.
+
+  - id: read-075
+    type: multiple_choice
+    domain: reading
+    job_task: integration-of-knowledge-and-ideas
+    knowledge: [argument-and-evidence, paired-passages, passage-genres, humanities-passage]
+    difficulty: 3
+    stem: |
+      Passage A: "A museum's first duty is to the object. Anything that risks
+      the work -- light, handling, travel -- must be justified against that
+      duty."
+
+      Passage B: "An object nobody sees has been preserved into
+      meaninglessness. A museum's duty is to the encounter between the work
+      and a person; the object is the means, not the end."
+
+      The central disagreement between the passages concerns:
+    reference: "ACT test description — Reading, Integration of Knowledge and Ideas"
+    options:
+      - text: "whether light and handling damage artworks"
+        correct: false
+        rationale: >
+          Passage B never disputes the damage; it disputes what follows from
+          it.
+      - text: "whether museums should charge admission"
+        correct: false
+        rationale: "Neither passage mentions cost or access policy."
+      - text: "how long artworks can be expected to survive"
+        correct: false
+        rationale: >
+          Longevity is background to both arguments rather than the point of
+          contention.
+      - text: "what a museum's preservation is ultimately for"
+        correct: true
+        rationale: >
+          A treats the object's survival as the end; B treats it as the means
+          to a viewer's encounter. Both accept the same facts and rank the same
+          goods differently.

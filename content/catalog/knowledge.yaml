@@ -1,0 +1,254 @@
+# The study axis: what a question is ABOUT, independent of which reporting
+# category ACT files it under.
+#
+# The exam axis (domains.yaml) answers "how is this scored?"; this axis
+# answers "what do I need to go review?". They deliberately cross-cut — a
+# comma-splice question is `conventions-of-standard-english` on the exam axis
+# and `sentence-structure` here, while a transition-word question is the same
+# reporting category on one axis and `rhetorical-skills` on the other.
+#
+# Unlike the exam axis, BOTH levels here are taggable: a question may carry
+# area ids, subtopic ids, or a mix (see src/content/catalog.js). Tagging a
+# subtopic does not implicitly tag its parent area, so questions generally
+# carry both — the area for the rolled-up heatmap row, the subtopic for the
+# drill-down cell underneath it.
+
+areas:
+  # ---------------------------------------------------------------- English
+  - id: grammar-and-usage
+    name: "Grammar and Usage"
+    subtopics:
+      - id: subject-verb-agreement
+        name: "Subject-Verb Agreement"
+      - id: pronoun-agreement-and-case
+        name: "Pronoun Agreement, Reference, and Case"
+      - id: verb-tense-and-form
+        name: "Verb Tense, Form, and Consistency"
+      - id: adjectives-and-adverbs
+        name: "Adjectives, Adverbs, and Comparisons"
+      - id: idioms-and-prepositions
+        name: "Idiom and Preposition Choice"
+      - id: commonly-confused-words
+        name: "Commonly Confused Words"
+
+  - id: punctuation
+    name: "Punctuation"
+    subtopics:
+      - id: commas
+        name: "Commas"
+      - id: apostrophes
+        name: "Apostrophes and Possessives"
+      - id: semicolons-and-colons
+        name: "Semicolons and Colons"
+      - id: dashes-and-parentheses
+        name: "Dashes and Parentheses"
+      - id: unnecessary-punctuation
+        name: "Unnecessary Punctuation"
+
+  - id: sentence-structure
+    name: "Sentence Structure"
+    subtopics:
+      - id: fragments
+        name: "Sentence Fragments"
+      - id: run-ons-and-comma-splices
+        name: "Run-ons and Comma Splices"
+      - id: modifier-placement
+        name: "Misplaced and Dangling Modifiers"
+      - id: parallel-structure
+        name: "Parallel Structure"
+      - id: clause-relationships
+        name: "Coordination and Subordination"
+
+  - id: rhetorical-skills
+    name: "Rhetorical Skills"
+    subtopics:
+      - id: transitions
+        name: "Transitions and Logical Connectors"
+      - id: add-delete-revise
+        name: "Adding, Deleting, and Revising Content"
+      - id: sentence-and-paragraph-order
+        name: "Sentence and Paragraph Order"
+      - id: writers-goal
+        name: "Meeting the Writer's Goal"
+      - id: opening-and-closing
+        name: "Introductions and Conclusions"
+
+  - id: style-and-word-choice
+    name: "Style and Word Choice"
+    subtopics:
+      - id: concision-and-redundancy
+        name: "Concision and Redundancy"
+      - id: tone-and-register
+        name: "Tone and Register"
+      - id: precise-word-choice
+        name: "Precise Word Choice"
+
+  # ------------------------------------------------------------------- Math
+  - id: number-and-quantity
+    name: "Number and Quantity"
+    subtopics:
+      - id: integers-and-factors
+        name: "Integers, Factors, and Multiples"
+      - id: fractions-and-decimals
+        name: "Fractions, Decimals, and Order of Operations"
+      - id: exponents-and-radicals
+        name: "Exponents and Radicals"
+      - id: absolute-value
+        name: "Absolute Value"
+      - id: sequences-and-series
+        name: "Sequences and Series"
+      - id: complex-numbers
+        name: "Complex Numbers"
+      - id: matrices-and-vectors
+        name: "Matrices and Vectors"
+
+  - id: algebra
+    name: "Algebra"
+    subtopics:
+      - id: linear-equations
+        name: "Linear Equations and Expressions"
+      - id: systems-of-equations
+        name: "Systems of Equations"
+      - id: quadratics
+        name: "Quadratic Equations and Factoring"
+      - id: inequalities
+        name: "Inequalities"
+      - id: polynomials-and-rational-expressions
+        name: "Polynomials and Rational Expressions"
+      - id: radical-and-absolute-value-equations
+        name: "Radical and Absolute Value Equations"
+
+  - id: functions
+    name: "Functions"
+    subtopics:
+      - id: function-notation
+        name: "Function Notation and Evaluation"
+      - id: linear-functions-and-slope
+        name: "Linear Functions and Slope"
+      - id: quadratic-and-polynomial-functions
+        name: "Quadratic and Polynomial Functions"
+      - id: exponential-and-logarithmic
+        name: "Exponential and Logarithmic Functions"
+      - id: trigonometric-functions
+        name: "Trigonometric Functions and Identities"
+      - id: graph-interpretation
+        name: "Reading and Interpreting Graphs"
+      - id: transformations-of-functions
+        name: "Transformations of Functions"
+
+  - id: geometry
+    name: "Geometry"
+    subtopics:
+      - id: lines-and-angles
+        name: "Lines, Angles, and Parallel Lines"
+      - id: triangles
+        name: "Triangles and Triangle Properties"
+      - id: right-triangle-trig
+        name: "Right Triangles and Basic Trigonometry"
+      - id: circles
+        name: "Circles"
+      - id: polygons
+        name: "Polygons and Quadrilaterals"
+      - id: coordinate-geometry
+        name: "Coordinate Geometry"
+      - id: solids-and-volume
+        name: "Solids, Surface Area, and Volume"
+      - id: similarity-and-congruence
+        name: "Similarity, Congruence, and Transformations"
+
+  - id: statistics-and-probability
+    name: "Statistics and Probability"
+    subtopics:
+      - id: measures-of-center-and-spread
+        name: "Mean, Median, Mode, and Range"
+      - id: data-representation
+        name: "Tables, Charts, and Data Displays"
+      - id: probability
+        name: "Probability"
+      - id: counting-and-combinatorics
+        name: "Counting, Permutations, and Combinations"
+      - id: sampling-and-inference
+        name: "Samples, Surveys, and Inference"
+
+  - id: essential-skills
+    name: "Essential Skills"
+    subtopics:
+      - id: rates-and-unit-conversion
+        name: "Rates, Speed, and Unit Conversion"
+      - id: percentages
+        name: "Percentages, Discounts, and Interest"
+      - id: ratios-and-proportions
+        name: "Ratios and Proportions"
+      - id: area-perimeter-volume-applications
+        name: "Applied Area, Perimeter, and Volume"
+      - id: multi-step-word-problems
+        name: "Multi-Step Word Problems"
+
+  - id: mathematical-modeling
+    name: "Mathematical Modeling"
+    subtopics:
+      - id: building-a-model
+        name: "Translating a Situation into a Model"
+      - id: interpreting-a-model
+        name: "Interpreting Model Parameters and Output"
+      - id: evaluating-a-model
+        name: "Evaluating and Improving a Model"
+
+  # ---------------------------------------------------------------- Reading
+  - id: comprehension
+    name: "Literal Comprehension"
+    subtopics:
+      - id: main-idea-and-summary
+        name: "Main Idea and Summary"
+      - id: explicit-detail
+        name: "Locating Explicit Detail"
+      - id: sequence-of-events
+        name: "Sequence and Chronology"
+      - id: comparative-relationships
+        name: "Comparison, Cause, and Effect"
+
+  - id: inference-and-reasoning
+    name: "Inference and Reasoning"
+    subtopics:
+      - id: drawing-inferences
+        name: "Drawing Inferences"
+      - id: character-and-motivation
+        name: "Character, Motivation, and Relationships"
+      - id: generalization
+        name: "Generalizing Beyond the Text"
+
+  - id: craft-and-language
+    name: "Craft and Language"
+    subtopics:
+      - id: vocabulary-in-context
+        name: "Vocabulary in Context"
+      - id: authors-purpose
+        name: "Author's Purpose"
+      - id: point-of-view-and-tone
+        name: "Point of View, Voice, and Tone"
+      - id: text-structure
+        name: "Text Structure and Organization"
+      - id: figurative-language
+        name: "Figurative and Rhetorical Language"
+
+  - id: argument-and-evidence
+    name: "Argument and Evidence"
+    subtopics:
+      - id: claims-and-support
+        name: "Claims and Supporting Evidence"
+      - id: evaluating-reasoning
+        name: "Evaluating Reasoning and Assumptions"
+      - id: paired-passages
+        name: "Synthesis Across Paired Texts"
+
+  - id: passage-genres
+    name: "Passage Genres"
+    subtopics:
+      - id: literary-narrative
+        name: "Literary Narrative and Prose Fiction"
+      - id: social-science-passage
+        name: "Social Science"
+      - id: humanities-passage
+        name: "Humanities"
+      - id: natural-science-passage
+        name: "Natural Science"

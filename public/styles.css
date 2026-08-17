@@ -1,0 +1,1949 @@
+/* ACT Quiz -- single stylesheet, no framework, no build step.
+
+   Dark by default. The visual language comes from monitor readouts and
+   triage acuity, not generic dashboard tropes: numbers read like instrument
+   data (tabular mono figures), one reserved accent runs every interactive
+   surface, and exactly one semantic colour -- --misconception -- is allowed
+   to be loud, on exactly one element (the confidence matrix's misconception
+   cell). Everything else in the interface stays quiet on purpose so that
+   cell reads as the emphasis.
+
+   Every colour, size and spacing decision below derives from a token
+   defined once on :root. There should be no hard-coded hex value anywhere
+   past this block. */
+
+:root {
+  /* -- Surfaces and text --------------------------------------------- */
+  --bg: #0A0C10;
+  --surface: #12151B;
+  --raised: #1A1F27;
+  --border: #252B36;
+  --border-strong: #38404F;
+  --text: #E6EAF0;
+  --text-muted: #8B96A8;
+  --text-faint: #5C6779;
+
+  /* -- Accent: the only interactive colour ----------------------------- */
+  --accent: #4CC2FF;
+  --accent-hover: #6FCFFF;
+  --accent-dim: rgba(76, 194, 255, 0.12);
+  /* Ink used on top of a solid accent fill -- reuses --bg rather than
+     inventing a new hex, since near-black already clears contrast on the
+     bright accent cyan (see task report for the computed ratio). */
+  --on-accent: var(--bg);
+
+  /* -- Semantic: reserved, never decorative ---------------------------- */
+  --correct: #34D399;
+  --incorrect: #F87171;
+  --mastered: #34D399;
+  --fragile: #FBBF24;
+  --known-gap: #7C8BA1;
+  --misconception: #FF453A;
+  --insufficient: #2A303C;
+
+  /* Tinted backgrounds derived from the semantic colours above, used only
+     where a solid semantic fill would be too heavy (row backgrounds,
+     banners). Kept as rgba() built from the same hues, not new colours. */
+  --correct-dim: rgba(52, 211, 153, 0.12);
+  --correct-dim-strong: rgba(52, 211, 153, 0.24);
+  --incorrect-dim: rgba(248, 113, 113, 0.12);
+  --misconception-dim: rgba(255, 69, 58, 0.14);
+  --fragile-dim: rgba(251, 191, 36, 0.12);
+  --fragile-dim-strong: rgba(251, 191, 36, 0.2);
+
+  /* A translucent white ring/label used only on top of a profile's own
+     arbitrary avatar colour (user-chosen identity colour, not part of the
+     app's semantic palette) -- needs to stay legible against any hue, so it
+     is defined once here rather than repeated as a literal. */
+  --on-swatch: #ffffff;
+  --ring-on-swatch: rgba(255, 255, 255, 0.3);
+
+  /* -- Type ------------------------------------------------------------ */
+  --font-ui: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Code", "Segoe UI Mono", monospace;
+
+  --step--1: 0.8125rem;
+  --step-0: 0.9375rem;
+  --step-1: 1.0625rem;
+  --step-2: 1.375rem;
+  --step-3: 1.875rem;
+  --step-4: 2.75rem;
+
+  /* -- Space (8px base scale) and radius -------------------------------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 40px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-full: 999px;
+
+  /* -- Layout constants (not in the brief's token list, but referenced by
+     more than one rule below, so centralised here rather than repeated) -- */
+  --content-max: 46rem;
+  --tap: 44px;
+  --header-h: 56px;
+  --bottomnav-h: 60px;
+  --transition-fast: 120ms ease;
+}
+
+/* --------------------------------------------------------------------- */
+/* Reset / base                                                          */
+/* --------------------------------------------------------------------- */
+
+* {
+  box-sizing: border-box;
+}
+
+/* The HTML `hidden` attribute (toggled directly as a DOM property all over
+   public/ -- error banners, collapsible heatmap/browse rows, inline form
+   errors) only works if no later same-specificity author rule also sets
+   `display` on the same element; several component rules below do (e.g.
+   .hm-children's `display: flex`, .save-status's `display: inline-block`),
+   which would otherwise silently defeat the collapse. One rule up front
+   settles it everywhere instead of special-casing each component. */
+[hidden] {
+  display: none !important;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-ui);
+  font-size: var(--step-0);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--accent);
+}
+
+h1, h2, h3, h4 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+h1 { font-size: var(--step-3); margin: 0 0 var(--space-3); }
+h2 { font-size: var(--step-2); margin: 0 0 var(--space-3); }
+h3 { font-size: var(--step-1); margin: 0 0 var(--space-2); }
+h4 { font-size: var(--step-0); margin: 0 0 var(--space-2); }
+
+p { margin: 0 0 var(--space-3); }
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background: none;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast),
+    color var(--transition-fast), opacity var(--transition-fast);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+/* Every interactive element gets a visible keyboard focus ring in the
+   accent colour -- never outline: none without a replacement. */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--accent-dim);
+  color: var(--text);
+}
+
+.icon {
+  display: inline-block;
+  vertical-align: -3px;
+  flex-shrink: 0;
+}
+
+/* Motion budget: exactly three animated things in the whole app (state
+   transitions, the answer-reveal fade/rise, and the confidence-matrix
+   count-up) -- see quiz-form/reveal-banner/cm-count below. Everything else
+   is instant. prefers-reduced-motion turns all of it off. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* --------------------------------------------------------------------- */
+/* Error banner                                                          */
+/* --------------------------------------------------------------------- */
+
+.error-banner {
+  background: var(--incorrect);
+  color: var(--bg);
+  padding: var(--space-3) var(--space-4);
+  font-weight: 600;
+  text-align: center;
+}
+
+.error-banner[hidden] {
+  display: none;
+}
+
+/* --------------------------------------------------------------------- */
+/* App shell: header + nav                                               */
+/* --------------------------------------------------------------------- */
+
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  min-height: var(--header-h);
+}
+
+.app-header-inner {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  min-height: var(--header-h);
+  padding: 0 var(--space-4);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: var(--step-0);
+  letter-spacing: -0.01em;
+  flex-shrink: 0;
+  min-height: var(--tap);
+}
+
+.brand-mark {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-sm);
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.profile-chip-host {
+  min-width: 0;
+}
+
+.profile-chip {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  max-width: 100%;
+  background: var(--raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  color: var(--text);
+  font-weight: 600;
+  font-size: var(--step--1);
+  padding: var(--space-1) var(--space-3) var(--space-1) var(--space-1);
+  min-height: 2.1rem;
+}
+
+.profile-chip:hover {
+  border-color: var(--border-strong);
+}
+
+.profile-chip-dot {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  flex-shrink: 0;
+  border: 1px solid var(--ring-on-swatch);
+}
+
+.profile-chip-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* -- Main nav: a slim top bar on desktop, a bottom bar on mobile -------- */
+
+.main-nav {
+  display: flex;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-link {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  min-height: var(--tap);
+  padding: var(--space-2) var(--space-1);
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: var(--step--1);
+  font-weight: 600;
+  border-radius: 0;
+}
+
+.nav-link .nav-icon {
+  color: inherit;
+}
+
+.nav-link.active {
+  color: var(--accent);
+}
+
+.nav-link:hover {
+  color: var(--text);
+}
+
+.nav-link.active:hover {
+  color: var(--accent-hover);
+}
+
+.route-content {
+  width: 100%;
+}
+
+.app-main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-4) var(--space-8);
+}
+
+/* Mobile: nav becomes a fixed bottom bar with icon-over-label touch
+   targets, and the page reserves clearance so content never sits behind
+   it. The quiz route (see app.js's router()) never renders .main-nav at
+   all -- the same bottom real estate goes to the quiz's own action bar
+   instead, so there is never more than one fixed bottom bar on screen. */
+@media (max-width: 719px) {
+  .main-nav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 30;
+    border-top: 1px solid var(--border);
+    border-bottom: none;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  body.has-bottom-nav .app-main,
+  body.is-quiz-route .app-main {
+    padding-bottom: calc(var(--bottomnav-h) + env(safe-area-inset-bottom) + var(--space-5));
+  }
+}
+
+@media (min-width: 720px) {
+  .main-nav {
+    position: sticky;
+    top: var(--header-h);
+    z-index: 20;
+    justify-content: center;
+    gap: var(--space-2);
+  }
+
+  .nav-link {
+    flex: none;
+    flex-direction: row;
+    padding: var(--space-2) var(--space-3);
+    margin: var(--space-2) 0;
+    border-radius: var(--radius-full);
+  }
+
+  .nav-link.active {
+    background: var(--accent-dim);
+  }
+}
+
+/* --------------------------------------------------------------------- */
+/* Generic building blocks                                               */
+/* --------------------------------------------------------------------- */
+
+.status {
+  color: var(--text-muted);
+}
+
+.lede {
+  color: var(--text-muted);
+  margin-bottom: var(--space-4);
+}
+
+.hint {
+  color: var(--text-muted);
+  font-size: var(--step--1);
+  margin: var(--space-1) 0 var(--space-3);
+}
+
+.form-error {
+  color: var(--incorrect);
+  font-weight: 600;
+}
+
+.eyebrow,
+legend {
+  font-size: var(--step--1);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+fieldset {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  margin: 0 0 var(--space-4);
+  background: var(--surface);
+}
+
+legend {
+  padding: 0 var(--space-2);
+}
+
+/* -- Buttons ------------------------------------------------------------ */
+/* Accent is reserved for interactive elements. Primary actions are a solid
+   accent fill; secondary actions are an outline/raised-surface treatment
+   using the same one accent colour for their border and label, never a
+   second interactive hue. */
+
+.start-btn,
+.submit-btn,
+.confident-btn,
+.next-btn {
+  min-height: var(--tap);
+  padding: 0 var(--space-4);
+  font-weight: 600;
+  background: var(--accent);
+  color: var(--on-accent);
+  border: 1px solid var(--accent);
+}
+
+.start-btn:hover,
+.submit-btn:hover,
+.confident-btn:hover,
+.next-btn:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
+.start-btn:disabled,
+.submit-btn:disabled {
+  background: var(--raised);
+  border-color: var(--border);
+  color: var(--text-faint);
+}
+
+.flag-btn,
+.unsure-btn,
+.move-btn,
+.hm-toggle,
+.browse-toggle {
+  min-height: var(--tap);
+  padding: 0 var(--space-4);
+  font-weight: 600;
+  background: var(--raised);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.flag-btn:hover,
+.unsure-btn:hover {
+  border-color: var(--border-strong);
+}
+
+.drill-btn {
+  min-height: var(--tap);
+  padding: 0 var(--space-4);
+  font-weight: 600;
+  background: transparent;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+}
+
+.drill-btn:hover:not(:disabled) {
+  background: var(--accent-dim);
+}
+
+.drill-btn:disabled {
+  border-color: var(--border);
+  color: var(--text-faint);
+}
+
+.danger-btn {
+  min-height: var(--tap);
+  padding: 0 var(--space-4);
+  font-weight: 600;
+  background: transparent;
+  border: 1px solid var(--incorrect);
+  color: var(--incorrect);
+}
+
+.danger-btn:hover:not(:disabled) {
+  background: var(--incorrect-dim);
+}
+
+.danger-btn:disabled {
+  border-color: var(--border);
+  color: var(--text-faint);
+}
+
+/* -- Forms ---------------------------------------------------------------- */
+
+.mode-option,
+.length-option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--tap);
+}
+
+.mode-option input,
+.length-option input {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+  accent-color: var(--accent);
+}
+
+.length-picker {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.length-picker legend {
+  width: 100%;
+}
+
+.length-option {
+  margin-right: var(--space-4);
+}
+
+.settings-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.settings-field label {
+  font-weight: 600;
+  font-size: var(--step--1);
+  color: var(--text-muted);
+}
+
+.settings-field select,
+.settings-field input,
+.weight-row input {
+  min-height: var(--tap);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0 var(--space-3);
+  font: inherit;
+  background: var(--raised);
+  color: var(--text);
+}
+
+.settings-field select:focus-visible,
+.settings-field input:focus-visible,
+.weight-row input:focus-visible {
+  border-color: var(--accent);
+}
+
+.weight-row input,
+.settings-field input[type="number"] {
+  width: 6.5rem;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.weight-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-2);
+}
+
+.weight-row label {
+  min-width: 8rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.save-status {
+  display: inline-block;
+  margin-left: var(--space-2);
+  font-size: var(--step--1);
+  color: var(--correct);
+  min-height: 1.2em;
+}
+
+/* --------------------------------------------------------------------- */
+/* Quiz view                                                             */
+/* --------------------------------------------------------------------- */
+
+.quiz-shell {
+  padding-bottom: var(--space-4);
+}
+
+.progress {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  margin-bottom: var(--space-2);
+  font-size: var(--step--1);
+  letter-spacing: 0.02em;
+}
+
+.stem {
+  white-space: pre-wrap;
+  font-size: var(--step-1);
+  line-height: 1.65;
+  max-width: 68ch;
+  margin: 0 0 var(--space-4);
+  color: var(--text);
+}
+
+.flag-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.flag-status {
+  color: var(--correct);
+  font-size: var(--step--1);
+}
+
+.option-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.option-row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  padding: var(--space-3) var(--space-4);
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.option-row.selected {
+  border-color: var(--accent);
+  background: var(--accent-dim);
+}
+
+.option-row input[type="radio"],
+.option-row input[type="checkbox"] {
+  width: 1.3rem;
+  height: 1.3rem;
+  margin-top: 0.1rem;
+  flex-shrink: 0;
+  accent-color: var(--accent);
+}
+
+.option-row label.option {
+  display: flex;
+  gap: var(--space-2);
+  cursor: pointer;
+  min-height: 1.5rem;
+  width: 100%;
+}
+
+.option-key {
+  color: var(--text-muted);
+  font-weight: 700;
+  font-family: var(--font-mono);
+}
+
+.quiz-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+/* -- The quiz's bottom-anchored primary action ---------------------------
+   Fixed and thumb-reachable on mobile (respecting the safe-area inset),
+   in-flow on desktop where reach isn't a concern. Every phase of the quiz
+   (submit / confidence / next) funnels its one primary control through
+   this same shell. */
+
+.quiz-actionbar {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.quiz-actionbar > button {
+  flex: 1;
+}
+
+@media (max-width: 719px) {
+  .quiz-actionbar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 25;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: var(--space-3) var(--space-4) calc(var(--space-3) + env(safe-area-inset-bottom));
+  }
+}
+
+@media (min-width: 720px) {
+  .quiz-actionbar {
+    margin-top: var(--space-3);
+  }
+
+  .quiz-actionbar > button {
+    flex: none;
+    min-width: 12rem;
+  }
+
+  .quiz-form .quiz-actionbar {
+    /* the form's own flex gap already provides the separation */
+    margin-top: 0;
+  }
+}
+
+/* --------------------------------------------------------------------- */
+/* Confidence prompt                                                     */
+/* --------------------------------------------------------------------- */
+
+.confidence-prompt {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  margin-bottom: var(--space-3);
+}
+
+.confidence-prompt p {
+  margin: 0;
+}
+
+.confident-btn,
+.unsure-btn {
+  min-height: var(--tap);
+}
+
+.unsure-btn {
+  background: var(--raised);
+  border: 1px solid var(--accent);
+  color: var(--accent);
+}
+
+.unsure-btn:hover {
+  background: var(--accent-dim);
+}
+
+/* --------------------------------------------------------------------- */
+/* Reveal / rationale                                                    */
+/* --------------------------------------------------------------------- */
+
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal-banner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  font-weight: 600;
+  font-size: var(--step-1);
+  margin-bottom: var(--space-4);
+  border: 1px solid;
+  animation: reveal-in 220ms ease both;
+}
+
+.reveal-banner.correct {
+  background: var(--correct-dim);
+  border-color: var(--correct);
+  color: var(--correct);
+}
+
+.reveal-banner.incorrect {
+  background: var(--incorrect-dim);
+  border-color: var(--incorrect);
+  color: var(--incorrect);
+}
+
+.reveal-icon {
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.reveal-label {
+  color: var(--text);
+}
+
+.rationale-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.rationale-row {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  background: var(--surface);
+}
+
+.rationale-row.is-correct {
+  border-color: var(--correct);
+  background: var(--correct-dim);
+}
+
+.rationale-row.is-wrong-pick {
+  border-color: var(--incorrect);
+  background: var(--incorrect-dim);
+}
+
+.rationale-row-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  justify-content: space-between;
+}
+
+.rationale-text {
+  font-weight: 600;
+}
+
+.badge-row {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  font-size: var(--step--1);
+  font-weight: 700;
+  padding: 0.2rem var(--space-2);
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+
+.badge-correct,
+.badge-your-correct {
+  background: var(--correct-dim);
+  color: var(--correct);
+  border-color: var(--correct);
+}
+
+.badge-wrong {
+  background: var(--incorrect-dim);
+  color: var(--incorrect);
+  border-color: var(--incorrect);
+}
+
+.rationale-extra {
+  font-size: var(--step--1);
+  color: var(--text-muted);
+}
+
+.rationale-body {
+  margin: var(--space-2) 0 0;
+  color: var(--text);
+}
+
+.reference {
+  font-size: var(--step--1);
+  color: var(--text-muted);
+  border-top: 1px dashed var(--border);
+  padding-top: var(--space-3);
+  margin: var(--space-2) 0 var(--space-4);
+}
+
+/* --------------------------------------------------------------------- */
+/* build_list                                                            */
+/* --------------------------------------------------------------------- */
+
+.build-list {
+  list-style: none;
+  margin: 0 0 var(--space-4);
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.build-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  padding: var(--space-3);
+}
+
+.build-handle {
+  color: var(--text-faint);
+  cursor: grab;
+}
+
+.build-position {
+  font-weight: 700;
+  color: var(--accent);
+  min-width: 1.6rem;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.build-text {
+  flex: 1;
+}
+
+.build-controls {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.move-btn {
+  min-width: var(--tap);
+  min-height: var(--tap);
+  padding: 0;
+  font-size: 1.1rem;
+}
+
+.move-btn:disabled {
+  opacity: 0.35;
+}
+
+.feedback-order {
+  margin: 0 0 var(--space-3);
+  padding-left: 1.4rem;
+}
+
+.feedback-order li {
+  margin-bottom: var(--space-1);
+}
+
+/* --------------------------------------------------------------------- */
+/* drag_drop                                                             */
+/* --------------------------------------------------------------------- */
+
+.dd-pool,
+.dd-column {
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+  margin-bottom: var(--space-3);
+  background: var(--surface);
+  min-height: calc(var(--tap) + var(--space-3));
+}
+
+.dd-heading {
+  margin: 0 0 var(--space-2);
+  font-size: var(--step--1);
+  color: var(--text-muted);
+}
+
+.dd-pool-items,
+.dd-column-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  min-height: var(--tap);
+}
+
+.dd-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--space-3);
+}
+
+.dd-item {
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-sm);
+  background: var(--accent-dim);
+  color: var(--text);
+  padding: var(--space-2) var(--space-3);
+  min-height: var(--tap);
+  display: flex;
+  align-items: center;
+  cursor: grab;
+  user-select: none;
+}
+
+.dd-item:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------- */
+/* options_table                                                         */
+/* --------------------------------------------------------------------- */
+
+.options-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: var(--space-4);
+  background: var(--surface);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.options-table th,
+.options-table td {
+  border: 1px solid var(--border);
+  padding: var(--space-2) var(--space-3);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.options-table thead th {
+  background: var(--raised);
+  font-size: var(--step--1);
+  color: var(--text-muted);
+}
+
+.options-table .row-label {
+  font-weight: 600;
+  font-size: var(--step-0);
+}
+
+.options-table .ot-cell {
+  text-align: center;
+}
+
+.options-table input[type="radio"] {
+  width: 1.3rem;
+  height: 1.3rem;
+  accent-color: var(--accent);
+}
+
+/* Below 600px a data-table becomes unreadable, so it collapses into
+   stacked cards: each row becomes a block, and each cell grows a label
+   pulled from its `data-label` attribute via CSS generated content (this
+   is a browser rendering feature reading a plain attribute value, not
+   markup injection -- nothing here ever goes through innerHTML). */
+@media (max-width: 599px) {
+  .options-table,
+  .options-table thead,
+  .options-table tbody,
+  .options-table tr,
+  .options-table th,
+  .options-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .options-table thead {
+    display: none;
+  }
+
+  .options-table tr {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-3);
+    padding: var(--space-2) var(--space-3);
+  }
+
+  .options-table .row-label {
+    border: none;
+    padding: var(--space-2) 0;
+  }
+
+  .options-table .ot-cell {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: none;
+    border-top: 1px solid var(--border);
+    text-align: left;
+  }
+
+  .options-table .ot-cell::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: var(--text-muted);
+  }
+}
+
+/* --------------------------------------------------------------------- */
+/* Summary view                                                          */
+/* --------------------------------------------------------------------- */
+
+.summary-score {
+  font-size: var(--step-2);
+  font-weight: 600;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.summary-elapsed {
+  color: var(--text-muted);
+  margin-top: calc(var(--space-3) * -1);
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.domain-breakdown,
+.quadrant-breakdown,
+.missed-list {
+  padding-left: 1.3rem;
+}
+
+.domain-breakdown li,
+.quadrant-breakdown li,
+.missed-list li {
+  margin-bottom: var(--space-2);
+}
+
+.missed-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding-left: 0;
+  list-style: none;
+}
+
+.missed-question {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  background: var(--surface);
+}
+
+/* --------------------------------------------------------------------- */
+/* Panels (shared shell for dashboard sections)                          */
+/* --------------------------------------------------------------------- */
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  margin: 0 0 var(--space-4);
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+.section-heading {
+  margin-bottom: var(--space-1);
+}
+
+/* --------------------------------------------------------------------- */
+/* Heatmaps                                                              */
+/* --------------------------------------------------------------------- */
+
+.heatmaps-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.heatmap-host {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+}
+
+.heatmap-host h3 {
+  margin-top: 0;
+}
+
+.heatmap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.hm-row-main {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.hm-toggle {
+  min-width: 1.9rem;
+  min-height: 1.9rem;
+  padding: 0;
+  font-size: var(--step--1);
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.hm-toggle-spacer {
+  display: inline-block;
+  width: 1.9rem;
+  flex-shrink: 0;
+}
+
+.hm-label {
+  flex: 1;
+  font-size: var(--step-0);
+}
+
+.hm-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  min-width: 5.75rem;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  line-height: 1.25;
+  border: 1px solid transparent;
+}
+
+.hm-value {
+  font-weight: 700;
+  font-size: var(--step--1);
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.hm-count {
+  font-size: 0.7rem;
+  opacity: 0.85;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Accuracy ramp: low to high, built entirely from the app's three
+   accuracy-relevant semantic tokens (incorrect/fragile/correct) rather than
+   new hues -- poor borrows the incorrect red, fair the fragile amber, and
+   good/great are two intensities of the same correct green so "great" reads
+   as more of the same good news, not a different state. */
+.hm-poor { background: var(--incorrect-dim); color: var(--incorrect); }
+.hm-fair { background: var(--fragile-dim); color: var(--fragile); }
+.hm-good { background: var(--correct-dim); color: var(--correct); }
+.hm-great { background: var(--correct-dim-strong); color: var(--correct); }
+
+/* Insufficient data: --insufficient is a flat neutral that sits OFF the
+   accuracy ramp entirely (it is not "a greyer version of poor"), plus a
+   dashed border so it reads as a distinct state even in greyscale or to a
+   colour-blind reader, not a low point on the colour scale. The value text
+   itself also always reads "Not enough data" rather than a number -- see
+   lib/heatmap.js -- so the state never depends on colour alone. */
+.hm-insufficient {
+  background: var(--insufficient);
+  color: var(--text-muted);
+  border: 1px dashed var(--border-strong);
+}
+
+.hm-children {
+  margin: var(--space-1) 0 var(--space-1) 2.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  border-left: 2px solid var(--border);
+  padding-left: var(--space-3);
+}
+
+.hm-child-row .hm-label {
+  font-size: var(--step--1);
+  color: var(--text-muted);
+}
+
+/* --------------------------------------------------------------------- */
+/* The confidence matrix -- the signature element                       */
+/* --------------------------------------------------------------------- */
+
+.confidence-matrix-panel {
+  border-color: var(--border-strong);
+}
+
+.cm-intro {
+  margin-bottom: var(--space-4);
+}
+
+.cm-grid {
+  display: grid;
+  grid-template-columns: minmax(4.5rem, auto) 1fr 1fr;
+  grid-template-rows: auto 1fr 1fr;
+  gap: var(--space-2);
+  align-items: stretch;
+}
+
+.cm-corner {
+  /* empty spacer cell at the grid's top-left corner */
+}
+
+.cm-axis {
+  display: flex;
+  align-items: center;
+  font-size: var(--step--1);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.cm-axis-col {
+  justify-content: center;
+  text-align: center;
+  padding: 0 var(--space-1) var(--space-1);
+}
+
+.cm-axis-row {
+  writing-mode: horizontal-tb;
+  text-align: right;
+  justify-content: flex-end;
+  padding-right: var(--space-2);
+}
+
+.cm-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  min-height: 6.5rem;
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--raised);
+  text-align: center;
+}
+
+.cm-cell-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--text-muted);
+}
+
+.cm-count {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: var(--step-4);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.cm-cell-label {
+  font-size: var(--step--1);
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* The three quiet quadrants: same neutral surface, no colour identity of
+   their own, so nothing in the matrix competes with the misconception
+   cell. Correctness/confidence are already carried by the row/column axis
+   labels and each cell's own name -- colour is not required to distinguish
+   them, and adding it would dilute the one cell that must stay loud. */
+.cm-mastered .cm-count,
+.cm-fragile .cm-count,
+.cm-known-gap .cm-count {
+  color: var(--text);
+}
+
+/* The misconception cell: the one alarm in the entire interface. */
+.cm-misconception {
+  border-color: var(--misconception);
+  background: var(--misconception-dim);
+}
+
+.cm-misconception .cm-count,
+.cm-misconception .cm-cell-head,
+.cm-misconception .cm-cell-label {
+  color: var(--misconception);
+}
+
+.cm-caption {
+  margin: var(--space-4) 0 var(--space-2);
+  color: var(--text);
+}
+
+.cm-drill-link {
+  background: none;
+  border: none;
+  padding: 0;
+  min-height: var(--tap);
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cm-drill-link:hover:not(:disabled) {
+  color: var(--accent-hover);
+}
+
+.cm-drill-link:disabled {
+  color: var(--text-faint);
+  text-decoration: none;
+}
+
+@media (max-width: 400px) {
+  .cm-grid {
+    grid-template-columns: minmax(3.4rem, auto) 1fr 1fr;
+    gap: var(--space-1);
+  }
+
+  .cm-cell {
+    min-height: 5.5rem;
+    padding: var(--space-2);
+  }
+
+  .cm-count {
+    font-size: var(--step-3);
+  }
+}
+
+/* --------------------------------------------------------------------- */
+/* Readiness                                                             */
+/* --------------------------------------------------------------------- */
+
+/* The composite is the one number on this page a student actually wants, so
+   it is set at display size with the section breakdown deliberately quieter
+   beneath it. The em dash placeholder occupies the same slot at the same size
+   as a real score would, so a profile that has not earned a composite yet
+   sees a shape it recognizes as "not yet" rather than a missing element. */
+.composite-value {
+  font-size: var(--step-4, var(--step-3));
+  font-weight: 700;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+  margin: var(--space-1) 0 0;
+}
+
+.composite-insufficient {
+  color: var(--text-muted);
+}
+
+.composite-label {
+  margin: 0 0 var(--space-3);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: var(--step--1);
+}
+
+.score-sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+  gap: var(--space-3);
+  margin: var(--space-3) 0;
+}
+
+.score-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-2, var(--surface));
+}
+
+.score-section-name {
+  font-size: var(--step--1);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.score-section-value {
+  font-size: var(--step-2);
+  font-weight: 700;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+}
+
+.score-section-detail {
+  font-size: var(--step--1);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.score-section.is-insufficient .score-section-value,
+.score-section.is-insufficient .score-section-detail {
+  color: var(--text-muted);
+}
+
+.readiness-caption {
+  border-top: 1px dashed var(--border);
+  padding-top: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+/* --------------------------------------------------------------------- */
+/* Trend chart                                                           */
+/* --------------------------------------------------------------------- */
+
+.trend-chart {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+}
+
+.trend-grid {
+  stroke: var(--border);
+  stroke-width: 1;
+}
+
+.trend-line {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+
+.trend-point {
+  fill: var(--accent);
+}
+
+/* --------------------------------------------------------------------- */
+/* Weakest topics                                                        */
+/* --------------------------------------------------------------------- */
+
+.weakest-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.weakest-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+}
+
+.weakest-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.weakest-label {
+  font-weight: 600;
+}
+
+.weakest-stat {
+  font-size: var(--step--1);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* --------------------------------------------------------------------- */
+/* Mock exam banner + timer                                              */
+/* --------------------------------------------------------------------- */
+
+.mock-banner {
+  background: var(--incorrect-dim);
+  border: 1px solid var(--incorrect);
+  color: var(--incorrect);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  font-weight: 600;
+  margin-bottom: var(--space-3);
+}
+
+.mock-timer {
+  font-weight: 700;
+  font-size: var(--step-1);
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  margin-bottom: var(--space-4);
+  color: var(--text);
+}
+
+/* Which section you are in, and whether you are keeping ACT pace. Quiet by
+   default -- it is reference information, not an alarm -- and only picks up
+   the warning colour once you are actually behind, so the state change is
+   the signal rather than the element's presence. */
+.mock-section {
+  font-size: var(--step--1);
+  color: var(--text-muted);
+  margin-bottom: var(--space-2);
+}
+
+.mock-section.is-behind {
+  color: var(--incorrect);
+  font-weight: 600;
+}
+
+/* --------------------------------------------------------------------- */
+/* Browse view                                                           */
+/* --------------------------------------------------------------------- */
+
+.browse-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.browse-results {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.browse-row {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  padding: var(--space-3) var(--space-4);
+}
+
+/* Column, not row: a long question stem next to a nowrap-ish metadata tag
+   inside a single flex row fights over width -- a bare `flex: 1` sibling
+   has no min-width floor other than its longest unbreakable word, so a
+   flex row here would rather crush the stem to one word per line than let
+   the metadata wrap. Stacking avoids that fight entirely and reads fine at
+   every width. */
+.browse-row-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-1);
+}
+
+.browse-toggle {
+  background: none;
+  border: none;
+  text-align: left;
+  font-weight: 600;
+  padding: var(--space-1) 0;
+  min-height: var(--tap);
+  width: 100%;
+  color: var(--text);
+}
+
+.browse-toggle:hover {
+  color: var(--accent);
+}
+
+.browse-meta {
+  font-size: var(--step--1);
+  color: var(--text-muted);
+}
+
+.browse-detail {
+  margin-top: var(--space-3);
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-3);
+}
+
+.history-list {
+  padding-left: 1.3rem;
+  font-size: var(--step-0);
+}
+
+.history-list li {
+  margin-bottom: var(--space-1);
+}
+
+/* --------------------------------------------------------------------- */
+/* Flag review                                                           */
+/* --------------------------------------------------------------------- */
+
+.flag-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.flag-row-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  padding: var(--space-4);
+}
+
+.flag-source {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  background: var(--raised);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  overflow-wrap: anywhere;
+}
+
+.flag-row-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+/* --------------------------------------------------------------------- */
+/* Danger zone (Settings -- reset progress)                              */
+/* --------------------------------------------------------------------- */
+
+.danger-zone {
+  border-color: var(--incorrect);
+}
+
+.danger-zone legend {
+  color: var(--incorrect);
+}
+
+/* --------------------------------------------------------------------- */
+/* Profile picker (#/profiles)                                          */
+/* --------------------------------------------------------------------- */
+
+.profiles-body {
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+.profiles-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: var(--space-4);
+}
+
+.profile-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-5);
+}
+
+.profile-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  width: 8rem;
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: var(--text);
+}
+
+.profile-swatch {
+  width: 100%;
+  min-height: 96px;
+  aspect-ratio: 1 / 1;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--step-3);
+  font-weight: 600;
+  color: var(--on-swatch);
+  border: 2px solid transparent;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.profile-tile:hover .profile-swatch {
+  border-color: var(--border-strong);
+}
+
+.profile-tile-active .profile-swatch {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-dim);
+}
+
+.profile-tile-active-label {
+  font-size: var(--step--1);
+  color: var(--accent);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.profile-swatch-add {
+  background: var(--raised);
+  border: 2px dashed var(--border);
+  color: var(--text-muted);
+  font-size: var(--step-4);
+}
+
+.profile-tile:focus-visible .profile-swatch {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.profile-tile-name {
+  font-weight: 600;
+  font-size: var(--step-0);
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.profile-tile-edit {
+  width: 9rem;
+}
+
+.profile-tile-edit input[type="text"] {
+  width: 100%;
+  min-height: var(--tap);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0 var(--space-2);
+  font: inherit;
+  text-align: center;
+  background: var(--raised);
+  color: var(--text);
+}
+
+.profile-edit-actions {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.profile-create-form {
+  max-width: 26rem;
+  margin: 0 auto;
+}
+
+.color-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.color-swatch-btn {
+  width: var(--tap);
+  height: var(--tap);
+  border-radius: 50%;
+  border: 3px solid transparent;
+  padding: 0;
+  cursor: pointer;
+}
+
+.color-swatch-btn.selected {
+  border-color: var(--text);
+}
+
+.profile-form-actions {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+/* --------------------------------------------------------------------- */
+/* Small-viewport tightening (360px and up)                             */
+/* --------------------------------------------------------------------- */
+
+@media (max-width: 400px) {
+  .app-header-inner {
+    padding: 0 var(--space-3);
+  }
+
+  .app-main {
+    padding: var(--space-3) var(--space-3) var(--space-8);
+  }
+
+  .heatmaps-wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .hm-row-main {
+    flex-wrap: wrap;
+  }
+
+  .hm-cell {
+    min-width: 4.5rem;
+  }
+
+  .weakest-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .weight-row {
+    flex-wrap: wrap;
+  }
+
+  .profile-chip {
+    max-width: 8.5rem;
+  }
+
+  .profile-grid {
+    gap: var(--space-3);
+  }
+
+  .profile-tile,
+  .profile-tile-edit {
+    width: 6.5rem;
+  }
+}
+
+@media (max-width: 719px) {
+  .heatmaps-wrap {
+    grid-template-columns: 1fr;
+  }
+}

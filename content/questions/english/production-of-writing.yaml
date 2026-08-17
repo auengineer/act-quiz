@@ -1,0 +1,1347 @@
+# English -- Production of Writing.
+#
+# These are the questions that are not about grammar at all: transitions,
+# whether a sentence earns its place, where it belongs, and whether a proposed
+# revision accomplishes a stated goal. Every "writer's goal" item states the
+# goal explicitly in the stem, exactly as the real test does, because the right
+# answer is the one that meets THAT goal -- not the one that is best written.
+
+questions:
+  - id: eng-075
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, transitions]
+    difficulty: 1
+    stem: |
+      The prototype passed every stress test the lab could devise.
+      [Therefore,] it failed within an hour of its first day in the field.
+
+      Which choice best corrects the bracketed transition?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Therefore, (no change)"
+        correct: false
+        rationale: >
+          "Therefore" signals that the second fact follows from the first, but
+          passing every test does not lead to failing immediately.
+      - text: "Consequently,"
+        correct: false
+        rationale: >
+          A synonym for "therefore" with the same backwards logic.
+      - text: "Moreover,"
+        correct: false
+        rationale: >
+          "Moreover" adds a similar point; a failure is not more of the same as
+          a success.
+      - text: "Even so,"
+        correct: true
+        rationale: >
+          The two facts are in tension -- it passed everything, yet it failed --
+          so a concessive transition is what the sentence needs.
+
+  - id: eng-076
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, transitions]
+    difficulty: 1
+    stem: |
+      Rainfall in the basin has dropped by a third since 1990. [In addition,]
+      the water table has fallen nearly nine meters over the same period.
+
+      Which choice best corrects the bracketed transition?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "In addition, (no change)"
+        correct: true
+        rationale: >
+          Both sentences report a decline in the same direction; an additive
+          transition is exactly right.
+      - text: "Nevertheless,"
+        correct: false
+        rationale: >
+          Signals contrast where the two facts agree.
+      - text: "For instance,"
+        correct: false
+        rationale: >
+          The falling water table is a second measurement, not an example of
+          reduced rainfall.
+      - text: "In contrast,"
+        correct: false
+        rationale: >
+          Again asserts an opposition that the data do not contain.
+
+  - id: eng-077
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, transitions]
+    difficulty: 2
+    stem: |
+      Most commercial vanilla is synthesized from wood pulp byproducts.
+      [However,] some producers still hand-pollinate orchids and cure the
+      pods for months.
+
+      Which choice best corrects the bracketed transition?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "However, (no change)"
+        correct: true
+        rationale: >
+          The second sentence describes the minority practice that stands
+          against the norm just stated -- a genuine contrast.
+      - text: "Similarly,"
+        correct: false
+        rationale: >
+          Hand-pollinating orchids is the opposite of synthesizing from wood
+          pulp, not a parallel case.
+      - text: "As a result,"
+        correct: false
+        rationale: >
+          Synthetic production is not the cause of traditional curing.
+      - text: "In other words,"
+        correct: false
+        rationale: >
+          The second sentence is new information, not a restatement.
+
+  - id: eng-078
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, transitions]
+    difficulty: 2
+    stem: |
+      The soil in the plot had been compacted by decades of tractor traffic.
+      [Therefore,] the roots could not penetrate below about twenty
+      centimeters.
+
+      Which choice best corrects the bracketed transition?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Therefore, (no change)"
+        correct: true
+        rationale: >
+          Compaction causes shallow rooting; a causal transition states that
+          relationship correctly.
+      - text: "Nonetheless,"
+        correct: false
+        rationale: >
+          Implies the shallow roots happened in spite of the compaction.
+      - text: "Meanwhile,"
+        correct: false
+        rationale: >
+          A time relationship, which loses the causation entirely.
+      - text: "For example,"
+        correct: false
+        rationale: >
+          Shallow roots are a consequence, not an instance, of compaction.
+
+  - id: eng-079
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, transitions]
+    difficulty: 2
+    stem: |
+      Several bird species have shifted their ranges northward in recent
+      decades. [Likewise,] the pied flycatcher now breeds two hundred
+      kilometers farther north than it did in 1980.
+
+      Which choice best corrects the bracketed transition?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Likewise, (no change)"
+        correct: false
+        rationale: >
+          "Likewise" introduces a parallel case, but the flycatcher is one of
+          the species already referred to, not a separate parallel.
+      - text: "On the other hand,"
+        correct: false
+        rationale: >
+          No contrast exists between the general claim and its supporting
+          case.
+      - text: "The pied flycatcher, for example,"
+        correct: true
+        rationale: >
+          The second sentence supplies a specific instance of the general
+          claim, which is what an exemplifying transition marks.
+      - text: "Regardless,"
+        correct: false
+        rationale: >
+          Dismisses the first sentence rather than illustrating it.
+
+  - id: eng-080
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, transitions]
+    difficulty: 3
+    stem: |
+      The museum acquired the collection in 1962 but did not catalog it until
+      2004. [In the meantime,] researchers requesting access were routinely
+      turned away.
+
+      Which choice best corrects the bracketed transition?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "In the meantime, (no change)"
+        correct: true
+        rationale: >
+          The first sentence establishes a forty-two-year gap; "In the
+          meantime" places the second sentence inside it.
+      - text: "Afterward,"
+        correct: false
+        rationale: >
+          Puts the refusals after 2004, contradicting the point that the
+          backlog caused them.
+      - text: "By comparison,"
+        correct: false
+        rationale: >
+          Nothing is being compared.
+      - text: "Admittedly,"
+        correct: false
+        rationale: >
+          A concessive that implies the writer is granting a point against
+          their own argument, which does not fit.
+
+  - id: eng-081
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, transitions]
+    difficulty: 3
+    stem: |
+      Critics argued the ordinance would drive small vendors out of the
+      market. [In fact,] the number of licensed stalls rose by forty percent
+      in the two years after it took effect.
+
+      Which choice best corrects the bracketed transition?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "In fact, (no change)"
+        correct: true
+        rationale: >
+          "In fact" introduces evidence that overturns the expectation just
+          described -- precisely what the rising stall count does.
+      - text: "Accordingly,"
+        correct: false
+        rationale: >
+          Suggests the growth followed FROM the critics' prediction, which it
+          contradicts.
+      - text: "Furthermore,"
+        correct: false
+        rationale: >
+          Adds to the critics' case rather than refuting it.
+      - text: "Otherwise,"
+        correct: false
+        rationale: >
+          Sets up an alternative condition, which is not the relationship here.
+
+  - id: eng-082
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, transitions]
+    difficulty: 2
+    stem: |
+      The kiln must reach 1,280 degrees for the glaze to mature. [Thus,] the
+      firing schedule allows twelve hours of gradual climb before the final
+      soak.
+
+      Which choice best corrects the bracketed transition?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Thus, (no change)"
+        correct: true
+        rationale: >
+          The schedule is designed BECAUSE of the temperature requirement -- a
+          straightforward cause-to-consequence link.
+      - text: "Instead,"
+        correct: false
+        rationale: >
+          Implies the schedule replaces the temperature requirement.
+      - text: "Still,"
+        correct: false
+        rationale: >
+          A concessive, but nothing is being conceded.
+      - text: "Specifically,"
+        correct: false
+        rationale: >
+          The second sentence is a consequence, not a narrowing of the first.
+
+  - id: eng-083
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, transitions]
+    difficulty: 3
+    stem: |
+      Early telescopes suffered badly from chromatic aberration. [Thus,]
+      Newton abandoned lenses altogether and built the first practical
+      reflecting telescope around a curved mirror.
+
+      Which choice best corrects the bracketed transition?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Thus, (no change)"
+        correct: false
+        rationale: >
+          The logic is causal, but "Thus" makes Newton's radical redesign sound
+          like a routine deduction rather than a response to a problem.
+      - text: "By contrast,"
+        correct: false
+        rationale: >
+          Contrast is wrong; the aberration is the reason for the redesign.
+      - text: "To get around the problem,"
+        correct: true
+        rationale: >
+          Keeps the causal link and names what the second sentence actually
+          does -- solve the defect described in the first.
+      - text: "Similarly,"
+        correct: false
+        rationale: >
+          A mirror-based design is not similar to a lens-based one; it is the
+          alternative to it.
+
+  - id: eng-084
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, transitions]
+    difficulty: 1
+    stem: |
+      The trail crew replaced the washed-out footbridge in June. [Finally,]
+      they rebuilt the two switchbacks above it in July.
+
+      Which choice best corrects the bracketed transition?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Finally, (no change)"
+        correct: false
+        rationale: >
+          "Finally" marks the last item in a sequence, but nothing indicates
+          the switchbacks were the end of the work.
+      - text: "In July, they then"
+        correct: false
+        rationale: >
+          "In July" and "then" both mark the sequence, making one redundant --
+          and "July" already appears at the end of the sentence.
+      - text: "Nevertheless,"
+        correct: false
+        rationale: >
+          The two tasks are consecutive, not opposed.
+      - text: "The following month,"
+        correct: true
+        rationale: >
+          States the sequence accurately without claiming the work ended there.
+
+  - id: eng-085
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, add-delete-revise]
+    difficulty: 1
+    stem: |
+      The paragraph explains how sourdough starters maintain a stable
+      community of yeast and bacteria over decades of daily feeding.
+
+      The writer is considering adding this sentence:
+
+        "My grandmother kept a starter in a blue ceramic crock."
+
+      Should the sentence be added?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Yes, because it gives the paragraph a personal touch."
+        correct: false
+        rationale: >
+          A personal touch is not a reason to add material that has nothing to
+          do with the paragraph's subject.
+      - text: "Yes, because it shows that starters really do last for decades."
+        correct: false
+        rationale: >
+          The sentence says nothing about how long the starter lasted; the
+          crock's color proves nothing.
+      - text: "No, because it does not address the microbial stability the paragraph explains."
+        correct: true
+        rationale: >
+          Added material has to serve the paragraph's actual focus, and an
+          anecdote about a crock does not.
+      - text: "No, because the paragraph should not mention sourdough more than once."
+        correct: false
+        rationale: >
+          Repetition of the topic is not the problem -- irrelevance is.
+
+  - id: eng-086
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, add-delete-revise]
+    difficulty: 2
+    stem: |
+      A paragraph describes how the city's flood tunnels divert stormwater
+      away from the historic district.
+
+      The writer is considering deleting the following sentence:
+
+        "The tunnels can move roughly 40,000 liters per second at peak flow."
+
+      Should it be deleted?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Yes, because the exact figure is too technical for general readers."
+        correct: false
+        rationale: >
+          A single concrete number is not too technical, and difficulty alone
+          is never the test.
+      - text: "No, because it quantifies the diversion capacity the paragraph describes."
+        correct: true
+        rationale: >
+          The sentence supplies the specific evidence that makes the
+          paragraph's general claim meaningful.
+      - text: "Yes, because it repeats information given earlier in the paragraph."
+        correct: false
+        rationale: >
+          Nothing in the described paragraph gives a capacity figure, so there
+          is nothing being repeated.
+      - text: "No, because it introduces an interesting comparison to other cities."
+        correct: false
+        rationale: >
+          The sentence makes no comparison to other cities at all.
+
+  - id: eng-087
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, add-delete-revise]
+    difficulty: 2
+    stem: |
+      The essay argues that public libraries have become the primary provider
+      of internet access in rural counties.
+
+      Which addition would most strengthen that argument?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "A description of how quiet most library reading rooms are."
+        correct: false
+        rationale: >
+          Atmosphere has no bearing on whether libraries provide internet
+          access.
+      - text: "A history of the Dewey Decimal System."
+        correct: false
+        rationale: >
+          Interesting but entirely disconnected from the claim.
+      - text: "A note that many libraries also host book clubs."
+        correct: false
+        rationale: >
+          Another library service, but not evidence about internet access.
+      - text: "Survey data on the share of rural households whose only broadband access is at a library."
+        correct: true
+        rationale: >
+          Direct evidence for the exact claim being made -- that libraries are
+          the PRIMARY provider.
+
+  - id: eng-088
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, add-delete-revise]
+    difficulty: 3
+    stem: |
+      A paragraph explains that the composer wrote the quartet in six weeks
+      while recovering from an illness that had silenced him for two years.
+
+      The writer wants to add a sentence emphasizing how remarkable that pace
+      was. Which choice best accomplishes that goal?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "The quartet is in four movements."
+        correct: false
+        rationale: >
+          A structural fact with no bearing on the speed of composition.
+      - text: "His previous three quartets had each taken more than a year."
+        correct: true
+        rationale: >
+          Supplies the comparison that makes six weeks read as extraordinary
+          rather than as a bare number.
+      - text: "He had studied composition in Vienna as a young man."
+        correct: false
+        rationale: >
+          Biography, not evidence about pace.
+      - text: "The illness was never precisely diagnosed."
+        correct: false
+        rationale: >
+          Elaborates the illness rather than the achievement.
+
+  - id: eng-089
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, add-delete-revise]
+    difficulty: 2
+    stem: |
+      A paragraph traces how the mill town's population fell from 12,000 to
+      3,000 after the plant closed.
+
+      The writer is considering deleting the following sentence:
+
+        "The plant's smokestacks were visible from nearly every street."
+
+      Should it be deleted?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "No, because it conveys how central the plant was to the town."
+        correct: true
+        rationale: >
+          The detail is not decoration: a plant visible from everywhere is a
+          plant the town was built around, which is exactly why its closing
+          emptied the place.
+      - text: "Yes, because the paragraph is about population, not architecture."
+        correct: false
+        rationale: >
+          The sentence is about the plant's dominance, which is the cause of
+          the population change.
+      - text: "No, because the smokestacks are mentioned again later."
+        correct: false
+        rationale: >
+          Nothing in the prompt indicates a later mention, and a later mention
+          would be an argument for deleting this one anyway.
+      - text: "Yes, because it interrupts the sequence of population figures."
+        correct: false
+        rationale: >
+          A relevant detail between figures is not an interruption.
+
+  - id: eng-090
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, add-delete-revise]
+    difficulty: 3
+    stem: |
+      An essay claims that the city's bike-share program reduced downtown car
+      trips.
+
+      Which addition would most strengthen that claim?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "The number of bike-share memberships sold in the first year."
+        correct: false
+        rationale: >
+          Memberships show uptake of the program, not that CAR trips fell --
+          new riders might all be former bus riders or pedestrians.
+      - text: "The average length of a bike-share trip."
+        correct: false
+        rationale: >
+          Says nothing about what mode those trips replaced.
+      - text: "Traffic counts at downtown entry points before and after the program launched."
+        correct: true
+        rationale: >
+          Measures the outcome the claim is actually about, with a
+          before-and-after comparison.
+      - text: "A quote from a rider who enjoys the program."
+        correct: false
+        rationale: >
+          One person's experience cannot establish a citywide change.
+
+  - id: eng-091
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, add-delete-revise]
+    difficulty: 1
+    stem: |
+      A paragraph explains the three stages of a monarch butterfly's
+      multi-generational migration.
+
+      The writer is considering adding this sentence:
+
+        "Butterflies are insects."
+
+      Should the sentence be added?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Yes, because readers may not know what a butterfly is."
+        correct: false
+        rationale: >
+          The sentence tells the reader nothing they do not already know.
+      - text: "No, because it states something obvious and adds nothing to the migration discussion."
+        correct: true
+        rationale: >
+          Added material must contribute; a self-evident classification does
+          not.
+      - text: "Yes, because it sets up the biological framing of the paragraph."
+        correct: false
+        rationale: >
+          The paragraph's framing is migration, and nothing in it depends on
+          establishing that butterflies are insects.
+      - text: "No, because the paragraph is about a different species."
+        correct: false
+        rationale: >
+          The paragraph is about monarchs, which are butterflies -- the problem
+          is triviality, not mismatch.
+
+  - id: eng-092
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, add-delete-revise]
+    difficulty: 3
+    stem: |
+      A paragraph argues that the new bus lanes cut average crosstown travel
+      time.
+
+      The writer is considering deleting this sentence:
+
+        "The lanes were painted a distinctive red so drivers would notice them."
+
+      Should it be deleted?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "No, because the red paint is what made the lanes faster."
+        correct: false
+        rationale: >
+          Nothing in the paragraph establishes that; visibility and travel time
+          are separate claims.
+      - text: "No, because every design detail belongs in a paragraph about the lanes."
+        correct: false
+        rationale: >
+          Relevance to the paragraph's ARGUMENT is the test, not relevance to
+          its subject.
+      - text: "Yes, because a paragraph must never contain more than three sentences."
+        correct: false
+        rationale: >
+          No such rule exists.
+      - text: "Yes, because it describes the lanes' appearance rather than supporting the claim about travel time."
+        correct: true
+        rationale: >
+          The paragraph's job is to support a claim about speed, and paint
+          color does not bear on it.
+
+  - id: eng-093
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, add-delete-revise]
+    difficulty: 2
+    stem: |
+      An article explains why the reservoir was drained for the first time in
+      sixty years.
+
+      Which addition would best serve that explanation?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "A list of fish species that live in the reservoir."
+        correct: false
+        rationale: >
+          Describes the reservoir, but not the reason for draining it.
+      - text: "The name of the engineer who designed the original dam."
+        correct: false
+        rationale: >
+          Historical color with no explanatory value for the decision.
+      - text: "A description of the seepage discovered in the dam's spillway foundation."
+        correct: true
+        rationale: >
+          Names the specific problem that would require draining -- the actual
+          explanation the article promises.
+      - text: "The reservoir's surface area in square kilometers."
+        correct: false
+        rationale: >
+          A measurement, not a cause.
+
+  - id: eng-094
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, add-delete-revise]
+    difficulty: 2
+    stem: |
+      A paragraph describes how a bookbinder repairs a damaged spine.
+
+      The writer wants to add a sentence conveying the patience the work
+      demands. Which choice best accomplishes that goal?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "The binder owns several sizes of bone folder."
+        correct: false
+        rationale: >
+          Lists a tool without saying anything about the pace of the work.
+      - text: "A single repair can take three days, most of it spent waiting for paste to dry between layers."
+        correct: true
+        rationale: >
+          Makes the demand concrete -- time spent waiting is patience made
+          visible.
+      - text: "Bookbinding is an old craft."
+        correct: false
+        rationale: >
+          Age is not patience.
+      - text: "The bindery smells strongly of wheat paste."
+        correct: false
+        rationale: >
+          Sensory detail unrelated to the stated goal.
+
+  - id: eng-095
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, sentence-and-paragraph-order]
+    difficulty: 2
+    stem: |
+      [1] The team lowered the probe through a borehole in the ice.
+      [2] Drilling the borehole took nine days of continuous work.
+      [3] At 800 meters the probe reached liquid water for the first time.
+      [4] The samples it returned contained microbes found nowhere else.
+
+      Where should Sentence 2 be placed?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Where it is now."
+        correct: false
+        rationale: >
+          The drilling happened BEFORE the lowering, so reporting it second
+          breaks the chronology the paragraph otherwise follows.
+      - text: "Before Sentence 1."
+        correct: true
+        rationale: >
+          The borehole has to exist before anything is lowered through it;
+          placing the drilling first restores the sequence.
+      - text: "After Sentence 3."
+        correct: false
+        rationale: >
+          Moves the drilling even further out of order.
+      - text: "After Sentence 4."
+        correct: false
+        rationale: >
+          Ends the paragraph on preparatory work, burying the discovery that is
+          clearly its point.
+
+  - id: eng-096
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, sentence-and-paragraph-order]
+    difficulty: 2
+    stem: |
+      [1] Most of the frescoes had been painted over in the eighteenth
+      century.
+      [2] Conservators began removing the overpaint in 1998.
+      [3] The chapel had stood unused for nearly two hundred years.
+      [4] Beneath it they found the original cycle almost entirely intact.
+
+      Where should Sentence 3 be placed?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Where it is now."
+        correct: false
+        rationale: >
+          It interrupts the sequence of removing overpaint and finding what lay
+          beneath.
+      - text: "Before Sentence 1."
+        correct: true
+        rationale: >
+          It supplies the background condition -- a long-disused chapel -- that
+          the rest of the paragraph builds on.
+      - text: "After Sentence 4."
+        correct: false
+        rationale: >
+          Trailing background after the discovery leaves the paragraph
+          deflating rather than concluding.
+      - text: "It should be deleted."
+        correct: false
+        rationale: >
+          The detail is relevant; only its position is wrong.
+
+  - id: eng-097
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, sentence-and-paragraph-order]
+    difficulty: 3
+    stem: |
+      [1] The result was a design that used one third the material of its
+      predecessor.
+      [2] Engineers began by asking why the frame needed to be rectangular at
+      all.
+      [3] They rebuilt the load path around a single diagonal member.
+      [4] That question turned out to have no good answer.
+
+      Which ordering of the sentences makes the paragraph most logical?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "1, 2, 4, 3"
+        correct: false
+        rationale: >
+          Opening with the result strands the reader before the problem has
+          been introduced.
+      - text: "2, 3, 4, 1"
+        correct: false
+        rationale: >
+          Sentence 4 answers the question raised in 2, so it cannot come after
+          the redesign it motivated.
+      - text: "2, 4, 3, 1"
+        correct: true
+        rationale: >
+          Question, answer, action taken, result -- each sentence depends on
+          the one before it.
+      - text: "3, 2, 4, 1"
+        correct: false
+        rationale: >
+          Starts with the solution, then backs into the question it answered.
+
+  - id: eng-098
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, sentence-and-paragraph-order]
+    difficulty: 2
+    stem: |
+      A paragraph about the harvest ends with the sentence: "By dusk the last
+      crate was loaded."
+
+      The writer wants to add this sentence somewhere in the paragraph:
+
+        "Every worker in the crew had started before sunrise."
+
+      Where does it belong?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "At the very end, after the final sentence."
+        correct: false
+        rationale: >
+          Ending on the start of the day undoes the closure the dusk image
+          creates.
+      - text: "Near the beginning, where the day's work is introduced."
+        correct: true
+        rationale: >
+          The paragraph runs from sunrise to dusk; the earlier moment belongs
+          at the earlier point.
+      - text: "Immediately before the final sentence."
+        correct: false
+        rationale: >
+          Jumping back to dawn one sentence before dusk creates a jarring
+          reversal.
+      - text: "It does not belong in the paragraph at all."
+        correct: false
+        rationale: >
+          The detail reinforces the paragraph's arc of a long day; only its
+          placement is in question.
+
+  - id: eng-099
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, sentence-and-paragraph-order]
+    difficulty: 3
+    stem: |
+      A three-paragraph essay is organized as follows:
+
+        Paragraph 1: how tide mills work
+        Paragraph 2: why nearly all of them were abandoned by 1900
+        Paragraph 3: the recent restoration of one mill in Cornwall
+
+      The writer wants to add a paragraph on the economics that made steam
+      power cheaper than tidal power. Where should it go?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Before Paragraph 1."
+        correct: false
+        rationale: >
+          Explaining why the technology lost out before explaining what it is
+          leaves the reader nothing to attach the economics to.
+      - text: "After Paragraph 3."
+        correct: false
+        rationale: >
+          Placing the cause of abandonment after the restoration reverses the
+          essay's chronology.
+      - text: "Between Paragraph 1 and Paragraph 2."
+        correct: true
+        rationale: >
+          The economics explain the abandonment, so they belong immediately
+          before the paragraph that reports it.
+      - text: "It does not fit the essay's structure."
+        correct: false
+        rationale: >
+          It bears directly on Paragraph 2's claim; there is a natural slot for
+          it.
+
+  - id: eng-100
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, sentence-and-paragraph-order]
+    difficulty: 1
+    stem: |
+      [1] First, the beans are spread on raised screens to dry.
+      [2] They are then hulled to remove the parchment layer.
+      [3] Finally, they are sorted by size and density before export.
+      [4] The cherries are pulped within hours of picking.
+
+      Where should Sentence 4 be placed?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Before Sentence 1."
+        correct: true
+        rationale: >
+          Pulping precedes drying, and Sentence 1's "First" signals that the
+          paragraph is walking the process in order.
+      - text: "Where it is now."
+        correct: false
+        rationale: >
+          It lands after "Finally", contradicting the explicit sequence
+          markers.
+      - text: "After Sentence 1."
+        correct: false
+        rationale: >
+          Still out of order -- the beans cannot be dried before the cherries
+          are pulped.
+      - text: "After Sentence 2."
+        correct: false
+        rationale: >
+          Further from the correct position, not closer.
+
+  - id: eng-101
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, sentence-and-paragraph-order]
+    difficulty: 3
+    stem: |
+      A paragraph opens: "The technique was not new." It then describes a
+      fifteenth-century manuscript showing the same joint.
+
+      Where should the following sentence be placed?
+
+        "Carpenters in the region had been cutting it for six hundred years."
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Immediately after the opening sentence, before the manuscript is described."
+        correct: false
+        rationale: >
+          It states the conclusion the manuscript is meant to establish,
+          spending the evidence before it is offered.
+      - text: "Immediately after the manuscript is described."
+        correct: true
+        rationale: >
+          The manuscript is the evidence; the six-hundred-year claim is what it
+          licenses, so the claim follows the proof.
+      - text: "Before the opening sentence."
+        correct: false
+        rationale: >
+          Displaces the topic sentence that frames the whole paragraph.
+      - text: "It should be deleted as redundant with the opening sentence."
+        correct: false
+        rationale: >
+          "Not new" is vague; six hundred years is specific. The second does
+          real work the first does not.
+
+  - id: eng-102
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, writers-goal]
+    difficulty: 2
+    stem: |
+      The writer wants to conclude a paragraph about an abandoned rail line by
+      emphasizing that the corridor is still legible in the landscape.
+
+      Which choice best accomplishes that goal?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "The line was formally abandoned in 1968."
+        correct: false
+        rationale: >
+          States the abandonment, which is already established, and says
+          nothing about visibility today.
+      - text: "Ridership had fallen every year since the war."
+        correct: false
+        rationale: >
+          Explains the closure rather than describing what remains.
+      - text: "A straight seam of pale grass still runs across three counties, visible from the air in any dry summer."
+        correct: true
+        rationale: >
+          Shows the corridor persisting in the landscape, in concrete terms
+          that a reader can picture.
+      - text: "Rail travel was once the region's dominant form of transport."
+        correct: false
+        rationale: >
+          Historical context, not present-day legibility.
+
+  - id: eng-103
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, writers-goal]
+    difficulty: 2
+    stem: |
+      The writer wants to open an essay by establishing that the phenomenon
+      under discussion is more common than readers expect.
+
+      Which choice best accomplishes that goal?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Synesthesia has fascinated researchers for over a century."
+        correct: false
+        rationale: >
+          Establishes scholarly interest, not prevalence.
+      - text: "Roughly one person in twenty-five experiences some form of synesthesia."
+        correct: true
+        rationale: >
+          A prevalence figure high enough to surprise is precisely what the
+          stated goal calls for.
+      - text: "Synesthesia takes many different forms."
+        correct: false
+        rationale: >
+          Variety is not frequency.
+      - text: "The term comes from Greek roots meaning 'joined perception.'"
+        correct: false
+        rationale: >
+          Etymology, which addresses none of the goal.
+
+  - id: eng-104
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, writers-goal]
+    difficulty: 3
+    stem: |
+      The writer wants to end a profile of a glassblower by suggesting that
+      her craft is more physically demanding than viewers realize.
+
+      Which choice best accomplishes that goal?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Her work has been shown in galleries on three continents."
+        correct: false
+        rationale: >
+          Speaks to reputation, not physical demand.
+      - text: "She has been blowing glass since she was nineteen."
+        correct: false
+        rationale: >
+          Duration of a career, not its difficulty.
+      - text: "The furnace runs at 1,150 degrees, and she stands in front of it turning a five-pound pipe for six hours a day."
+        correct: true
+        rationale: >
+          Heat, weight, and duration together make the physical cost concrete
+          in a way a viewer would not guess.
+      - text: "Glassblowing is an ancient art with roots in the Roman Empire."
+        correct: false
+        rationale: >
+          History, unrelated to the stated goal.
+
+  - id: eng-105
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, writers-goal]
+    difficulty: 2
+    stem: |
+      The writer wants a sentence that signals the essay is about to shift
+      from describing a problem to proposing a solution.
+
+      Which choice best accomplishes that goal?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "The problem, then, is severe and getting worse."
+        correct: false
+        rationale: >
+          Summarizes the problem without pivoting anywhere.
+      - text: "Several counties have reported the same pattern."
+        correct: false
+        rationale: >
+          Extends the description of the problem.
+      - text: "None of this is inevitable, and three towns have already shown what a fix looks like."
+        correct: true
+        rationale: >
+          Explicitly turns from the problem to remedies and previews what
+          follows.
+      - text: "It is worth asking how the situation became so bad."
+        correct: false
+        rationale: >
+          Turns toward CAUSES, not solutions.
+
+  - id: eng-106
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, writers-goal]
+    difficulty: 3
+    stem: |
+      The writer wants to acknowledge a genuine objection to the essay's
+      argument without abandoning it.
+
+      Which choice best accomplishes that goal?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Critics of this view have never examined the data closely."
+        correct: false
+        rationale: >
+          Dismisses the objection instead of acknowledging it.
+      - text: "Some readers may disagree, but that is their right."
+        correct: false
+        rationale: >
+          Gestures at disagreement without naming any objection or answering
+          it.
+      - text: "The evidence here is overwhelming and admits no serious challenge."
+        correct: false
+        rationale: >
+          Refuses to acknowledge an objection at all.
+      - text: "The sample is admittedly small; even so, the effect held in every one of the four independent replications."
+        correct: true
+        rationale: >
+          Concedes a real weakness in specific terms, then gives a specific
+          reason the argument survives it.
+
+  - id: eng-107
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, writers-goal]
+    difficulty: 2
+    stem: |
+      The writer wants to introduce a paragraph that will compare two
+      competing explanations for the same fossil evidence.
+
+      Which choice best accomplishes that goal?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "The fossils were found in a limestone bed in southern Alberta."
+        correct: false
+        rationale: >
+          Locates the find without signaling that a comparison is coming.
+      - text: "Paleontologists have offered two very different accounts of how the bones came to be arranged this way."
+        correct: true
+        rationale: >
+          Announces exactly the structure the paragraph will follow -- two
+          accounts, set against each other.
+      - text: "Fossil beds of this kind are rare."
+        correct: false
+        rationale: >
+          Establishes significance, not a comparison.
+      - text: "The specimens are held at the provincial museum."
+        correct: false
+        rationale: >
+          A custody detail with no bearing on the paragraph's purpose.
+
+  - id: eng-108
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, writers-goal]
+    difficulty: 3
+    stem: |
+      The writer wants to close an essay on urban beekeeping in a way that
+      returns to the image of the rooftop hive introduced in the opening
+      paragraph.
+
+      Which choice best accomplishes that goal?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Urban beekeeping has grown rapidly over the past decade."
+        correct: false
+        rationale: >
+          A general trend statement with no connection to the opening image.
+      - text: "Bees are essential pollinators for many food crops."
+        correct: false
+        rationale: >
+          True, but it neither closes the essay nor echoes the hive.
+      - text: "City ordinances vary widely on how many hives a rooftop may hold."
+        correct: false
+        rationale: >
+          Mentions rooftops, but as a regulatory aside rather than a return to
+          the image.
+      - text: "Six floors above the traffic, the hive will keep working through another season, indifferent to the city that carries it."
+        correct: true
+        rationale: >
+          Comes back to the specific rooftop hive and lets it carry the essay's
+          closing note.
+
+  - id: eng-109
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, writers-goal]
+    difficulty: 2
+    stem: |
+      The writer wants a sentence that makes clear the study's finding applies
+      only to a narrow population.
+
+      Which choice best accomplishes that goal?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "The finding held across all four testing sites."
+        correct: false
+        rationale: >
+          Emphasizes breadth, the opposite of the stated goal.
+      - text: "All participants were competitive swimmers between the ages of 18 and 22."
+        correct: true
+        rationale: >
+          Names the narrow population directly, which is what limits the
+          finding's reach.
+      - text: "The study ran for eighteen months."
+        correct: false
+        rationale: >
+          Duration says nothing about generalizability.
+      - text: "The results were statistically significant."
+        correct: false
+        rationale: >
+          Significance concerns whether the effect is real, not whom it applies
+          to.
+
+  - id: eng-110
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, opening-and-closing]
+    difficulty: 2
+    stem: |
+      An essay's body paragraphs cover: the collapse of the cod fishery, the
+      retraining programs that followed, and the towns that never recovered.
+
+      Which opening sentence best introduces the essay as a whole?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Cod are members of the family Gadidae."
+        correct: false
+        rationale: >
+          Taxonomy previews none of the essay's three concerns.
+      - text: "Retraining programs are a common response to industrial decline."
+        correct: false
+        rationale: >
+          Previews only the middle paragraph.
+      - text: "When the cod stocks collapsed, the region lost not just a fishery but the arrangement of work and place that had been built around it."
+        correct: true
+        rationale: >
+          Names the collapse, the disruption to work, and the fate of the
+          places -- all three threads, in one sentence.
+      - text: "The northern towns are beautiful in early autumn."
+        correct: false
+        rationale: >
+          Scene-setting unconnected to the essay's argument.
+
+  - id: eng-111
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, opening-and-closing]
+    difficulty: 3
+    stem: |
+      An essay argues that early photographic portraits changed how ordinary
+      people thought about their own faces.
+
+      Which concluding sentence best fits that argument?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Daguerre patented his process in 1839."
+        correct: false
+        rationale: >
+          A date, and one that belongs near the beginning if anywhere.
+      - text: "Photography has since become a vast industry."
+        correct: false
+        rationale: >
+          Wanders off the argument into commerce.
+      - text: "Portrait studios were common in most cities by 1860."
+        correct: false
+        rationale: >
+          Evidence, not conclusion -- and it repeats the body rather than
+          closing it.
+      - text: "For the first time, a face could be studied at leisure by the person who wore it, and that had consequences no one had thought to predict."
+        correct: true
+        rationale: >
+          Restates the essay's actual claim -- a change in self-perception --
+          and closes on its significance.
+
+  - id: eng-112
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, opening-and-closing]
+    difficulty: 2
+    stem: |
+      A profile of a wildfire lookout opens by describing her climbing the
+      tower stairs at dawn.
+
+      Which closing sentence best completes the frame?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Fire lookouts were once staffed across most of the western ranges."
+        correct: false
+        rationale: >
+          Historical breadth rather than a return to the individual.
+      - text: "She will climb them again tomorrow, and the day after, until the first snow closes the road."
+        correct: true
+        rationale: >
+          Returns to the exact image the profile opened on and extends it,
+          closing the frame.
+      - text: "Wildfire seasons have lengthened in recent decades."
+        correct: false
+        rationale: >
+          A trend statement that abandons the profile's subject.
+      - text: "The tower was built in 1934 by the Civilian Conservation Corps."
+        correct: false
+        rationale: >
+          Provenance detail, better suited to the middle of the piece.
+
+  - id: eng-113
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, opening-and-closing]
+    difficulty: 3
+    stem: |
+      An essay's body explains three separate reasons the canal project ran
+      over budget: unstable subsoil, a contractor's insolvency, and a change
+      in environmental rules midway through.
+
+      Which concluding sentence best fits?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "The unstable subsoil was the single greatest cause of the overrun."
+        correct: false
+        rationale: >
+          Elevates one of the three reasons over the others, a claim the essay
+          never makes.
+      - text: "Canals remain an efficient way to move bulk freight."
+        correct: false
+        rationale: >
+          Changes the subject from the overrun to canals in general.
+      - text: "No single failure explains the overrun; geology, finance, and regulation each took their share."
+        correct: true
+        rationale: >
+          Gathers all three causes and states the essay's actual conclusion --
+          that the cause was compound.
+      - text: "The project was eventually completed four years late."
+        correct: false
+        rationale: >
+          Adds a new fact rather than concluding from the ones given.
+
+  - id: eng-114
+    type: multiple_choice
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, opening-and-closing]
+    difficulty: 2
+    stem: |
+      A report's body compares maintenance costs for three heating systems and
+      recommends the middle-cost option.
+
+      Which opening sentence best introduces it?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "Heating a building in this climate is expensive."
+        correct: false
+        rationale: >
+          True but so general that it previews neither the comparison nor the
+          recommendation.
+      - text: "This report compares the ten-year maintenance costs of three heating systems and recommends one of them."
+        correct: true
+        rationale: >
+          States both what the report does and that it reaches a
+          recommendation, which is exactly the body's structure.
+      - text: "Boilers require annual inspection."
+        correct: false
+        rationale: >
+          A single maintenance fact, not an introduction.
+      - text: "The building was constructed in 1978."
+        correct: false
+        rationale: >
+          Background with no link to the comparison.

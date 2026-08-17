@@ -1,0 +1,391 @@
+# Mathematics -- Modeling.
+#
+# ACT reports Modeling as an overlay across the other Math categories rather
+# than as a separate block of items; this bank gives it its own reporting
+# category so it can be practiced directly (see content/catalog/domains.yaml).
+# The three subtopics are the three things a modeling question can ask: build
+# the model, read what its parts mean, or judge where it breaks down.
+
+questions:
+  - id: math-117
+    type: multiple_choice
+    domain: math
+    job_task: modeling
+    knowledge: [mathematical-modeling, building-a-model]
+    difficulty: 1
+    stem: |
+      A gym charges a one-time $40 initiation fee plus $25 per month.
+
+      Which equation gives the total cost C after m months of membership?
+    reference: "ACT test description — Mathematics, Modeling"
+    options:
+      - text: "C = 25m + 40"
+        correct: true
+        rationale: >
+          The $25 recurs with each month, so it multiplies m; the $40 happens
+          once, so it is a constant.
+      - text: "C = 40m + 25"
+        correct: false
+        rationale: "This charges the initiation fee every month and the monthly fee only once."
+      - text: "C = 65m"
+        correct: false
+        rationale: "This charges the initiation fee every month."
+      - text: "C = 25(m + 40)"
+        correct: false
+        rationale: "This multiplies the initiation fee by the monthly rate."
+      - text: "C = 40(m + 25)"
+        correct: false
+        rationale: "This scales the entire membership by the initiation fee."
+
+  - id: math-118
+    type: multiple_choice
+    domain: math
+    job_task: modeling
+    knowledge: [mathematical-modeling, building-a-model]
+    difficulty: 2
+    stem: |
+      A culture of 500 bacteria doubles every 3 hours.
+
+      Which expression gives the population after t hours?
+    reference: "ACT test description — Mathematics, Modeling"
+    options:
+      - text: "500 + 2t"
+        correct: false
+        rationale: "This models linear growth; doubling is exponential."
+      - text: "500 × 2 × 3t"
+        correct: false
+        rationale: "This is linear in t with no exponent at all."
+      - text: "500 × 2^(3t)"
+        correct: false
+        rationale: >
+          This doubles three times per hour rather than once every three hours
+          -- nine doublings a day too many.
+      - text: "500 × 3^(t/2)"
+        correct: false
+        rationale: "This triples every two hours, matching neither given number."
+      - text: "500 × 2^(t/3)"
+        correct: true
+        rationale: >
+          The exponent must count DOUBLINGS, and t hours contains t/3 of them.
+          At t = 3 this gives 500 × 2 = 1,000, as required.
+
+  - id: math-119
+    type: multiple_choice
+    domain: math
+    job_task: modeling
+    knowledge: [mathematical-modeling, building-a-model]
+    difficulty: 2
+    stem: |
+      A taxi charges a $3.50 base fare plus $2.25 per mile, with an additional
+      flat $1.00 surcharge on rides after 10 p.m.
+
+      Which expression gives the fare for an m-mile ride at 11 p.m.?
+    reference: "ACT test description — Mathematics, Modeling"
+    options:
+      - text: "2.25m + 4.50"
+        correct: true
+        rationale: >
+          Both flat charges combine into one constant: 3.50 + 1.00 = 4.50. Only
+          the per-mile charge scales with m.
+      - text: "2.25m + 3.50"
+        correct: false
+        rationale: "This omits the late-night surcharge."
+      - text: "3.25m + 3.50"
+        correct: false
+        rationale: "This adds the surcharge to the PER-MILE rate rather than to the base."
+      - text: "2.25(m + 4.50)"
+        correct: false
+        rationale: "This multiplies the flat charges by the per-mile rate."
+      - text: "6.75m"
+        correct: false
+        rationale: "This treats every charge as per-mile."
+
+  - id: math-120
+    type: multiple_choice
+    domain: math
+    job_task: modeling
+    knowledge: [mathematical-modeling, building-a-model]
+    difficulty: 3
+    stem: |
+      A rectangular pen is built against a barn wall, so fencing is needed on
+      only three sides. There are 60 meters of fence available.
+
+      If w is the width of each of the two sides perpendicular to the barn,
+      which expression gives the pen's area?
+    reference: "ACT test description — Mathematics, Modeling"
+    options:
+      - text: "w(60 − 2w)"
+        correct: true
+        rationale: >
+          Two widths use 2w of fence, leaving 60 − 2w for the single side
+          parallel to the barn. Area is width × length.
+      - text: "w(60 − w)"
+        correct: false
+        rationale: "This accounts for only one of the two perpendicular sides."
+      - text: "w(60 − 4w)"
+        correct: false
+        rationale: "This fences all four sides, but the barn replaces one of them."
+      - text: "2w(60 − 2w)"
+        correct: false
+        rationale: "This doubles the area, counting the pen twice."
+      - text: "60w"
+        correct: false
+        rationale: "This treats the entire 60 meters as the length, leaving no fence for the sides."
+
+  - id: math-121
+    type: multiple_choice
+    domain: math
+    job_task: modeling
+    knowledge: [mathematical-modeling, interpreting-a-model]
+    difficulty: 1
+    stem: |
+      A household's monthly water bill is modeled by C = 0.55m + 45, where m
+      is the number of cubic meters used.
+
+      What does the 45 represent?
+    reference: "ACT test description — Mathematics, Modeling"
+    options:
+      - text: "The cost per cubic meter of water"
+        correct: false
+        rationale: "That is the 0.55, the coefficient attached to m."
+      - text: "A fixed monthly charge that applies regardless of usage"
+        correct: true
+        rationale: >
+          It is the value of C when m = 0 -- the part of the bill that does not
+          depend on how much water is used.
+      - text: "The number of cubic meters included before charges begin"
+        correct: false
+        rationale: "45 is measured in dollars here, not cubic meters; it sits on the cost side of the equation."
+      - text: "The maximum monthly bill"
+        correct: false
+        rationale: "The bill exceeds 45 for any positive usage, so it is a minimum rather than a maximum."
+      - text: "The average monthly usage"
+        correct: false
+        rationale: "The model contains no information about typical usage."
+
+  - id: math-122
+    type: multiple_choice
+    domain: math
+    job_task: modeling
+    knowledge: [mathematical-modeling, interpreting-a-model]
+    difficulty: 2
+    stem: |
+      The height of a thrown ball, in feet, is modeled by
+      h(t) = −16t² + 48t + 6, where t is seconds after release.
+
+      What does the 6 represent?
+    reference: "ACT test description — Mathematics, Modeling"
+    options:
+      - text: "The height from which the ball was released"
+        correct: true
+        rationale: >
+          Setting t = 0 gives h(0) = 6, which is the height at the instant of
+          release.
+      - text: "The maximum height the ball reaches"
+        correct: false
+        rationale: "The maximum occurs at the vertex, well above 6 feet."
+      - text: "The time the ball spends in the air"
+        correct: false
+        rationale: "6 is measured in feet, not seconds."
+      - text: "The ball's initial upward speed"
+        correct: false
+        rationale: "That is the 48, the coefficient of t."
+      - text: "The acceleration due to gravity"
+        correct: false
+        rationale: "That is reflected in the −16 on the t² term."
+
+  - id: math-123
+    type: multiple_choice
+    domain: math
+    job_task: modeling
+    knowledge: [mathematical-modeling, interpreting-a-model]
+    difficulty: 2
+    stem: |
+      The resale value of a machine is modeled by V = 1200(0.85)^t, where t is
+      years since purchase.
+
+      What does the 0.85 indicate?
+    reference: "ACT test description — Mathematics, Modeling"
+    options:
+      - text: "The machine loses $0.85 in value each year."
+        correct: false
+        rationale: "A constant dollar loss would appear as a subtracted term, not as a base raised to t."
+      - text: "The machine retains 85% of its ORIGINAL value each year."
+        correct: false
+        rationale: >
+          It retains 85% of its value at the START OF THAT YEAR, which is less
+          each year -- that difference is what makes the decline exponential.
+      - text: "The machine will be worth 85% of $1,200 permanently."
+        correct: false
+        rationale: "The value keeps falling as t grows; nothing is permanent here."
+      - text: "The machine gains 15% in value each year."
+        correct: false
+        rationale: "A base below 1 means decline, not growth."
+      - text: "The machine loses 15% of its current value each year."
+        correct: true
+        rationale: >
+          Multiplying by 0.85 keeps 85% and removes 15%, and it does so
+          relative to whatever the value currently is.
+
+  - id: math-124
+    type: multiple_choice
+    domain: math
+    job_task: modeling
+    knowledge: [mathematical-modeling, interpreting-a-model]
+    difficulty: 3
+    stem: |
+      A regression on study hours (x) versus exam score (y) produces
+      y = 2.3x + 14 with a correlation coefficient of 0.92.
+
+      What does the 2.3 tell you?
+    reference: "ACT test description — Mathematics, Modeling"
+    options:
+      - text: "92% of students improve when they study."
+        correct: false
+        rationale: "That misreads the correlation coefficient, and misreads it as a percentage of students."
+      - text: "A student who does not study is predicted to score 2.3."
+        correct: false
+        rationale: "That is the intercept, 14, not the slope."
+      - text: "Each additional hour of study is associated with a predicted 2.3-point increase in score."
+        correct: true
+        rationale: >
+          The slope of a regression line is the predicted change in y per
+          one-unit change in x -- stated as an association, since a regression
+          alone does not establish cause.
+      - text: "Studying 2.3 hours guarantees a passing score."
+        correct: false
+        rationale: "The model predicts averages; it guarantees nothing about an individual."
+      - text: "The model explains 2.3% of the variation in scores."
+        correct: false
+        rationale: "That quantity would be r², not the slope."
+
+  - id: math-125
+    type: multiple_choice
+    domain: math
+    job_task: modeling
+    knowledge: [mathematical-modeling, evaluating-a-model]
+    difficulty: 2
+    stem: |
+      A linear model was fitted to data collected for x between 0 and 10. Used
+      at x = 35, it predicts a negative value for a quantity that cannot be
+      negative.
+
+      What does this most clearly illustrate?
+    reference: "ACT test description — Mathematics, Modeling"
+    options:
+      - text: "The data were collected incorrectly."
+        correct: false
+        rationale: "Nothing about the failure at x = 35 casts doubt on data gathered between 0 and 10."
+      - text: "A linear model can never produce negative values."
+        correct: false
+        rationale: "A line with negative slope certainly can; that is the issue, not an impossibility."
+      - text: "The model needs more data points between 0 and 10."
+        correct: false
+        rationale: "More data in the original range would not tell you anything about x = 35."
+      - text: "The correlation must have been weak."
+        correct: false
+        rationale: "A model can fit its own range beautifully and still fail outside it."
+      - text: "The model is being extrapolated far beyond the range it was built from."
+        correct: true
+        rationale: >
+          A fitted model is only supported over the interval its data covers.
+          x = 35 is three and a half times past the far end of that interval,
+          and the impossible prediction is the symptom.
+
+  - id: math-126
+    type: multiple_choice
+    domain: math
+    job_task: modeling
+    knowledge: [mathematical-modeling, evaluating-a-model]
+    difficulty: 3
+    stem: |
+      A town of 20,000 has grown 3% per year for a decade. A model projects
+      that rate forward and predicts a population of about 8 million in 200
+      years.
+
+      What is the strongest objection to that projection?
+    reference: "ACT test description — Mathematics, Modeling"
+    options:
+      - text: "It assumes a growth rate observed over ten years will hold for two hundred, ignoring the limits a real town faces."
+        correct: true
+        rationale: >
+          Exponential models are unbounded, but land, water, housing, and
+          employment are not. Ten years of data cannot support a projection
+          twenty times longer than the record it rests on.
+      - text: "3% is too small a rate to produce meaningful growth."
+        correct: false
+        rationale: "3% compounded for 200 years is precisely what produces the enormous figure."
+      - text: "The model should have used simple rather than compound growth."
+        correct: false
+        rationale: "Populations do compound; that is not the flaw."
+      - text: "The starting population of 20,000 is too small to model."
+        correct: false
+        rationale: "There is no minimum population for a growth model."
+      - text: "The projection is stated to only one significant figure."
+        correct: false
+        rationale: "Rounding is a trivial concern next to the assumption being made."
+
+  - id: math-127
+    type: multiple_choice
+    domain: math
+    job_task: modeling
+    knowledge: [mathematical-modeling, evaluating-a-model]
+    difficulty: 2
+    stem: |
+      Two models are fitted to the same data. Model A's residuals scatter
+      randomly around zero. Model B's residuals form a clear U shape.
+
+      Which model fits better, and why?
+    reference: "ACT test description — Mathematics, Modeling"
+    options:
+      - text: "Model B, because a clear pattern shows the model is capturing structure."
+        correct: false
+        rationale: >
+          A pattern in the RESIDUALS is structure the model FAILED to capture,
+          not structure it found.
+      - text: "Model B, because U-shaped residuals average out to zero."
+        correct: false
+        rationale: "Residuals summing to zero is true of almost any fitted model and says nothing about fit."
+      - text: "Model A, because random residuals mean the data are random."
+        correct: false
+        rationale: "Random residuals describe the leftover error, not the data as a whole."
+      - text: "Neither -- residual plots cannot compare models."
+        correct: false
+        rationale: "Comparing residual behavior is one of the standard ways to compare fits."
+      - text: "Model A, because patterned residuals mean Model B missed real structure in the data."
+        correct: true
+        rationale: >
+          Residuals should look like noise. A U shape says the relationship has
+          curvature that a model without a curved term could not follow.
+
+  - id: math-128
+    type: multiple_choice
+    domain: math
+    job_task: modeling
+    knowledge: [mathematical-modeling, evaluating-a-model]
+    difficulty: 3
+    stem: |
+      A delivery service estimates travel time for every trip as
+      (distance in miles) ÷ 60.
+
+      For which kind of trip is this model LEAST appropriate?
+    reference: "ACT test description — Mathematics, Modeling"
+    options:
+      - text: "A 3-mile trip across a dense downtown with twenty traffic signals"
+        correct: true
+        rationale: >
+          The model assumes a constant 60 mph, which is nowhere near achievable
+          in stop-and-go city traffic. It also has no term for the fixed time
+          lost at each stop, which dominates a short trip.
+      - text: "A 200-mile trip on an interstate highway"
+        correct: false
+        rationale: "Sustained highway speeds are close to what the model assumes."
+      - text: "A 120-mile trip on a rural two-lane road"
+        correct: false
+        rationale: "Average speed here may be somewhat below 60, but the model is still roughly usable."
+      - text: "A 90-mile trip on a limited-access toll road"
+        correct: false
+        rationale: "This is the case the model fits best."
+      - text: "A 60-mile trip on a divided highway"
+        correct: false
+        rationale: "Near-constant highway speed makes this a reasonable application."

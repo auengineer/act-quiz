@@ -1,0 +1,368 @@
+# Mathematics -- Preparing for Higher Math: Statistics and Probability.
+
+questions:
+  - id: math-063
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [statistics-and-probability, measures-of-center-and-spread]
+    difficulty: 1
+    stem: |
+      What is the mean of the data set 4, 7, 7, 9, 13 ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "7"
+        correct: false
+        rationale: "7 is the median and the mode, but not the mean."
+      - text: "7.5"
+        correct: false
+        rationale: "This averages only the four smallest values."
+      - text: "8"
+        correct: true
+        rationale: >
+          The five values sum to 40, and 40 ÷ 5 = 8.
+      - text: "9"
+        correct: false
+        rationale: "This is the middle value of the upper half, not an average."
+      - text: "13"
+        correct: false
+        rationale: "This is the maximum."
+
+  - id: math-064
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [statistics-and-probability, measures-of-center-and-spread]
+    difficulty: 2
+    stem: |
+      The mean of six numbers is 12. A seventh number, 26, is added to the
+      set.
+
+      What is the mean of all seven numbers?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "12"
+        correct: false
+        rationale: "Adding a value above the mean must pull the mean upward."
+      - text: "13"
+        correct: false
+        rationale: "This averages 12 and 26 incorrectly."
+      - text: "13.5"
+        correct: false
+        rationale: "This divides the new total by 7 after using a wrong original total."
+      - text: "14"
+        correct: true
+        rationale: >
+          Six numbers with mean 12 sum to 72. Adding 26 gives 98, and
+          98 ÷ 7 = 14.
+      - text: "19"
+        correct: false
+        rationale: "This averages just the old mean and the new value: (12 + 26)/2."
+
+  - id: math-065
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [statistics-and-probability, measures-of-center-and-spread]
+    difficulty: 3
+    stem: |
+      A set of 5 numbers has a mean of 20. When one number is removed, the
+      remaining 4 numbers have a mean of 18.
+
+      What number was removed?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "18"
+        correct: false
+        rationale: "Removing a value equal to the new mean would not change the total the way it did."
+      - text: "20"
+        correct: false
+        rationale: "Removing a value equal to the old mean would leave the mean at 20."
+      - text: "22"
+        correct: false
+        rationale: "Removing 22 would leave a total of 78 and a mean of 19.5."
+      - text: "26"
+        correct: false
+        rationale: "Removing 26 would leave a total of 74 and a mean of 18.5."
+      - text: "28"
+        correct: true
+        rationale: >
+          Five numbers averaging 20 total 100. Four averaging 18 total 72. The
+          removed number is 100 − 72 = 28.
+
+  - id: math-066
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [statistics-and-probability, data-representation]
+    difficulty: 1
+    stem: |
+      Daily sales at a kiosk were:
+
+        Monday 12, Tuesday 19, Wednesday 15, Thursday 24, Friday 27
+
+      On which day did sales increase the most over the previous day?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "Tuesday"
+        correct: false
+        rationale: "Tuesday rose by 7, which is not the largest single-day increase."
+      - text: "Wednesday"
+        correct: false
+        rationale: "Wednesday fell by 4."
+      - text: "Thursday"
+        correct: true
+        rationale: >
+          The day-over-day changes are +7, −4, +9, +3. The largest increase is
+          Thursday's +9.
+      - text: "Friday"
+        correct: false
+        rationale: "Friday rose by 3, the smallest of the increases."
+      - text: "Cannot be determined from the data"
+        correct: false
+        rationale: "Every consecutive pair is given, so each change is computable."
+
+  - id: math-067
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [statistics-and-probability, data-representation]
+    difficulty: 2
+    stem: |
+      A circle graph divides a $4,800 monthly budget into categories. The
+      housing sector has a central angle of 135°.
+
+      How much of the budget is housing?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "$1,200"
+        correct: false
+        rationale: "This corresponds to a 90° sector."
+      - text: "$1,350"
+        correct: false
+        rationale: "This treats 135 as a dollar figure rather than a fraction of 360°."
+      - text: "$1,600"
+        correct: false
+        rationale: "This corresponds to a 120° sector."
+      - text: "$1,800"
+        correct: true
+        rationale: >
+          135/360 = 0.375, and 0.375 × $4,800 = $1,800.
+      - text: "$2,400"
+        correct: false
+        rationale: "This is half the budget, corresponding to 180°."
+
+  - id: math-068
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [statistics-and-probability, probability]
+    difficulty: 1
+    stem: |
+      A bag holds 5 red marbles, 3 blue marbles, and 4 green marbles.
+
+      One marble is drawn at random. What is the probability it is NOT green?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "1/3"
+        correct: false
+        rationale: "This is the probability that the marble IS green: 4/12."
+      - text: "5/12"
+        correct: false
+        rationale: "This counts only the red marbles."
+      - text: "1/2"
+        correct: false
+        rationale: "This would require 6 non-green marbles, but there are 8."
+      - text: "2/3"
+        correct: true
+        rationale: >
+          There are 12 marbles, of which 5 + 3 = 8 are not green. So the
+          probability is 8/12 = 2/3.
+      - text: "3/4"
+        correct: false
+        rationale: "This would require 9 non-green marbles."
+
+  - id: math-069
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [statistics-and-probability, probability]
+    difficulty: 2
+    stem: |
+      Two fair six-sided dice are rolled.
+
+      What is the probability that the sum is 9?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "1/9"
+        correct: true
+        rationale: >
+          Of the 36 equally likely outcomes, four give a sum of 9: (3,6),
+          (4,5), (5,4), and (6,3). So the probability is 4/36 = 1/9.
+      - text: "5/36"
+        correct: false
+        rationale: "Five outcomes give a sum of 8 or 6, not 9."
+      - text: "1/6"
+        correct: false
+        rationale: "Six outcomes give a sum of 7, the most likely sum."
+      - text: "1/4"
+        correct: false
+        rationale: "This would require nine favorable outcomes."
+      - text: "4/9"
+        correct: false
+        rationale: "This is 4/9 rather than 4/36 -- the sample space has 36 outcomes, not 9."
+
+  - id: math-070
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [statistics-and-probability, probability]
+    difficulty: 3
+    stem: |
+      A box contains 20 items, 4 of which are defective. Two items are drawn
+      at random WITHOUT replacement.
+
+      What is the probability that both are defective?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "3/95"
+        correct: true
+        rationale: >
+          The first draw is defective with probability 4/20. Given that, only
+          3 defectives remain among 19 items, so the second is 3/19. The
+          product is 12/380 = 3/95.
+      - text: "1/25"
+        correct: false
+        rationale: "This is (4/20)², which assumes the item is replaced."
+      - text: "4/95"
+        correct: false
+        rationale: "This uses 4/19 for the second draw, forgetting that one defective was removed."
+      - text: "1/20"
+        correct: false
+        rationale: "This is roughly the chance of a single defective draw, not two."
+      - text: "1/5"
+        correct: false
+        rationale: "This is the probability that just the FIRST item is defective."
+
+  - id: math-071
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [statistics-and-probability, counting-and-combinatorics]
+    difficulty: 2
+    stem: |
+      From 7 distinct letters, how many different 3-letter arrangements can be
+      formed if no letter may repeat?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "21"
+        correct: false
+        rationale: "This is 7 × 3, which counts nothing meaningful here."
+      - text: "35"
+        correct: false
+        rationale: "This is C(7,3) -- the number of SELECTIONS, ignoring order."
+      - text: "42"
+        correct: false
+        rationale: "This is 7 × 6, stopping one position short."
+      - text: "210"
+        correct: true
+        rationale: >
+          Order matters, so this is a permutation: 7 choices, then 6, then 5,
+          giving 7 × 6 × 5 = 210.
+      - text: "5040"
+        correct: false
+        rationale: "This is 7!, arranging all seven letters rather than three."
+
+  - id: math-072
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [statistics-and-probability, counting-and-combinatorics]
+    difficulty: 3
+    stem: |
+      A club of 9 members must choose a 4-person subcommittee. Order does not
+      matter.
+
+      How many different subcommittees are possible?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "36"
+        correct: false
+        rationale: "This is 9 × 4."
+      - text: "84"
+        correct: false
+        rationale: "This is C(9,3), a three-person subcommittee."
+      - text: "126"
+        correct: true
+        rationale: >
+          C(9,4) = 9!/(4!·5!) = (9×8×7×6)/(4×3×2×1) = 3024/24 = 126.
+      - text: "504"
+        correct: false
+        rationale: "This is 9 × 8 × 7, a permutation of three positions."
+      - text: "3024"
+        correct: false
+        rationale: "This is the PERMUTATION 9 × 8 × 7 × 6, which counts each committee 24 times."
+
+  - id: math-073
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [statistics-and-probability, sampling-and-inference]
+    difficulty: 2
+    stem: |
+      A researcher wants to estimate the share of adults in a city who eat
+      breakfast daily. She surveys shoppers leaving a health-food store.
+
+      What is the primary problem with this study?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "The sample size is too small."
+        correct: false
+        rationale: "No sample size is given, and no sample size would fix the underlying problem."
+      - text: "The question is worded ambiguously."
+        correct: false
+        rationale: "Nothing in the setup suggests the wording is at fault."
+      - text: "The study measures the wrong variable."
+        correct: false
+        rationale: "It measures exactly what it set out to measure -- daily breakfast."
+      - text: "The sample is not representative of city adults."
+        correct: true
+        rationale: >
+          Health-food shoppers are systematically more likely to eat breakfast
+          than adults generally. That bias is built into WHERE she sampled, and
+          surveying more of them would not correct it.
+      - text: "The results cannot be quantified."
+        correct: false
+        rationale: "A yes/no question yields a perfectly quantifiable proportion."
+
+  - id: math-074
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [statistics-and-probability, sampling-and-inference]
+    difficulty: 3
+    stem: |
+      A poll of 800 randomly selected voters found 52% support for a ballot
+      measure, with a margin of error of 3.5 percentage points.
+
+      Which conclusion is best supported?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "Exactly 52% of all voters support the measure."
+        correct: false
+        rationale: "A sample estimates the population value; it does not pin it down exactly."
+      - text: "The measure will pass."
+        correct: false
+        rationale: "The interval includes values below 50%, so passage is not established."
+      - text: "The poll is invalid because it surveyed fewer than 1,000 people."
+        correct: false
+        rationale: "800 is a substantial random sample; there is no 1,000-voter threshold."
+      - text: "More than half of all voters oppose the measure."
+        correct: false
+        rationale: "The interval leans above 50% support, so this reverses the evidence."
+      - text: "True support is plausibly between 48.5% and 55.5%, so the outcome is uncertain."
+        correct: true
+        rationale: >
+          The margin of error defines an interval around the estimate:
+          52 ± 3.5 gives 48.5% to 55.5%. Because that interval straddles 50%,
+          the poll cannot settle which side is ahead.

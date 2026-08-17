@@ -1,0 +1,880 @@
+# Reading -- Literary Narrative and Prose Fiction.
+#
+# Every item carries its own short passage (see the README on why this bank
+# uses self-contained mini-passages rather than shared long ones). Passages
+# here are original fiction written for this bank; none is excerpted from a
+# published work.
+
+questions:
+  - id: read-001
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, main-idea-and-summary, passage-genres, literary-narrative]
+    difficulty: 1
+    stem: |
+      "For thirty-one years my mother had kept the shop open six days a week,
+      and for thirty-one years she had complained about it. When she finally
+      sold the lease, I expected relief. Instead she began driving past the
+      building on her way to nowhere in particular, slowing at the corner,
+      looking at the new awning as though it had been put up to insult her."
+
+      The passage is primarily concerned with:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "the difficulty of running a small business for three decades"
+        correct: false
+        rationale: >
+          The shop's difficulty is mentioned in one clause and never developed;
+          the passage is about what happened AFTER it closed.
+      - text: "the gap between what the mother expected to feel and what she actually felt"
+        correct: true
+        rationale: >
+          The whole passage turns on "I expected relief. Instead" -- the
+          complaints for thirty-one years set up an expectation that her
+          behavior after the sale contradicts.
+      - text: "a dispute between the mother and the shop's new owners"
+        correct: false
+        rationale: >
+          There is no dispute. The awning only seems insulting to her; nobody
+          has done anything to her.
+      - text: "the narrator's decision to help sell the lease"
+        correct: false
+        rationale: >
+          The narrator reports the sale but is never described as arranging it.
+
+  - id: read-002
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, explicit-detail, passage-genres, literary-narrative]
+    difficulty: 1
+    stem: |
+      "Deshi had packed the truck himself: the toolbox first, wedged against
+      the cab, then the folding table, then the two crates of seedlings, and
+      last the tarp, which he did not tie down because the drive was short and
+      the morning was still. His sister would have tied it. His sister tied
+      everything."
+
+      According to the passage, which item was loaded FIRST?
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "the folding table"
+        correct: false
+        rationale: "The table is second, loaded after the toolbox."
+      - text: "the seedling crates"
+        correct: false
+        rationale: "The crates are third."
+      - text: "the toolbox"
+        correct: true
+        rationale: >
+          The passage lists the order explicitly: "the toolbox first, wedged
+          against the cab."
+      - text: "the tarp"
+        correct: false
+        rationale: "The tarp is last, and it is never secured."
+
+  - id: read-003
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, character-and-motivation, passage-genres, literary-narrative]
+    difficulty: 2
+    stem: |
+      "Deshi had packed the truck himself: the toolbox first, wedged against
+      the cab, then the folding table, then the two crates of seedlings, and
+      last the tarp, which he did not tie down because the drive was short and
+      the morning was still. His sister would have tied it. His sister tied
+      everything."
+
+      The final two sentences most strongly suggest that Deshi:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "resents his sister's involvement in his work"
+        correct: false
+        rationale: >
+          Nothing in the passage indicates resentment. He notes the difference
+          between them without hostility.
+      - text: "is aware of a carefulness in his sister that he does not share"
+        correct: true
+        rationale: >
+          "His sister would have tied it. His sister tied everything." He knows
+          exactly what she would have done and chose otherwise -- awareness of a
+          contrast, stated plainly.
+      - text: "has forgotten to secure the tarp"
+        correct: false
+        rationale: >
+          The passage says he "did not tie it down" and gives his reasoning.
+          That is a decision, not an oversight.
+      - text: "is loading the truck for his sister rather than for himself"
+        correct: false
+        rationale: "The passage never says whose job this is."
+
+  - id: read-004
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, sequence-of-events, passage-genres, literary-narrative]
+    difficulty: 2
+    stem: |
+      "The letter arrived on a Tuesday. Nadia set it on the hall table
+      unopened, and there it stayed through Wednesday and most of Thursday. On
+      Thursday evening she read it twice, put on her coat, and walked to the
+      station without telling anyone where she was going. She had bought the
+      return ticket before she read the letter a third time on the platform."
+
+      Which of these happened LAST?
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "Nadia bought a return ticket."
+        correct: false
+        rationale: >
+          The ticket is bought before the third reading -- "She had bought"
+          places it earlier than the reading on the platform.
+      - text: "Nadia read the letter a third time."
+        correct: true
+        rationale: >
+          The past perfect "had bought" marks the ticket purchase as prior to
+          the third reading, which happens on the platform -- the last event
+          described.
+      - text: "Nadia walked to the station."
+        correct: false
+        rationale: "The walk precedes her arrival on the platform."
+      - text: "Nadia put on her coat."
+        correct: false
+        rationale: "The coat comes before the walk, on Thursday evening."
+
+  - id: read-005
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, drawing-inferences, passage-genres, literary-narrative]
+    difficulty: 2
+    stem: |
+      "The letter arrived on a Tuesday. Nadia set it on the hall table
+      unopened, and there it stayed through Wednesday and most of Thursday. On
+      Thursday evening she read it twice, put on her coat, and walked to the
+      station without telling anyone where she was going."
+
+      The passage most strongly suggests that Nadia:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "did not recognize the handwriting on the envelope"
+        correct: false
+        rationale: >
+          Nothing about the envelope is described. Her delay is the only
+          evidence, and it points elsewhere.
+      - text: "suspected what the letter contained and was not ready to face it"
+        correct: true
+        rationale: >
+          Two days of leaving it unopened, followed by immediate decisive action
+          once read, suggests she anticipated its contents rather than being
+          surprised by them.
+      - text: "had been waiting for the letter for years"
+        correct: false
+        rationale: >
+          The passage gives no history at all, and someone eagerly awaiting a
+          letter would not leave it for two days.
+      - text: "intended to destroy the letter without reading it"
+        correct: false
+        rationale: "She reads it twice; nothing suggests an intent to destroy it."
+
+  - id: read-006
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, comparative-relationships, passage-genres, literary-narrative]
+    difficulty: 2
+    stem: |
+      "Ines played the piece the way it was written, every rest measured,
+      every marking observed, and the room stayed politely still. Then her
+      brother sat down and played it wrong -- rushed the middle, held the last
+      chord past all reason -- and three people in the back row leaned
+      forward."
+
+      The passage draws a contrast primarily between:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "two siblings' levels of technical skill"
+        correct: false
+        rationale: >
+          The brother's playing is described as inaccurate, not more skilled;
+          skill is not what separates the two performances in the audience's
+          response.
+      - text: "an older and a newer style of composition"
+        correct: false
+        rationale: "Both play the same piece; no second composition appears."
+      - text: "a faithful performance and an affecting one"
+        correct: true
+        rationale: >
+          Ines is accurate and the room is "politely still"; her brother is
+          inaccurate and listeners lean forward. The contrast is between
+          correctness and effect.
+      - text: "a rehearsal and a public concert"
+        correct: false
+        rationale: "The passage gives no indication that the settings differ."
+
+  - id: read-007
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, vocabulary-in-context, passage-genres, literary-narrative]
+    difficulty: 2
+    stem: |
+      "The old bridge had grown temperamental in its final decade, groaning
+      under trucks it had once carried without complaint and shedding rust
+      whenever the wind came hard off the water."
+
+      As used in the passage, "temperamental" most nearly means:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "unpredictable and unreliable"
+        correct: true
+        rationale: >
+          The bridge now groans under loads it once bore easily and sheds rust
+          in wind -- behavior that has become inconsistent and untrustworthy.
+      - text: "artistic"
+        correct: false
+        rationale: >
+          A secondary sense of the word that the passage gives no support for.
+      - text: "easily angered"
+        correct: false
+        rationale: >
+          The common human sense. The bridge is personified, but as failing
+          rather than as irritable.
+      - text: "extremely old"
+        correct: false
+        rationale: >
+          Age is established separately by "old" and "final decade"; the word
+          describes how the bridge BEHAVES.
+
+  - id: read-008
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, point-of-view-and-tone, passage-genres, literary-narrative]
+    difficulty: 2
+    stem: |
+      "I have told this story at four dinner parties and improved it each
+      time. In the current version the dog is larger, the rain is heavier, and
+      I am considerably braver than I was. My wife, who was there, has stopped
+      correcting me. She just watches the other guests and waits."
+
+      The narrator's tone can best be described as:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "bitter and defensive"
+        correct: false
+        rationale: >
+          Nothing is being defended; he volunteers the exaggerations himself.
+      - text: "nostalgic and mournful"
+        correct: false
+        rationale: >
+          There is no sense of loss here, and the events are recent enough to
+          be retold at dinner.
+      - text: "wryly self-aware"
+        correct: true
+        rationale: >
+          He admits to embellishing, catalogs exactly how, and includes his
+          wife's silent knowledge of it -- amused at his own expense.
+      - text: "anxious and uncertain"
+        correct: false
+        rationale: >
+          He is entirely certain about what he is doing; only the story's
+          accuracy is in doubt, and that does not trouble him.
+
+  - id: read-009
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, authors-purpose, passage-genres, literary-narrative]
+    difficulty: 3
+    stem: |
+      "I have told this story at four dinner parties and improved it each
+      time. In the current version the dog is larger, the rain is heavier, and
+      I am considerably braver than I was. My wife, who was there, has stopped
+      correcting me. She just watches the other guests and waits."
+
+      The final two sentences primarily serve to:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "introduce a conflict between the narrator and his wife"
+        correct: false
+        rationale: >
+          She has stopped correcting him, which reads as tolerance rather than
+          conflict.
+      - text: "supply a second witness who confirms the narrator's unreliability"
+        correct: true
+        rationale: >
+          "who was there" establishes her as the one person who knows the true
+          version, and her watchful waiting confirms from outside what the
+          narrator has already admitted.
+      - text: "explain why the narrator began exaggerating in the first place"
+        correct: false
+        rationale: "No cause for the exaggeration is offered anywhere in the passage."
+      - text: "shift the passage's focus from the narrator to his wife"
+        correct: false
+        rationale: >
+          She appears only in relation to his storytelling; the focus stays on
+          him.
+
+  - id: read-010
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, figurative-language, passage-genres, literary-narrative]
+    difficulty: 3
+    stem: |
+      "By August the town had gone quiet in the way a held breath is quiet.
+      The shops opened and closed on schedule, the bus ran, the flags on Main
+      Street hung and lifted and hung again -- and everyone waited for the
+      verdict without once saying so."
+
+      The comparison of the town's quiet to "a held breath" primarily conveys:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "peacefulness after a period of turmoil"
+        correct: false
+        rationale: >
+          A held breath is not restful; the rest of the sentence makes clear
+          the town is waiting, not recovering.
+      - text: "the physical stillness of the summer air"
+        correct: false
+        rationale: >
+          The flags lift, so the air is not still. The quiet is social, not
+          atmospheric.
+      - text: "the town's population having largely departed"
+        correct: false
+        rationale: >
+          The shops open, the bus runs, and everyone waits -- the town is
+          fully inhabited.
+      - text: "suspense that is deliberately unspoken"
+        correct: true
+        rationale: >
+          A held breath is silence maintained by effort, and the passage closes
+          on everyone waiting "without once saying so" -- tension being
+          actively contained.
+
+  - id: read-011
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, text-structure, passage-genres, literary-narrative]
+    difficulty: 2
+    stem: |
+      "Every winter my grandfather rebuilt the same stone wall. Frost heaved
+      it apart between November and March; he set it back in April. He never
+      used mortar. When I asked why, he said mortar would only crack, and then
+      he would have to break the whole thing apart to fix it -- whereas a
+      wall that falls down honestly can be picked up honestly."
+
+      The passage is organized as:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "a recurring situation followed by an explanation of it"
+        correct: true
+        rationale: >
+          The first three sentences establish an annual cycle; the last
+          supplies the grandfather's reason for accepting it.
+      - text: "a chronological account of a single winter"
+        correct: false
+        rationale: >
+          "Every winter" and the present-tense habit make this repeated, not a
+          single season.
+      - text: "an argument supported by three pieces of evidence"
+        correct: false
+        rationale: "No claim is argued for; the grandfather simply explains himself."
+      - text: "a comparison of two building techniques of equal merit"
+        correct: false
+        rationale: >
+          Mortar is mentioned only to be dismissed, and no case is made for it.
+
+  - id: read-012
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, character-and-motivation, passage-genres, literary-narrative]
+    difficulty: 3
+    stem: |
+      "Every winter my grandfather rebuilt the same stone wall. He never used
+      mortar. When I asked why, he said mortar would only crack, and then he
+      would have to break the whole thing apart to fix it -- whereas a wall
+      that falls down honestly can be picked up honestly."
+
+      The grandfather's explanation suggests that he values:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "permanence above all other considerations"
+        correct: false
+        rationale: >
+          He has accepted that the wall will fall every year; permanence is
+          exactly what he has given up.
+      - text: "repairability over apparent durability"
+        correct: true
+        rationale: >
+          He rejects mortar because a mortared wall fails in a way that is hard
+          to fix, and prefers a wall that comes apart in a way he can undo.
+      - text: "the appearance of craftsmanship"
+        correct: false
+        rationale: "He says nothing about how the wall looks."
+      - text: "avoiding physical labor wherever possible"
+        correct: false
+        rationale: >
+          He chooses the option that requires labor every single April.
+
+  - id: read-013
+    type: multiple_choice
+    domain: reading
+    job_task: integration-of-knowledge-and-ideas
+    knowledge: [argument-and-evidence, claims-and-support, passage-genres, literary-narrative]
+    difficulty: 3
+    stem: |
+      "My uncle claimed he could tell a storm was coming a full day ahead, and
+      he was right often enough that the family stopped questioning it. What
+      nobody counted was how many times he announced a storm that never came.
+      He announced them constantly. Given enough forecasts, some of them are
+      bound to land."
+
+      The narrator's final two sentences function as:
+    reference: "ACT test description — Reading, Integration of Knowledge and Ideas"
+    options:
+      - text: "additional evidence supporting the uncle's ability"
+        correct: false
+        rationale: >
+          They cut against the ability; frequent wrong predictions weaken the
+          case rather than strengthening it.
+      - text: "an alternative explanation that undercuts the family's conclusion"
+        correct: true
+        rationale: >
+          The narrator offers a competing account of the same successes -- many
+          guesses producing occasional hits -- which explains the evidence
+          without granting the uncle any skill.
+      - text: "a concession that the uncle was right after all"
+        correct: false
+        rationale: >
+          The narrator grants that some forecasts landed but explicitly
+          attributes that to volume, not accuracy.
+      - text: "an appeal to the authority of the rest of the family"
+        correct: false
+        rationale: >
+          The family's acceptance is what the narrator is calling into
+          question, not what he is leaning on.
+
+  - id: read-014
+    type: multiple_choice
+    domain: reading
+    job_task: integration-of-knowledge-and-ideas
+    knowledge: [argument-and-evidence, evaluating-reasoning, passage-genres, literary-narrative]
+    difficulty: 3
+    stem: |
+      "My uncle claimed he could tell a storm was coming a full day ahead, and
+      he was right often enough that the family stopped questioning it. What
+      nobody counted was how many times he announced a storm that never came."
+
+      Which piece of information would MOST strengthen the narrator's
+      skepticism?
+    reference: "ACT test description — Reading, Integration of Knowledge and Ideas"
+    options:
+      - text: "A record showing that most of his announced storms did not occur"
+        correct: true
+        rationale: >
+          The narrator's whole objection is that the misses went uncounted.
+          Counting them is exactly the evidence the argument is missing.
+      - text: "A list of the storms he correctly predicted"
+        correct: false
+        rationale: >
+          The hits are not in dispute; the narrator has already granted them.
+      - text: "Testimony from other family members that they believed him"
+        correct: false
+        rationale: >
+          More belief is not more evidence -- the family's credulity is what is
+          being questioned.
+      - text: "Evidence that he had lived in the area for fifty years"
+        correct: false
+        rationale: >
+          Long residence might explain a genuine skill; it does not support the
+          skeptical reading.
+
+  - id: read-015
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, main-idea-and-summary, passage-genres, literary-narrative]
+    difficulty: 1
+    stem: |
+      "The apartment came furnished, which the agent said twice, as if it were
+      generous. What it came with was a sofa the color of wet cardboard, a
+      table with one leg shimmed by a folded matchbook, and a lamp that
+      worked. Junie took it anyway. It was three blocks from the hospital, and
+      that was the only fact that mattered that month."
+
+      Which statement best summarizes the passage?
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "Junie accepted a poor apartment because its location outweighed everything else."
+        correct: true
+        rationale: >
+          The furnishings are catalogued as shabby, and the last two sentences
+          state the reason she took it regardless.
+      - text: "Junie was misled by a dishonest rental agent."
+        correct: false
+        rationale: >
+          The agent oversells "furnished" but tells no lie, and Junie is not
+          described as deceived -- she sees the furniture and takes it anyway.
+      - text: "Junie hoped to repair the furniture over time."
+        correct: false
+        rationale: "No repairs are mentioned or planned."
+      - text: "Junie was working at the hospital three blocks away."
+        correct: false
+        rationale: >
+          The hospital matters to her, but the passage never says she works
+          there.
+
+  - id: read-016
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, drawing-inferences, passage-genres, literary-narrative]
+    difficulty: 2
+    stem: |
+      "The apartment came furnished... Junie took it anyway. It was three
+      blocks from the hospital, and that was the only fact that mattered that
+      month."
+
+      The phrase "that month" most strongly implies that:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "Junie planned to move again shortly"
+        correct: false
+        rationale: >
+          Her future housing is not addressed; the phrase limits the PRIORITY,
+          not the lease.
+      - text: "the hospital would soon close"
+        correct: false
+        rationale: "Nothing in the passage concerns the hospital's future."
+      - text: "the rent was calculated monthly"
+        correct: false
+        rationale: >
+          A literal reading that ignores what "the only fact that mattered"
+          is doing in the sentence.
+      - text: "something temporary and urgent was drawing her to the hospital"
+        correct: true
+        rationale: >
+          Bounding the priority to one month implies a situation with an
+          endpoint -- an illness or a crisis -- rather than a permanent
+          arrangement.
+
+  - id: read-017
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, explicit-detail, passage-genres, literary-narrative]
+    difficulty: 1
+    stem: |
+      "Ravi's grandmother kept three clocks in the kitchen. The one over the
+      stove was eleven minutes fast, because that was how long it took her to
+      walk to the bus. The one on the shelf kept true time. The third had
+      stopped in 1987 and she would not let anyone wind it."
+
+      Which clock displayed the correct time?
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "the one over the stove"
+        correct: false
+        rationale: "That one runs eleven minutes fast, deliberately."
+      - text: "the one on the shelf"
+        correct: true
+        rationale: >
+          The passage states directly that "the one on the shelf kept true
+          time."
+      - text: "the one that stopped in 1987"
+        correct: false
+        rationale: "A stopped clock shows one fixed time, not the current one."
+      - text: "all three, in different ways"
+        correct: false
+        rationale: >
+          Only one is described as accurate; the other two are explicitly
+          wrong.
+
+  - id: read-018
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, authors-purpose, passage-genres, literary-narrative]
+    difficulty: 2
+    stem: |
+      "Ravi's grandmother kept three clocks in the kitchen. The one over the
+      stove was eleven minutes fast, because that was how long it took her to
+      walk to the bus. The one on the shelf kept true time. The third had
+      stopped in 1987 and she would not let anyone wind it."
+
+      The detail about the third clock primarily serves to:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "explain why the grandmother needed three clocks"
+        correct: false
+        rationale: >
+          It does the opposite -- a stopped clock is the one that serves no
+          timekeeping purpose at all.
+      - text: "suggest that the grandmother is losing track of time"
+        correct: false
+        rationale: >
+          The first two clocks show she manages time carefully and
+          deliberately.
+      - text: "hint that the kitchen has fallen into disrepair"
+        correct: false
+        rationale: >
+          Refusing to wind it is a choice, and nothing else in the kitchen is
+          described as neglected.
+      - text: "suggest that the grandmother is preserving something other than the time"
+        correct: true
+        rationale: >
+          She actively forbids winding it, which turns a broken object into a
+          kept one -- the stopped year is the point, not the clock.
+
+  - id: read-019
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, comparative-relationships, passage-genres, literary-narrative]
+    difficulty: 2
+    stem: |
+      "The two brothers ran the farm together for nine years without agreeing
+      about anything. Tomas planted what the co-op recommended and sold at the
+      posted price. Andres planted what he felt like and drove four hours to
+      markets that might or might not want it. In a bad year Tomas did fine
+      and Andres did badly. In a good year Andres did extremely well and
+      Tomas did fine."
+
+      The passage suggests that the difference between the brothers is
+      primarily one of:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "farming skill"
+        correct: false
+        rationale: >
+          Both succeed under the right conditions; nothing indicates one is
+          more competent.
+      - text: "tolerance for risk"
+        correct: true
+        rationale: >
+          Tomas's outcomes are the same in both kinds of year; Andres swings
+          from badly to extremely well. That is the signature of one brother
+          accepting variance and the other avoiding it.
+      - text: "commitment to the farm"
+        correct: false
+        rationale: "Both worked it for nine years."
+      - text: "willingness to travel"
+        correct: false
+        rationale: >
+          The four-hour drives are a consequence of Andres's strategy, not the
+          underlying difference.
+
+  - id: read-020
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, text-structure, passage-genres, literary-narrative]
+    difficulty: 3
+    stem: |
+      "The two brothers ran the farm together for nine years without agreeing
+      about anything. Tomas planted what the co-op recommended... Andres
+      planted what he felt like... In a bad year Tomas did fine and Andres did
+      badly. In a good year Andres did extremely well and Tomas did fine."
+
+      The parallel construction of the last two sentences primarily emphasizes:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "how similar the brothers' methods actually were"
+        correct: false
+        rationale: >
+          The parallel structure sets the methods against each other; the
+          symmetry is in the OUTCOMES, not the methods.
+      - text: "that Tomas's results were unaffected by the kind of year"
+        correct: true
+        rationale: >
+          "Tomas did fine" appears unchanged in both sentences while Andres's
+          result swings from one extreme to the other. Repeating the phrase
+          verbatim is what makes his steadiness visible.
+      - text: "that nine years is a long partnership"
+        correct: false
+        rationale: "The duration is established in the first sentence and not revisited."
+      - text: "the co-op's influence over local farming"
+        correct: false
+        rationale: >
+          The co-op appears once, as one brother's source of advice.
+
+  - id: read-021
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, generalization, passage-genres, literary-narrative]
+    difficulty: 3
+    stem: |
+      "In the village where I grew up, a man who repaired something was said
+      to have 'quieted' it. A quieted roof, a quieted engine. It took me years
+      of living elsewhere to notice that the word implied the thing had been
+      complaining, and that the repair was a kind of listening."
+
+      Which generalization about the village's language is best supported?
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "Its vocabulary treated objects as having something to express."
+        correct: true
+        rationale: >
+          The narrator draws exactly this out: "the word implied the thing had
+          been complaining." A roof that complains is a roof credited with
+          expression.
+      - text: "It borrowed heavily from neighboring dialects."
+        correct: false
+        rationale: "No other dialect appears in the passage."
+      - text: "It lacked precise terms for mechanical work."
+        correct: false
+        rationale: >
+          "Quieted" is presented as precise and evocative, not as a gap in the
+          vocabulary.
+      - text: "It was disappearing as young people moved away."
+        correct: false
+        rationale: >
+          The narrator moved away, but nothing suggests the language is in
+          decline.
+
+  - id: read-022
+    type: multiple_choice
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, vocabulary-in-context, passage-genres, literary-narrative]
+    difficulty: 2
+    stem: |
+      "She had a spare manner with strangers -- few words, no small talk, her
+      hands still in her lap -- which people mistook for coldness until they
+      had known her about a year."
+
+      As used in the passage, "spare" most nearly means:
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "held in reserve"
+        correct: false
+        rationale: >
+          The common noun sense -- a spare tire -- which does not fit a
+          "manner".
+      - text: "thin from lack of food"
+        correct: false
+        rationale: >
+          A legitimate sense of the word applied to a body, but her manner is
+          what is being described.
+      - text: "economical and unadorned"
+        correct: true
+        rationale: >
+          The dashes define it: few words, no small talk, still hands. The word
+          names a restraint of expression.
+      - text: "additional or extra"
+        correct: false
+        rationale: >
+          The passage describes less than usual, not more.
+
+  - id: read-023
+    type: multiple_choice
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [inference-and-reasoning, character-and-motivation, passage-genres, literary-narrative]
+    difficulty: 2
+    stem: |
+      "She had a spare manner with strangers -- few words, no small talk, her
+      hands still in her lap -- which people mistook for coldness until they
+      had known her about a year."
+
+      The phrase "until they had known her about a year" implies that:
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "she changed considerably over the course of a year"
+        correct: false
+        rationale: >
+          What changes is other people's reading of her, not her behavior.
+      - text: "she deliberately tested new acquaintances"
+        correct: false
+        rationale: "No intent to test anyone is suggested."
+      - text: "most people never came to understand her"
+        correct: false
+        rationale: >
+          The sentence names the point at which the misunderstanding ENDS, so
+          it says the opposite for those who stayed.
+      - text: "her reserve was consistently misread on first acquaintance"
+        correct: true
+        rationale: >
+          "Mistook" plus a stated duration establishes the misreading as the
+          normal first impression and as something time corrected.
+
+  - id: read-024
+    type: multiple_choice
+    domain: reading
+    job_task: integration-of-knowledge-and-ideas
+    knowledge: [argument-and-evidence, paired-passages, passage-genres, literary-narrative]
+    difficulty: 3
+    stem: |
+      Passage A: "My father left the farm at nineteen and never spoke of it
+      again. I took that silence for shame."
+
+      Passage B (his sister, decades later): "He wrote me every month for
+      forty years and asked after the orchard in every letter. He simply could
+      not talk about it out loud."
+
+      Passage B most directly complicates Passage A by:
+    reference: "ACT test description — Reading, Integration of Knowledge and Ideas"
+    options:
+      - text: "denying that the father ever left the farm"
+        correct: false
+        rationale: "Passage B does not dispute the departure at all."
+      - text: "offering evidence that the silence was not indifference"
+        correct: true
+        rationale: >
+          Forty years of monthly letters asking after the orchard shows
+          sustained attachment, which contradicts the narrator's reading of the
+          silence as shame.
+      - text: "confirming the narrator's interpretation with new detail"
+        correct: false
+        rationale: >
+          The letters cut directly against the interpretation rather than
+          supporting it.
+      - text: "shifting the subject from the father to the orchard"
+        correct: false
+        rationale: >
+          The orchard is evidence about the father, not a change of subject.
+
+  - id: read-025
+    type: multiple_choice
+    domain: reading
+    job_task: integration-of-knowledge-and-ideas
+    knowledge: [argument-and-evidence, paired-passages, passage-genres, literary-narrative]
+    difficulty: 3
+    stem: |
+      Passage A: "My father left the farm at nineteen and never spoke of it
+      again. I took that silence for shame."
+
+      Passage B (his sister, decades later): "He wrote me every month for
+      forty years and asked after the orchard in every letter."
+
+      Which statement would both narrators most likely accept?
+    reference: "ACT test description — Reading, Integration of Knowledge and Ideas"
+    options:
+      - text: "The father never discussed the farm aloud."
+        correct: true
+        rationale: >
+          Passage A states the silence directly; Passage B's letters are
+          written, and the sister's account gives no instance of him speaking
+          about it. Both accounts are consistent with this and with nothing
+          stronger.
+      - text: "The father was ashamed of his origins."
+        correct: false
+        rationale: >
+          This is Passage A's interpretation, and Passage B's evidence
+          undermines it.
+      - text: "The father regretted leaving the farm."
+        correct: false
+        rationale: >
+          Neither passage claims regret; interest is not the same as regret.
+      - text: "The father maintained close ties with his whole family."
+        correct: false
+        rationale: >
+          He corresponded with his sister; his relationship with the narrator
+          was marked by silence.

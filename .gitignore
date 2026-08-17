@@ -1,0 +1,16 @@
+# User progress database — personal data, and the only irreplaceable file here.
+data/
+
+node_modules/
+
+# Local tooling state
+.claude/
+
+# Defensive catch-alls. Nothing below exists in this project today; these are
+# here so a stray secrets file or a database written outside data/ cannot be
+# committed by accident.
+.env
+.env.*
+*.db
+*.db-wal
+*.db-shm

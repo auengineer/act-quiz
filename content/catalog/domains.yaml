@@ -1,0 +1,50 @@
+# The three scored multiple-choice sections of the enhanced ACT, and the
+# reporting categories ACT publishes a subscore for within each one.
+#
+# minPct/maxPct are this app's blueprint weights. The enhanced ACT has FIXED
+# section lengths (English 50, Math 45, Reading 36 = 131 scored items), so
+# unlike a percentage-range blueprint these proportions are exact:
+#   English 50/131 = 38.2%   Math 45/131 = 34.4%   Reading 36/131 = 27.5%
+# The ranges below are narrow bands around those exact values, kept as a
+# min/max pair only because the sampler and the readiness weighting are both
+# written against a range midpoint.
+#
+# The jobTasks under each domain are ACT's own reporting categories, and the
+# percentage in each name is ACT's published share of that section.
+
+domains:
+  - id: english
+    name: "English"
+    minPct: 37
+    maxPct: 39
+    jobTasks:
+      - id: production-of-writing
+        name: "Production of Writing — topic development, organization, unity, and cohesion (29–32% of the English section)."
+      - id: knowledge-of-language
+        name: "Knowledge of Language — word choice, style, tone, clarity, and concision (15–17% of the English section)."
+      - id: conventions-of-standard-english
+        name: "Conventions of Standard English — sentence structure, usage, punctuation, and agreement (52–55% of the English section)."
+
+  - id: math
+    name: "Mathematics"
+    minPct: 33
+    maxPct: 35
+    jobTasks:
+      - id: preparing-for-higher-math
+        name: "Preparing for Higher Math — number and quantity, algebra, functions, geometry, and statistics and probability (57–60% of the Math section)."
+      - id: integrating-essential-skills
+        name: "Integrating Essential Skills — rates, percentages, proportions, area and volume, and average and median, applied in multi-step problems (40–43% of the Math section)."
+      - id: modeling
+        name: "Modeling — producing, interpreting, evaluating, and improving models of real situations. ACT reports this as an overlay across the other Math categories; here it is a category of its own so it can be practiced directly."
+
+  - id: reading
+    name: "Reading"
+    minPct: 27
+    maxPct: 29
+    jobTasks:
+      - id: key-ideas-and-details
+        name: "Key Ideas and Details — main ideas, summary, sequence, comparative relationships, and cause and effect (52–60% of the Reading section)."
+      - id: craft-and-structure
+        name: "Craft and Structure — word and phrase meaning in context, text structure, point of view, purpose, and rhetorical effect (25–30% of the Reading section)."
+      - id: integration-of-knowledge-and-ideas
+        name: "Integration of Knowledge and Ideas — arguments and claims, evidence, and synthesis across two related texts (13–23% of the Reading section)."

@@ -1,0 +1,410 @@
+# Mathematics -- Preparing for Higher Math: Number and Quantity.
+#
+# Notation note for the whole Math section: expressions are written in plain
+# text with Unicode where it helps (x², √2, ×, ≤, π). Fractions appear as a/b.
+# The app renders stems as plain text, so nothing here depends on a math
+# typesetter being present.
+#
+# All Math items carry FIVE answer choices, matching the real ACT Mathematics
+# section (English and Reading use four).
+
+questions:
+  - id: math-001
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [number-and-quantity, integers-and-factors]
+    difficulty: 1
+    stem: |
+      What is the greatest common factor of 84 and 126?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "6"
+        correct: false
+        rationale: "6 divides both, but it is not the greatest such divisor -- 42 also does."
+      - text: "14"
+        correct: false
+        rationale: "14 divides both, but 42 is larger and still divides both."
+      - text: "21"
+        correct: false
+        rationale: "21 divides both, but doubling it to 42 still divides both."
+      - text: "42"
+        correct: true
+        rationale: >
+          84 = 2² × 3 × 7 and 126 = 2 × 3² × 7. Taking the lowest power of each
+          shared prime gives 2 × 3 × 7 = 42.
+      - text: "252"
+        correct: false
+        rationale: "252 is the LEAST COMMON MULTIPLE, not the greatest common factor."
+
+  - id: math-002
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [number-and-quantity, integers-and-factors]
+    difficulty: 2
+    stem: |
+      What is the least common multiple of 12, 18, and 30?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "60"
+        correct: false
+        rationale: "60 is a multiple of 12 and 30 but not of 18."
+      - text: "90"
+        correct: false
+        rationale: "90 is a multiple of 18 and 30 but not of 12."
+      - text: "180"
+        correct: true
+        rationale: >
+          12 = 2²×3, 18 = 2×3², 30 = 2×3×5. Taking the HIGHEST power of each
+          prime gives 2² × 3² × 5 = 180.
+      - text: "360"
+        correct: false
+        rationale: "360 is a common multiple, but it is twice the least one."
+      - text: "540"
+        correct: false
+        rationale: "Also a common multiple, and three times the least one."
+
+  - id: math-003
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [number-and-quantity, fractions-and-decimals]
+    difficulty: 1
+    stem: |
+      What is the value of 2/3 + 1/4 − 1/6 ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "1/2"
+        correct: false
+        rationale: "This results from subtracting 1/4 instead of adding it."
+      - text: "7/12"
+        correct: false
+        rationale: "This drops the 1/6 term entirely after finding 2/3 + 1/4 incorrectly."
+      - text: "2/3"
+        correct: false
+        rationale: "This is the first term alone; the other two do not cancel."
+      - text: "5/6"
+        correct: false
+        rationale: "This adds all three terms instead of subtracting the last."
+      - text: "3/4"
+        correct: true
+        rationale: >
+          Over a common denominator of 12: 8/12 + 3/12 − 2/12 = 9/12 = 3/4.
+
+  - id: math-004
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [number-and-quantity, fractions-and-decimals]
+    difficulty: 2
+    stem: |
+      What is the value of 12 − 3 × (8 − 5)² ÷ 9 ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "3"
+        correct: false
+        rationale: "This is 27 ÷ 9 alone, forgetting to subtract it from 12."
+      - text: "9"
+        correct: true
+        rationale: >
+          Parentheses first: 8 − 5 = 3. Exponent: 3² = 9. Then multiply and
+          divide left to right: 3 × 9 = 27, 27 ÷ 9 = 3. Finally 12 − 3 = 9.
+      - text: "11"
+        correct: false
+        rationale: "This squares only the 3 in front, ignoring the parentheses."
+      - text: "27"
+        correct: false
+        rationale: "This stops after 3 × 9 without dividing or subtracting."
+      - text: "−15"
+        correct: false
+        rationale: "This subtracts 27 from 12 without dividing by 9 first."
+
+  - id: math-005
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [number-and-quantity, exponents-and-radicals]
+    difficulty: 1
+    stem: |
+      Which expression is equivalent to (3x²y)³ ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "9x⁶y³"
+        correct: false
+        rationale: "This computes 3² instead of 3³ for the coefficient."
+      - text: "27x⁵y³"
+        correct: false
+        rationale: "This adds the exponents (2 + 3) instead of multiplying them."
+      - text: "27x⁶y³"
+        correct: true
+        rationale: >
+          Every factor inside is raised to the third power: 3³ = 27,
+          (x²)³ = x⁶, and y³ = y³.
+      - text: "3x⁶y³"
+        correct: false
+        rationale: "This leaves the coefficient unraised."
+      - text: "27x⁶y"
+        correct: false
+        rationale: "This leaves y unraised."
+
+  - id: math-006
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [number-and-quantity, exponents-and-radicals]
+    difficulty: 2
+    stem: |
+      What is √50 + √18 in simplest radical form?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "8√2"
+        correct: true
+        rationale: >
+          √50 = √(25×2) = 5√2 and √18 = √(9×2) = 3√2. Like radicals add:
+          5√2 + 3√2 = 8√2.
+      - text: "√68"
+        correct: false
+        rationale: "Radicals do not add under a single root -- √a + √b ≠ √(a+b)."
+      - text: "15√2"
+        correct: false
+        rationale: "This multiplies the coefficients (5 × 3) rather than adding them."
+      - text: "2√17"
+        correct: false
+        rationale: "This is a simplification of √68, which was the wrong starting point."
+      - text: "4√2"
+        correct: false
+        rationale: "This subtracts the coefficients instead of adding."
+
+  - id: math-007
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [number-and-quantity, absolute-value]
+    difficulty: 1
+    stem: |
+      What is the value of |3 − 11| − |−4| ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "−12"
+        correct: false
+        rationale: "This treats both absolute values as their negative contents."
+      - text: "−4"
+        correct: false
+        rationale: "This evaluates |3 − 11| as −8 rather than 8."
+      - text: "0"
+        correct: false
+        rationale: "This would require the two absolute values to be equal, and 8 ≠ 4."
+      - text: "4"
+        correct: true
+        rationale: >
+          |3 − 11| = |−8| = 8 and |−4| = 4, so the expression is 8 − 4 = 4.
+      - text: "12"
+        correct: false
+        rationale: "This adds the two absolute values instead of subtracting."
+
+  - id: math-008
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [number-and-quantity, absolute-value]
+    difficulty: 2
+    stem: |
+      For how many integer values of x is |2x − 7| < 5 ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "3"
+        correct: false
+        rationale: "This misses one endpoint of the interval when counting integers."
+      - text: "4"
+        correct: true
+        rationale: >
+          |2x − 7| < 5 means −5 < 2x − 7 < 5, so 2 < 2x < 12 and 1 < x < 6.
+          The integers strictly between 1 and 6 are 2, 3, 4, and 5 -- four of
+          them.
+      - text: "5"
+        correct: false
+        rationale: "This counts x = 1 or x = 6, but the inequality is strict at both ends."
+      - text: "6"
+        correct: false
+        rationale: "This counts both excluded endpoints."
+      - text: "7"
+        correct: false
+        rationale: "This counts every integer from 0 to 6."
+
+  - id: math-009
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [number-and-quantity, sequences-and-series]
+    difficulty: 2
+    stem: |
+      An arithmetic sequence begins 7, 11, 15, 19, ...
+
+      What is the 20th term?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "80"
+        correct: false
+        rationale: "This uses 20 × 4 without accounting for the starting value correctly."
+      - text: "83"
+        correct: true
+        rationale: >
+          The common difference is 4, so aₙ = 7 + (n − 1)(4). For n = 20:
+          7 + 19 × 4 = 7 + 76 = 83.
+      - text: "87"
+        correct: false
+        rationale: "This uses 20 differences instead of 19 -- the classic off-by-one."
+      - text: "91"
+        correct: false
+        rationale: "This uses 21 differences."
+      - text: "76"
+        correct: false
+        rationale: "This is 19 × 4, omitting the first term."
+
+  - id: math-010
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [number-and-quantity, sequences-and-series]
+    difficulty: 3
+    stem: |
+      A geometric sequence has first term 3 and common ratio −2.
+
+      What is the sum of its first 6 terms?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "−63"
+        correct: true
+        rationale: >
+          The terms are 3, −6, 12, −24, 48, −96. Their sum is
+          3 − 6 + 12 − 24 + 48 − 96 = −63.
+      - text: "−33"
+        correct: false
+        rationale: "This sums only the first five terms."
+      - text: "21"
+        correct: false
+        rationale: "This drops the sign on the last term."
+      - text: "63"
+        correct: false
+        rationale: "This treats the ratio as +2 rather than −2."
+      - text: "189"
+        correct: false
+        rationale: "This is the sum with ratio +2, which is 3(2⁶ − 1)/(2 − 1) = 189."
+
+  - id: math-011
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [number-and-quantity, complex-numbers]
+    difficulty: 2
+    stem: |
+      What is (3 + 2i)(1 − 4i) ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "−5 − 10i"
+        correct: false
+        rationale: "This uses i² = +1 instead of i² = −1, giving 3 − 8 = −5 for the real part."
+      - text: "3 − 8i"
+        correct: false
+        rationale: "This multiplies only the first and last terms, skipping the cross terms."
+      - text: "11 + 10i"
+        correct: false
+        rationale: "The real part is right, but the imaginary terms −12i and +2i sum to −10i, not +10i."
+      - text: "−5 + 10i"
+        correct: false
+        rationale: "Both parts have the wrong sign."
+      - text: "11 − 10i"
+        correct: true
+        rationale: >
+          Expanding: 3 − 12i + 2i − 8i². Since i² = −1, the last term is +8,
+          giving a real part of 3 + 8 = 11 and an imaginary part of −10i.
+
+  - id: math-012
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [number-and-quantity, complex-numbers]
+    difficulty: 3
+    stem: |
+      What is the value of i⁴⁷ ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "1"
+        correct: false
+        rationale: "i to a power is 1 only when the exponent is a multiple of 4, and 47 is not."
+      - text: "i"
+        correct: false
+        rationale: "This would require a remainder of 1 when 47 is divided by 4."
+      - text: "−1"
+        correct: false
+        rationale: "This would require a remainder of 2."
+      - text: "−i"
+        correct: true
+        rationale: >
+          Powers of i cycle every 4: i¹ = i, i² = −1, i³ = −i, i⁴ = 1. Since
+          47 = 4(11) + 3, i⁴⁷ = i³ = −i.
+      - text: "0"
+        correct: false
+        rationale: "No power of i is ever 0."
+
+  - id: math-013
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [number-and-quantity, matrices-and-vectors]
+    difficulty: 2
+    stem: |
+      Let A = [[2, −1], [0, 3]] and B = [[1, 4], [−2, 0]], where each inner
+      list is a row.
+
+      What is A + 2B ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "[[3, 3], [−2, 3]]"
+        correct: false
+        rationale: "This computes A + B without doubling B."
+      - text: "[[4, 7], [−4, 3]]"
+        correct: true
+        rationale: >
+          2B = [[2, 8], [−4, 0]]. Adding entry by entry: 2+2 = 4, −1+8 = 7,
+          0+(−4) = −4, 3+0 = 3.
+      - text: "[[4, 7], [−4, 6]]"
+        correct: false
+        rationale: "This doubles the 3 in A as well as the entries of B."
+      - text: "[[6, 14], [−8, 6]]"
+        correct: false
+        rationale: "This computes 2(A + B), doubling both matrices."
+      - text: "[[2, 8], [−4, 0]]"
+        correct: false
+        rationale: "This is 2B alone, without adding A."
+
+  - id: math-014
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [number-and-quantity, matrices-and-vectors]
+    difficulty: 3
+    stem: |
+      Vector u has components (3, −4).
+
+      What is the magnitude of 2u?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "5"
+        correct: false
+        rationale: "This is the magnitude of u itself, without the scaling."
+      - text: "7"
+        correct: false
+        rationale: "This adds |3| and |−4| rather than using the Pythagorean formula."
+      - text: "10"
+        correct: true
+        rationale: >
+          |u| = √(3² + (−4)²) = √25 = 5. Scaling a vector by 2 scales its
+          magnitude by 2, giving 10.
+      - text: "20"
+        correct: false
+        rationale: "This scales the magnitude by 4 instead of 2."
+      - text: "25"
+        correct: false
+        rationale: "This is |u|², not a magnitude."

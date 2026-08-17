@@ -1,0 +1,480 @@
+# Mathematics -- Preparing for Higher Math: Geometry.
+
+questions:
+  - id: math-047
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [geometry, lines-and-angles]
+    difficulty: 1
+    stem: |
+      Two parallel lines are cut by a transversal. One of the eight angles
+      formed measures 118°.
+
+      What is the measure of its co-interior (same-side interior) angle?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "118°"
+        correct: false
+        rationale: "Same-side interior angles are supplementary, not congruent -- that describes alternate interior angles."
+      - text: "62°"
+        correct: true
+        rationale: >
+          Same-side interior angles formed by a transversal across parallel
+          lines are supplementary: 180° − 118° = 62°.
+      - text: "32°"
+        correct: false
+        rationale: "This subtracts from 150° rather than 180°."
+      - text: "236°"
+        correct: false
+        rationale: "This doubles the given angle; no angle pair rule doubles."
+      - text: "90°"
+        correct: false
+        rationale: "The transversal is not stated to be perpendicular."
+
+  - id: math-048
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [geometry, lines-and-angles]
+    difficulty: 2
+    stem: |
+      Angles A and B are complementary. Angle A measures (3x + 10)° and angle
+      B measures (2x)°.
+
+      What is the measure of angle A?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "16°"
+        correct: false
+        rationale: "This is x, not angle A."
+      - text: "32°"
+        correct: false
+        rationale: "This is angle B."
+      - text: "34°"
+        correct: false
+        rationale: "This uses x = 8, which does not satisfy the equation."
+      - text: "58°"
+        correct: true
+        rationale: >
+          Complementary means they sum to 90°: (3x + 10) + 2x = 90, so
+          5x = 80 and x = 16. Angle A = 3(16) + 10 = 58°. Check: 58 + 32 = 90.
+      - text: "122°"
+        correct: false
+        rationale: "This treats the angles as supplementary rather than complementary."
+
+  - id: math-049
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [geometry, triangles]
+    difficulty: 1
+    stem: |
+      In triangle ABC, angle A = 52° and angle B = 71°.
+
+      What is the measure of angle C?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "57°"
+        correct: true
+        rationale: >
+          The angles of a triangle sum to 180°: 180 − 52 − 71 = 57°.
+      - text: "37°"
+        correct: false
+        rationale: "This subtracts from 160° instead of 180°."
+      - text: "123°"
+        correct: false
+        rationale: "This is the sum of angles A and B, not the third angle."
+      - text: "119°"
+        correct: false
+        rationale: "This subtracts only angle A from 180°."
+      - text: "63°"
+        correct: false
+        rationale: "This assumes the remaining angles are equal, which is not given."
+
+  - id: math-050
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [geometry, triangles]
+    difficulty: 2
+    stem: |
+      An isosceles triangle has two sides of length 13 and a base of length
+      10.
+
+      What is its area?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "65"
+        correct: false
+        rationale: "This uses 13 as the height rather than computing it."
+      - text: "60"
+        correct: true
+        rationale: >
+          The altitude to the base bisects it, forming a right triangle with
+          legs 5 and h and hypotenuse 13. So h = √(169 − 25) = 12, and the
+          area is (1/2)(10)(12) = 60.
+      - text: "120"
+        correct: false
+        rationale: "This is base times height, omitting the factor of 1/2."
+      - text: "36"
+        correct: false
+        rationale: "This uses a height of 7.2, which does not follow from the given sides."
+      - text: "30"
+        correct: false
+        rationale: "This uses a height of 6 instead of 12."
+
+  - id: math-051
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [geometry, right-triangle-trig]
+    difficulty: 2
+    stem: |
+      A ladder leans against a wall, making a 65° angle with the ground. The
+      foot of the ladder is 4 feet from the wall.
+
+      Which expression gives the ladder's length?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "4 sin 65°"
+        correct: false
+        rationale: "Sine relates the opposite side to the hypotenuse, and 4 is the adjacent side."
+      - text: "4 / sin 65°"
+        correct: false
+        rationale: "Same problem: 4 is adjacent to the 65° angle, not opposite it."
+      - text: "4 tan 65°"
+        correct: false
+        rationale: "This gives the HEIGHT up the wall, not the ladder itself."
+      - text: "4 / cos 65°"
+        correct: true
+        rationale: >
+          The 4-foot distance is adjacent to the 65° angle and the ladder is
+          the hypotenuse. Since cos 65° = 4/L, solving gives L = 4/cos 65°.
+      - text: "4 cos 65°"
+        correct: false
+        rationale: "This multiplies where the equation calls for division -- it would give a length shorter than 4."
+
+  - id: math-052
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [geometry, right-triangle-trig]
+    difficulty: 3
+    stem: |
+      In a right triangle, tan θ = 3/4 for an acute angle θ.
+
+      What is cos θ ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "3/5"
+        correct: false
+        rationale: "This is sin θ."
+      - text: "4/5"
+        correct: true
+        rationale: >
+          tan θ = opposite/adjacent = 3/4, so the legs are 3 and 4 and the
+          hypotenuse is 5. cos θ = adjacent/hypotenuse = 4/5.
+      - text: "4/3"
+        correct: false
+        rationale: "This is cot θ, the reciprocal of the given tangent."
+      - text: "5/4"
+        correct: false
+        rationale: "This is sec θ, the reciprocal of cosine."
+      - text: "3/4"
+        correct: false
+        rationale: "This is the given tangent, not the cosine."
+
+  - id: math-053
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [geometry, circles]
+    difficulty: 1
+    stem: |
+      A circle has a diameter of 14 centimeters.
+
+      What is its area, in square centimeters?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "196π"
+        correct: false
+        rationale: "This squares the diameter instead of the radius."
+      - text: "14π"
+        correct: false
+        rationale: "This is the circumference formula πd, not the area."
+      - text: "49π"
+        correct: true
+        rationale: >
+          The radius is half the diameter, so r = 7 and the area is
+          πr² = 49π.
+      - text: "28π"
+        correct: false
+        rationale: "This doubles the diameter rather than squaring the radius."
+      - text: "7π"
+        correct: false
+        rationale: "This is πr, which is not a formula for anything here."
+
+  - id: math-054
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [geometry, circles]
+    difficulty: 3
+    stem: |
+      A circle has radius 6. A central angle of 60° cuts off an arc.
+
+      What is the length of that arc?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "π"
+        correct: false
+        rationale: "This uses a radius of 3 rather than 6."
+      - text: "2π"
+        correct: true
+        rationale: >
+          The full circumference is 2π(6) = 12π. A 60° angle is 60/360 = 1/6
+          of the circle, so the arc is 12π/6 = 2π.
+      - text: "6π"
+        correct: false
+        rationale: "This is half the circumference, corresponding to a 180° angle."
+      - text: "12π"
+        correct: false
+        rationale: "This is the whole circumference."
+      - text: "6"
+        correct: false
+        rationale: "This is the radius, and arc length carries a factor of π."
+
+  - id: math-055
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [geometry, polygons]
+    difficulty: 2
+    stem: |
+      What is the measure of each interior angle of a regular octagon?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "45°"
+        correct: false
+        rationale: "This is each EXTERIOR angle, 360/8."
+      - text: "108°"
+        correct: false
+        rationale: "This is the interior angle of a regular pentagon."
+      - text: "120°"
+        correct: false
+        rationale: "This is the interior angle of a regular hexagon."
+      - text: "135°"
+        correct: true
+        rationale: >
+          The interior angles of an n-gon sum to (n − 2)180°. For n = 8 that is
+          1080°, and dividing by 8 gives 135°.
+      - text: "1080°"
+        correct: false
+        rationale: "This is the SUM of all eight interior angles, not one of them."
+
+  - id: math-056
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [geometry, polygons]
+    difficulty: 2
+    stem: |
+      A trapezoid has parallel sides of length 9 and 15 and a height of 8.
+
+      What is its area?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "96"
+        correct: true
+        rationale: >
+          Area = (1/2)(b₁ + b₂)h = (1/2)(9 + 15)(8) = (1/2)(24)(8) = 96.
+      - text: "192"
+        correct: false
+        rationale: "This omits the factor of 1/2."
+      - text: "120"
+        correct: false
+        rationale: "This multiplies 15 by 8, using only one base."
+      - text: "72"
+        correct: false
+        rationale: "This uses only the shorter base."
+      - text: "32"
+        correct: false
+        rationale: "This averages the bases but then adds the height instead of multiplying."
+
+  - id: math-057
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [geometry, coordinate-geometry]
+    difficulty: 1
+    stem: |
+      What is the distance between the points (−3, 2) and (5, 8)?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "10"
+        correct: true
+        rationale: >
+          The horizontal change is 8 and the vertical change is 6, so the
+          distance is √(64 + 36) = √100 = 10.
+      - text: "14"
+        correct: false
+        rationale: "This adds the two changes instead of using the Pythagorean theorem."
+      - text: "√14"
+        correct: false
+        rationale: "This adds the changes before squaring rather than after."
+      - text: "2√13"
+        correct: false
+        rationale: "This uses changes of 4 and 6, misreading one coordinate difference."
+      - text: "100"
+        correct: false
+        rationale: "This is the square of the distance, before taking the root."
+
+  - id: math-058
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [geometry, coordinate-geometry]
+    difficulty: 3
+    stem: |
+      What are the center and radius of the circle
+      (x − 4)² + (y + 3)² = 25 ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "Center (4, 3), radius 25"
+        correct: false
+        rationale: "Both the sign on the y-coordinate and the radius are wrong."
+      - text: "Center (−4, 3), radius 5"
+        correct: false
+        rationale: "Both coordinate signs have been flipped."
+      - text: "Center (4, −3), radius 5"
+        correct: true
+        rationale: >
+          In (x − h)² + (y − k)² = r², the center is (h, k) and the radius is
+          √r². Here (y + 3)² = (y − (−3))², so k = −3, and √25 = 5.
+      - text: "Center (4, −3), radius 25"
+        correct: false
+        rationale: "The center is right, but 25 is r², not r."
+      - text: "Center (−4, −3), radius 5"
+        correct: false
+        rationale: "The x-coordinate sign has been flipped."
+
+  - id: math-059
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [geometry, solids-and-volume]
+    difficulty: 2
+    stem: |
+      A rectangular box measures 4 by 5 by 6 inches.
+
+      What is its total surface area, in square inches?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "120"
+        correct: false
+        rationale: "This is the VOLUME, 4 × 5 × 6."
+      - text: "74"
+        correct: false
+        rationale: "This is the area of one of each face without doubling."
+      - text: "148"
+        correct: true
+        rationale: >
+          The three distinct faces have areas 20, 24, and 30. Each occurs
+          twice, so the total is 2(20 + 24 + 30) = 2(74) = 148.
+      - text: "180"
+        correct: false
+        rationale: "This triples one pair of faces."
+      - text: "60"
+        correct: false
+        rationale: "This is the area of two faces only."
+
+  - id: math-060
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [geometry, solids-and-volume]
+    difficulty: 3
+    stem: |
+      A cylinder has radius 3 and height 10. A second cylinder has the same
+      height but twice the radius.
+
+      The second cylinder's volume is how many times the first's?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "2"
+        correct: false
+        rationale: "Volume scales with the SQUARE of the radius, not the radius itself."
+      - text: "4"
+        correct: true
+        rationale: >
+          V = πr²h. Doubling r multiplies r² by 4, and h is unchanged, so the
+          volume is 4 times as large. (36π·10 versus 9π·10.)
+      - text: "6"
+        correct: false
+        rationale: "This adds the height's contribution, but the height did not change."
+      - text: "8"
+        correct: false
+        rationale: "This would be the ratio if all three dimensions doubled."
+      - text: "16"
+        correct: false
+        rationale: "This squares the factor of 4 unnecessarily."
+
+  - id: math-061
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [geometry, similarity-and-congruence]
+    difficulty: 1
+    stem: |
+      Two similar triangles have corresponding sides in the ratio 3:5. The
+      smaller triangle has a perimeter of 24.
+
+      What is the perimeter of the larger triangle?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "26"
+        correct: false
+        rationale: "This adds 2 rather than scaling by the ratio."
+      - text: "40"
+        correct: true
+        rationale: >
+          Perimeter scales with the same ratio as the sides: 24 × (5/3) = 40.
+      - text: "48"
+        correct: false
+        rationale: "This doubles the perimeter, which would require a 1:2 ratio."
+      - text: "66.7"
+        correct: false
+        rationale: "This scales by 5/3 twice."
+      - text: "14.4"
+        correct: false
+        rationale: "This scales by 3/5, shrinking the larger triangle."
+
+  - id: math-062
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [geometry, similarity-and-congruence]
+    difficulty: 3
+    stem: |
+      Two similar rectangles have corresponding sides in the ratio 2:7.
+
+      The ratio of their areas is:
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "2:7"
+        correct: false
+        rationale: "This is the ratio of lengths; areas scale differently."
+      - text: "4:14"
+        correct: false
+        rationale: "This doubles only the first term; it reduces back to 2:7."
+      - text: "4:49"
+        correct: true
+        rationale: >
+          Area scales with the SQUARE of the linear ratio: (2/7)² = 4/49.
+      - text: "14:49"
+        correct: false
+        rationale: "This squares only the second term."
+      - text: "8:343"
+        correct: false
+        rationale: "This cubes the ratio, which is how VOLUME scales."

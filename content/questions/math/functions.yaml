@@ -1,0 +1,419 @@
+# Mathematics -- Preparing for Higher Math: Functions.
+#
+# Graph questions describe the curve in words rather than showing a figure.
+# That is a real difference from the printed test, where a graph is drawn --
+# but a spaced-repetition tool serves one question at a time with no figure
+# panel, and a described graph tests the same reasoning.
+
+questions:
+  - id: math-033
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [functions, function-notation]
+    difficulty: 1
+    stem: |
+      If f(x) = 2x² − 3x + 1, what is f(−2)?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "3"
+        correct: false
+        rationale: "This results from squaring −2 as −4."
+      - text: "−1"
+        correct: false
+        rationale: "This subtracts 3(−2) instead of adding its opposite."
+      - text: "15"
+        correct: true
+        rationale: >
+          f(−2) = 2(−2)² − 3(−2) + 1 = 2(4) + 6 + 1 = 8 + 6 + 1 = 15. The
+          −3x term becomes POSITIVE 6 because x is negative.
+      - text: "11"
+        correct: false
+        rationale: "This drops the constant term and mishandles a sign."
+      - text: "23"
+        correct: false
+        rationale: "This uses 2(−2)² = 16 rather than 8."
+
+  - id: math-034
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [functions, function-notation]
+    difficulty: 2
+    stem: |
+      If f(x) = 3x − 4 and g(x) = x² + 1, what is f(g(2))?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "5"
+        correct: false
+        rationale: >
+          This is g(f(2)) -- the composition in the wrong order. f(2) = 2, and
+          g(2) = 5.
+      - text: "11"
+        correct: true
+        rationale: >
+          Work from the inside out: g(2) = 2² + 1 = 5, then f(5) = 3(5) − 4 = 11.
+      - text: "9"
+        correct: false
+        rationale: "This computes 3(2²) + 1 − 4, applying f to x rather than to g(x)."
+      - text: "19"
+        correct: false
+        rationale: "This adds 4 in f instead of subtracting it: 3(5) + 4."
+      - text: "23"
+        correct: false
+        rationale: "This evaluates g(2) as (2 + 1)² = 9 rather than 2² + 1 = 5."
+
+  - id: math-035
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [functions, linear-functions-and-slope]
+    difficulty: 1
+    stem: |
+      What is the slope of the line through (−2, 5) and (4, −7)?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "−2"
+        correct: true
+        rationale: >
+          m = (y₂ − y₁)/(x₂ − x₁) = (−7 − 5)/(4 − (−2)) = −12/6 = −2.
+      - text: "−1/2"
+        correct: false
+        rationale: "This inverts the ratio, dividing run by rise."
+      - text: "1/2"
+        correct: false
+        rationale: "Inverted and with the wrong sign."
+      - text: "2"
+        correct: false
+        rationale: "The line falls as x increases, so the slope must be negative."
+      - text: "−6"
+        correct: false
+        rationale: "This is −12/2, using the wrong denominator."
+
+  - id: math-036
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [functions, linear-functions-and-slope]
+    difficulty: 2
+    stem: |
+      Which equation describes the line perpendicular to y = (3/4)x + 2 that
+      passes through (0, −5)?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "y = (3/4)x − 5"
+        correct: false
+        rationale: "This is parallel to the given line, not perpendicular."
+      - text: "y = (4/3)x − 5"
+        correct: false
+        rationale: "This reciprocates the slope but omits the sign change."
+      - text: "y = −(3/4)x − 5"
+        correct: false
+        rationale: "This negates the slope but does not reciprocate it."
+      - text: "y = −(4/3)x − 5"
+        correct: true
+        rationale: >
+          Perpendicular slopes are negative reciprocals: the opposite
+          reciprocal of 3/4 is −4/3. Passing through (0, −5) puts the
+          y-intercept at −5.
+      - text: "y = −(4/3)x + 5"
+        correct: false
+        rationale: "The slope is right but the intercept has the wrong sign."
+
+  - id: math-037
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [functions, quadratic-and-polynomial-functions]
+    difficulty: 2
+    stem: |
+      What is the vertex of the parabola y = x² − 6x + 5 ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "(−3, 32)"
+        correct: false
+        rationale: "The sign on the vertex x-coordinate is wrong: −b/2a = +3."
+      - text: "(3, −4)"
+        correct: true
+        rationale: >
+          x = −b/(2a) = 6/2 = 3. Then y = 9 − 18 + 5 = −4, so the vertex is
+          (3, −4).
+      - text: "(3, 4)"
+        correct: false
+        rationale: "A sign error evaluating y at x = 3."
+      - text: "(6, 5)"
+        correct: false
+        rationale: "These are the coefficients b and c, not a point on the parabola."
+      - text: "(1, 0)"
+        correct: false
+        rationale: "This is one of the x-intercepts, not the vertex."
+
+  - id: math-038
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [functions, quadratic-and-polynomial-functions]
+    difficulty: 3
+    stem: |
+      The function h is defined by h(x) = −2(x + 1)² + 8.
+
+      What is the maximum value of h, and at what x does it occur?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "Maximum 8 at x = 1"
+        correct: false
+        rationale: "The vertex form (x + 1) puts the vertex at x = −1, not +1."
+      - text: "Minimum 8 at x = −1"
+        correct: false
+        rationale: "The leading coefficient is negative, so the parabola opens downward and 8 is a maximum."
+      - text: "Maximum 2 at x = −1"
+        correct: false
+        rationale: "This mistakes the leading coefficient for the maximum value."
+      - text: "No maximum; h increases without bound"
+        correct: false
+        rationale: "A downward-opening parabola is bounded above."
+      - text: "Maximum 8 at x = −1"
+        correct: true
+        rationale: >
+          In vertex form a(x − h)² + k, the vertex is (h, k). Here
+          (x + 1)² = (x − (−1))², so h = −1 and k = 8. Because a = −2 < 0, the
+          parabola opens downward and k is the maximum.
+
+  - id: math-039
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [functions, exponential-and-logarithmic]
+    difficulty: 2
+    stem: |
+      If 2^(x + 3) = 32, what is x?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "2"
+        correct: true
+        rationale: >
+          32 = 2⁵, so x + 3 = 5 and x = 2.
+      - text: "5"
+        correct: false
+        rationale: "This is x + 3, not x."
+      - text: "8"
+        correct: false
+        rationale: "This comes from 32/4 rather than matching exponents."
+      - text: "29"
+        correct: false
+        rationale: "This subtracts 3 from 32, treating the exponent as a coefficient."
+      - text: "16"
+        correct: false
+        rationale: "This is 32/2, which does not follow from the exponent rules."
+
+  - id: math-040
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [functions, exponential-and-logarithmic]
+    difficulty: 3
+    stem: |
+      What is the value of log₃(81) ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "3"
+        correct: false
+        rationale: "3³ = 27, not 81."
+      - text: "27"
+        correct: false
+        rationale: "This is 81/3, not a logarithm."
+      - text: "4"
+        correct: true
+        rationale: >
+          log₃(81) asks what power of 3 gives 81. Since 3⁴ = 81, the answer
+          is 4.
+      - text: "9"
+        correct: false
+        rationale: "This is √81, which answers a different question."
+      - text: "81/3"
+        correct: false
+        rationale: "A logarithm is an exponent, not a quotient."
+
+  - id: math-041
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [functions, trigonometric-functions]
+    difficulty: 2
+    stem: |
+      In a right triangle, acute angle θ has an opposite side of length 7 and
+      a hypotenuse of length 25.
+
+      What is sin θ ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "24/25"
+        correct: false
+        rationale: "This is cos θ -- the adjacent side is 24 by the Pythagorean theorem."
+      - text: "7/25"
+        correct: true
+        rationale: >
+          Sine is opposite over hypotenuse, which is 7/25 directly from the
+          given lengths.
+      - text: "25/7"
+        correct: false
+        rationale: "This is the reciprocal, csc θ."
+      - text: "7/24"
+        correct: false
+        rationale: "This is tan θ, opposite over adjacent."
+      - text: "24/7"
+        correct: false
+        rationale: "This is cot θ."
+
+  - id: math-042
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [functions, trigonometric-functions]
+    difficulty: 3
+    stem: |
+      What is the period of y = 3 sin(2x) − 1 ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "2π"
+        correct: false
+        rationale: "This is the period of sin(x); the coefficient 2 compresses it."
+      - text: "4π"
+        correct: false
+        rationale: "This would come from sin(x/2), which stretches rather than compresses."
+      - text: "3"
+        correct: false
+        rationale: "The 3 is the amplitude, which does not affect the period."
+      - text: "π"
+        correct: true
+        rationale: >
+          For sin(Bx), the period is 2π/|B|. With B = 2 that is 2π/2 = π.
+          Neither the amplitude 3 nor the vertical shift −1 changes it.
+      - text: "π/2"
+        correct: false
+        rationale: "This would require B = 4."
+
+  - id: math-043
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [functions, graph-interpretation]
+    difficulty: 1
+    stem: |
+      The graph of a function rises from (−4, −2) to a peak at (−1, 5), falls
+      to a low point at (3, −3), then rises again to (6, 4).
+
+      On how many separate intervals is the function increasing?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "1"
+        correct: false
+        rationale: "The rise from −4 to −1 and the rise from 3 to 6 are separated by a falling stretch."
+      - text: "2"
+        correct: true
+        rationale: >
+          The function rises on (−4, −1) and again on (3, 6). Between them it
+          falls, so those two rises are separate intervals.
+      - text: "3"
+        correct: false
+        rationale: "This counts the falling stretch as increasing."
+      - text: "4"
+        correct: false
+        rationale: "Only three stretches are described in total."
+      - text: "0"
+        correct: false
+        rationale: "The function clearly rises at both ends of the described range."
+
+  - id: math-044
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [functions, graph-interpretation]
+    difficulty: 2
+    stem: |
+      A table of values for f gives:
+
+        x = 0, f(x) = 7
+        x = 1, f(x) = 10
+        x = 2, f(x) = 13
+        x = 3, f(x) = 16
+
+      Which statement best describes f?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "f is exponential with growth factor 3."
+        correct: false
+        rationale: "An exponential function multiplies by a constant; these values ADD 3 each step."
+      - text: "f is quadratic."
+        correct: false
+        rationale: "A quadratic has constant SECOND differences; here the first differences are already constant."
+      - text: "f is linear with slope 7."
+        correct: false
+        rationale: "7 is the value at x = 0 -- the y-intercept, not the slope."
+      - text: "f is decreasing."
+        correct: false
+        rationale: "The values rise as x rises."
+      - text: "f is linear with slope 3."
+        correct: true
+        rationale: >
+          Each unit increase in x raises f by exactly 3, which is the
+          definition of a constant slope. So f(x) = 3x + 7.
+
+  - id: math-045
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [functions, transformations-of-functions]
+    difficulty: 2
+    stem: |
+      How does the graph of y = f(x − 3) + 2 compare with the graph of
+      y = f(x)?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "Shifted 3 units right and 2 units up"
+        correct: true
+        rationale: >
+          Replacing x with (x − 3) shifts the graph RIGHT by 3 -- horizontal
+          shifts run opposite to the sign inside -- and adding 2 outside shifts
+          it up by 2.
+      - text: "Shifted 3 units left and 2 units up"
+        correct: false
+        rationale: "This is the common reversal: (x − 3) moves right, not left."
+      - text: "Shifted 3 units right and 2 units down"
+        correct: false
+        rationale: "Adding 2 outside the function moves the graph up."
+      - text: "Shifted 2 units right and 3 units up"
+        correct: false
+        rationale: "The two constants have been swapped between the axes."
+      - text: "Stretched horizontally by 3 and vertically by 2"
+        correct: false
+        rationale: "Stretches come from multiplication, not addition or subtraction."
+
+  - id: math-046
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [functions, transformations-of-functions]
+    difficulty: 3
+    stem: |
+      The graph of y = f(−x) is obtained from the graph of y = f(x) by which
+      transformation?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "Reflection across the x-axis"
+        correct: false
+        rationale: "That transformation is y = −f(x), where the negation is applied to the OUTPUT."
+      - text: "Reflection across the line y = x"
+        correct: false
+        rationale: "That produces the inverse function, not a sign change on the input."
+      - text: "Reflection across the y-axis"
+        correct: true
+        rationale: >
+          Negating the INPUT swaps each x with −x, so every point (a, b) moves
+          to (−a, b) -- a mirror image across the vertical axis.
+      - text: "A shift down by 1 unit"
+        correct: false
+        rationale: "No constant is being added or subtracted."
+      - text: "A vertical stretch by a factor of −1"
+        correct: false
+        rationale: "A vertical stretch acts on the output; this negation acts on the input."

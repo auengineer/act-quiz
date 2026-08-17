@@ -1,0 +1,525 @@
+# Mathematics -- Preparing for Higher Math: Algebra.
+
+questions:
+  - id: math-015
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, linear-equations]
+    difficulty: 1
+    stem: |
+      If 5x − 8 = 3x + 14, what is the value of x?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "3"
+        correct: false
+        rationale: "This results from 2x = 6, which comes from subtracting 8 rather than adding it."
+      - text: "11"
+        correct: true
+        rationale: >
+          Subtract 3x from both sides: 2x − 8 = 14. Add 8: 2x = 22. So x = 11.
+      - text: "22"
+        correct: false
+        rationale: "This is 2x, not x -- the final division was skipped."
+      - text: "−3"
+        correct: false
+        rationale: "This comes from moving 5x to the right instead of 3x to the left, with a sign slip."
+      - text: "7"
+        correct: false
+        rationale: "This solves 5x − 8 = 3x, ignoring the +14."
+
+  - id: math-016
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, linear-equations]
+    difficulty: 2
+    stem: |
+      If 3(2x − 5) = 4(x + 1) − 3, what is the value of x?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "4"
+        correct: false
+        rationale: "Substituting gives 3(3) = 9 on the left and 4(5) − 3 = 17 on the right."
+      - text: "6"
+        correct: false
+        rationale: "Substituting gives 21 on the left and 25 on the right."
+      - text: "8"
+        correct: true
+        rationale: >
+          Expanding: 6x − 15 = 4x + 4 − 3, so 6x − 15 = 4x + 1. Then 2x = 16
+          and x = 8. Check: 3(11) = 33 and 4(9) − 3 = 33.
+      - text: "11"
+        correct: false
+        rationale: "This is 2x − 5 evaluated at the solution, not x."
+      - text: "−8"
+        correct: false
+        rationale: "A sign error when collecting the constants."
+
+  - id: math-017
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, linear-equations]
+    difficulty: 3
+    stem: |
+      The equation ax + 7 = 4x + b has infinitely many solutions.
+
+      What is the value of a + b?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "3"
+        correct: false
+        rationale: "This is b − a, not a + b."
+      - text: "7"
+        correct: false
+        rationale: "This is b alone."
+      - text: "4"
+        correct: false
+        rationale: "This is a alone."
+      - text: "11"
+        correct: true
+        rationale: >
+          Infinitely many solutions means the two sides are the same
+          expression, so a = 4 and b = 7. Their sum is 11.
+      - text: "28"
+        correct: false
+        rationale: "This multiplies a and b instead of adding them."
+
+  - id: math-018
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, systems-of-equations]
+    difficulty: 1
+    stem: |
+      Solve the system:
+
+        2x + y = 11
+        x − y = 1
+
+      What is the value of x?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "3"
+        correct: false
+        rationale: "This is the value of y, not x."
+      - text: "4"
+        correct: true
+        rationale: >
+          Adding the equations eliminates y: 3x = 12, so x = 4 (and then
+          y = 3). Check: 2(4) + 3 = 11 and 4 − 3 = 1.
+      - text: "5"
+        correct: false
+        rationale: "Substituting x = 5 gives y = 1 from the first equation but y = 4 from the second."
+      - text: "6"
+        correct: false
+        rationale: "This comes from adding the equations as 2x = 12."
+      - text: "12"
+        correct: false
+        rationale: "This is 3x, before dividing."
+
+  - id: math-019
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, systems-of-equations]
+    difficulty: 2
+    stem: |
+      Solve the system:
+
+        3x + 2y = 4
+        5x − 2y = 12
+
+      What is the value of y?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "−3"
+        correct: false
+        rationale: "Substituting y = −3 into the first equation gives 3x = 10, which does not satisfy the second."
+      - text: "−1"
+        correct: true
+        rationale: >
+          The +2y and −2y cancel when the equations are added: 8x = 16, so
+          x = 2. Substituting into the first equation: 6 + 2y = 4, so y = −1.
+          Check in the second: 10 − 2(−1) = 12.
+      - text: "1"
+        correct: false
+        rationale: "A sign error at the last step -- 6 + 2y = 4 requires y to be negative."
+      - text: "2"
+        correct: false
+        rationale: "This is the value of x, not y."
+      - text: "4"
+        correct: false
+        rationale: "This is the right-hand side of the first equation, not a solution value."
+
+  - id: math-020
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, systems-of-equations]
+    difficulty: 3
+    stem: |
+      For what value of k does the system below have NO solution?
+
+        4x − 6y = 10
+        2x + ky = 7
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "−6"
+        correct: false
+        rationale: "This makes the slopes different, so the lines intersect exactly once."
+      - text: "6"
+        correct: false
+        rationale: "Also gives different slopes and a unique solution."
+      - text: "3"
+        correct: false
+        rationale: "With k = 3 the second line has slope −2/3, which does not match 2/3, so the lines cross once."
+      - text: "−3"
+        correct: true
+        rationale: >
+          No solution means parallel but distinct lines -- equal slopes. The
+          first line has slope 4/6 = 2/3. The second has slope −2/k, and
+          −2/k = 2/3 gives k = −3. The intercepts then differ, so the lines
+          never meet.
+      - text: "0"
+        correct: false
+        rationale: "k = 0 makes the second equation vertical-free (2x = 7), which still crosses the first line."
+
+  - id: math-021
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, quadratics]
+    difficulty: 1
+    stem: |
+      What are the solutions of x² − 7x + 12 = 0 ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "x = −3 and x = −4"
+        correct: false
+        rationale: "These factors give x² + 7x + 12, with the wrong sign on the middle term."
+      - text: "x = 3 and x = 4"
+        correct: true
+        rationale: >
+          Factoring: (x − 3)(x − 4) = 0, since −3 and −4 multiply to +12 and
+          add to −7.
+      - text: "x = 2 and x = 6"
+        correct: false
+        rationale: "These multiply to 12 but add to 8, not 7."
+      - text: "x = 1 and x = 12"
+        correct: false
+        rationale: "These multiply to 12 but add to 13."
+      - text: "x = −3 and x = 4"
+        correct: false
+        rationale: "These multiply to −12, not +12."
+
+  - id: math-022
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, quadratics]
+    difficulty: 2
+    stem: |
+      What is the sum of the solutions of 2x² − 10x + 3 = 0 ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "1.5"
+        correct: false
+        rationale: "This is the PRODUCT of the roots, c/a = 3/2."
+      - text: "3"
+        correct: false
+        rationale: "This is c, not the sum of the roots."
+      - text: "5"
+        correct: true
+        rationale: >
+          For ax² + bx + c = 0 the roots sum to −b/a. Here that is
+          −(−10)/2 = 5, with no need to solve the equation.
+      - text: "10"
+        correct: false
+        rationale: "This is −b without dividing by a."
+      - text: "−5"
+        correct: false
+        rationale: "A sign error: the formula is −b/a, and b is already negative."
+
+  - id: math-023
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, quadratics]
+    difficulty: 3
+    stem: |
+      For what values of c does x² + 6x + c = 0 have exactly one real
+      solution?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "c = 3"
+        correct: false
+        rationale: "The discriminant is 36 − 12 = 24 > 0, giving two solutions."
+      - text: "c = 6"
+        correct: false
+        rationale: "The discriminant is 36 − 24 = 12 > 0, still two solutions."
+      - text: "c = 12"
+        correct: false
+        rationale: "The discriminant is 36 − 48 = −12 < 0, giving no real solutions."
+      - text: "c = 36"
+        correct: false
+        rationale: "This confuses c with b², which is a different quantity."
+      - text: "c = 9"
+        correct: true
+        rationale: >
+          Exactly one real solution means the discriminant b² − 4ac is zero:
+          36 − 4c = 0, so c = 9. The equation becomes (x + 3)² = 0.
+
+  - id: math-024
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, inequalities]
+    difficulty: 1
+    stem: |
+      Solve for x: −3x + 5 > 17
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "x > −4"
+        correct: false
+        rationale: "The inequality sign must flip when dividing by a negative number."
+      - text: "x < −4"
+        correct: true
+        rationale: >
+          Subtract 5: −3x > 12. Dividing by −3 flips the inequality: x < −4.
+      - text: "x > 4"
+        correct: false
+        rationale: "This drops the negative sign on the coefficient entirely."
+      - text: "x < 4"
+        correct: false
+        rationale: "The direction is right but the sign of the boundary is wrong."
+      - text: "x < −12"
+        correct: false
+        rationale: "This skips the division by 3."
+
+  - id: math-025
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, inequalities]
+    difficulty: 2
+    stem: |
+      Which values of x satisfy 4 ≤ 2x + 6 < 14 ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "−1 ≤ x < 4"
+        correct: true
+        rationale: >
+          Subtract 6 from all three parts: −2 ≤ 2x < 8. Divide by 2:
+          −1 ≤ x < 4. The inclusive and strict ends carry through unchanged.
+      - text: "−1 < x ≤ 4"
+        correct: false
+        rationale: "The inclusive and strict endpoints have been swapped."
+      - text: "1 ≤ x < 7"
+        correct: false
+        rationale: "This divides by 2 without first subtracting 6."
+      - text: "−2 ≤ x < 8"
+        correct: false
+        rationale: "This subtracts 6 but never divides by 2."
+      - text: "5 ≤ x < 10"
+        correct: false
+        rationale: "This adds 6 instead of subtracting it."
+
+  - id: math-026
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, inequalities]
+    difficulty: 3
+    stem: |
+      What is the solution set of x² − x − 6 > 0 ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "−2 < x < 3"
+        correct: false
+        rationale: "This is where the expression is NEGATIVE, between the roots."
+      - text: "x < −2 or x > 3"
+        correct: true
+        rationale: >
+          Factoring gives (x − 3)(x + 2) > 0. An upward parabola is positive
+          outside its roots, so the solution is x < −2 or x > 3.
+      - text: "x < −3 or x > 2"
+        correct: false
+        rationale: "The roots have been swapped in sign."
+      - text: "x > 3"
+        correct: false
+        rationale: "This captures only half the solution set."
+      - text: "all real numbers"
+        correct: false
+        rationale: "The expression is negative between −2 and 3, so not every x works."
+
+  - id: math-027
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, polynomials-and-rational-expressions]
+    difficulty: 1
+    stem: |
+      What is (2x + 3)(x − 5) expanded?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "2x² − 7x − 15"
+        correct: true
+        rationale: >
+          2x·x = 2x², 2x·(−5) = −10x, 3·x = 3x, 3·(−5) = −15. Combining the
+          middle terms: −10x + 3x = −7x.
+      - text: "2x² + 7x − 15"
+        correct: false
+        rationale: "A sign error combining −10x and +3x."
+      - text: "2x² − 13x − 15"
+        correct: false
+        rationale: "This subtracts the middle terms instead of adding them."
+      - text: "2x² − 15"
+        correct: false
+        rationale: "This multiplies only the first and last terms."
+      - text: "2x² − 7x + 15"
+        correct: false
+        rationale: "The constant term is 3 × (−5) = −15, not +15."
+
+  - id: math-028
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, polynomials-and-rational-expressions]
+    difficulty: 2
+    stem: |
+      Simplify: (x² − 9)/(x² + 5x + 6), for x ≠ −2 and x ≠ −3
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "(x − 3)/(x + 2)"
+        correct: true
+        rationale: >
+          The numerator factors as (x − 3)(x + 3) and the denominator as
+          (x + 2)(x + 3). The shared (x + 3) cancels.
+      - text: "(x + 3)/(x + 2)"
+        correct: false
+        rationale: "This cancels the wrong factor from the numerator."
+      - text: "(x − 3)/(x + 3)"
+        correct: false
+        rationale: "This cancels a factor that appears only once."
+      - text: "−9/(5x + 6)"
+        correct: false
+        rationale: "Terms cannot be cancelled individually -- only whole factors can."
+      - text: "(x − 3)(x + 2)"
+        correct: false
+        rationale: "This multiplies the remaining factors rather than leaving the quotient."
+
+  - id: math-029
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, polynomials-and-rational-expressions]
+    difficulty: 3
+    stem: |
+      If (x − 2) is a factor of x³ + kx² − 4x − 8, what is k?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "−4"
+        correct: false
+        rationale: "Substituting x = 2 gives 8 − 16 − 8 − 8 = −24, not 0."
+      - text: "−2"
+        correct: false
+        rationale: "Substituting gives 8 − 8 − 8 − 8 = −16, not 0."
+      - text: "2"
+        correct: true
+        rationale: >
+          By the Factor Theorem, (x − 2) is a factor exactly when substituting
+          x = 2 gives 0. That means 8 + 4k − 8 − 8 = 0, so 4k = 8 and k = 2.
+      - text: "4"
+        correct: false
+        rationale: "Substituting gives 8 + 16 − 8 − 8 = 8, not 0."
+      - text: "0"
+        correct: false
+        rationale: "Substituting gives 8 + 0 − 8 − 8 = −8, not 0."
+
+  - id: math-030
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, radical-and-absolute-value-equations]
+    difficulty: 2
+    stem: |
+      Solve for x: √(3x + 4) = 5
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "3"
+        correct: false
+        rationale: "√(13) is not 5."
+      - text: "7"
+        correct: true
+        rationale: >
+          Squaring both sides gives 3x + 4 = 25, so 3x = 21 and x = 7. Check:
+          √25 = 5.
+      - text: "9"
+        correct: false
+        rationale: "√31 is not 5."
+      - text: "21"
+        correct: false
+        rationale: "This is 3x, before dividing by 3."
+      - text: "1/3"
+        correct: false
+        rationale: "This solves 3x + 4 = 5 without squaring."
+
+  - id: math-031
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, radical-and-absolute-value-equations]
+    difficulty: 3
+    stem: |
+      How many real solutions does |x − 3| = 2x + 1 have?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "0"
+        correct: false
+        rationale: "At least one case does produce a valid solution."
+      - text: "1"
+        correct: true
+        rationale: >
+          Case 1: x − 3 = 2x + 1 gives x = −4, but then 2x + 1 = −7 < 0, and an
+          absolute value cannot be negative -- extraneous. Case 2:
+          −(x − 3) = 2x + 1 gives 3 − x = 2x + 1, so x = 2/3, and 2x + 1 = 7/3
+          which is positive. Only one solution survives.
+      - text: "2"
+        correct: false
+        rationale: "This counts the extraneous root from the first case."
+      - text: "3"
+        correct: false
+        rationale: "An absolute value equation of this form yields at most two candidates."
+      - text: "infinitely many"
+        correct: false
+        rationale: "The two sides are not the same expression."
+
+  - id: math-032
+    type: multiple_choice
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, radical-and-absolute-value-equations]
+    difficulty: 2
+    stem: |
+      Solve for x: |2x + 1| = 9
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "x = 4 only"
+        correct: false
+        rationale: "This ignores the negative case."
+      - text: "x = −5 only"
+        correct: false
+        rationale: "This ignores the positive case."
+      - text: "x = 4 or x = −5"
+        correct: true
+        rationale: >
+          2x + 1 = 9 gives x = 4; 2x + 1 = −9 gives 2x = −10 and x = −5. Both
+          check out.
+      - text: "x = 4 or x = 5"
+        correct: false
+        rationale: "The negative case gives −5, not +5."
+      - text: "x = 9 or x = −9"
+        correct: false
+        rationale: "These are the values of the expression inside, not of x."

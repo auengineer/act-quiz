@@ -1,0 +1,371 @@
+# Mathematics -- drill formats.
+#
+# Not ACT item types (see english/drills.yaml for the full rationale). These
+# are here because certain math skills -- recognizing which formula a problem
+# calls for, ordering the steps of a procedure, sorting expressions by
+# property -- are better drilled directly than inferred from twenty separate
+# five-choice questions.
+
+questions:
+  - id: math-129
+    type: multiple_response
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, quadratics]
+    difficulty: 2
+    stem: |
+      Which TWO of the following quadratics have exactly one real solution?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "x² − 10x + 25 = 0"
+        correct: true
+        rationale: "Discriminant 100 − 100 = 0; the equation is (x − 5)² = 0."
+      - text: "x² + 4x + 4 = 0"
+        correct: true
+        rationale: "Discriminant 16 − 16 = 0; the equation is (x + 2)² = 0."
+      - text: "x² − 5x + 6 = 0"
+        correct: false
+        rationale: "Discriminant 25 − 24 = 1 > 0, so there are two distinct roots (2 and 3)."
+      - text: "x² + x + 3 = 0"
+        correct: false
+        rationale: "Discriminant 1 − 12 = −11 < 0, so there are no real roots."
+      - text: "x² − 9 = 0"
+        correct: false
+        rationale: "Discriminant 0 − (4)(1)(−9) = 36 > 0; the roots are 3 and −3."
+
+  - id: math-130
+    type: multiple_response
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, percentages]
+    difficulty: 3
+    stem: |
+      A $200 item is discounted.
+
+      Which THREE sequences of changes leave the price BELOW $200?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "Down 10%, then down 10%"
+        correct: true
+        rationale: "200 × 0.9 × 0.9 = $162."
+      - text: "Up 10%, then down 10%"
+        correct: true
+        rationale: "200 × 1.1 × 0.9 = $198 -- equal percentage moves never cancel."
+      - text: "Down 10%, then up 10%"
+        correct: true
+        rationale: "200 × 0.9 × 1.1 = $198; order does not matter."
+      - text: "Up 20%, then down 10%"
+        correct: false
+        rationale: "200 × 1.2 × 0.9 = $216, above the original."
+      - text: "Down 20%, then up 30%"
+        correct: false
+        rationale: "200 × 0.8 × 1.3 = $208, above the original."
+      - text: "Up 50%, then down 30%"
+        correct: false
+        rationale: "200 × 1.5 × 0.7 = $210, above the original."
+
+  - id: math-131
+    type: multiple_response
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [functions, linear-functions-and-slope]
+    difficulty: 2
+    stem: |
+      Which THREE lines are perpendicular to y = 2x + 1 ?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "y = −0.5x + 4"
+        correct: true
+        rationale: "Slope −1/2 is the negative reciprocal of 2."
+      - text: "x + 2y = 8"
+        correct: true
+        rationale: "Rearranged, y = −x/2 + 4, so the slope is −1/2."
+      - text: "2y = −x − 6"
+        correct: true
+        rationale: "Rearranged, y = −x/2 − 3, so the slope is −1/2."
+      - text: "y = 2x − 7"
+        correct: false
+        rationale: "Same slope as the given line, so it is parallel, not perpendicular."
+      - text: "y = −2x + 3"
+        correct: false
+        rationale: "Slope −2 is the negative, not the negative RECIPROCAL, of 2."
+      - text: "y = 0.5x"
+        correct: false
+        rationale: "Slope 1/2 is the reciprocal without the sign change."
+
+  - id: math-132
+    type: multiple_response
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [statistics-and-probability, measures-of-center-and-spread]
+    difficulty: 3
+    stem: |
+      A data set is 2, 4, 4, 5, 40.
+
+      Which TWO statements are true?
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    options:
+      - text: "The mean is greater than the median."
+        correct: true
+        rationale: "The mean is 55/5 = 11 and the median is 4, so the outlier pulls the mean well above it."
+      - text: "The mode is 4."
+        correct: true
+        rationale: "4 appears twice; every other value appears once."
+      - text: "The median is 11."
+        correct: false
+        rationale: "11 is the MEAN. The middle value of the sorted set is 4."
+      - text: "The range is 36."
+        correct: false
+        rationale: "The range is 40 − 2 = 38."
+      - text: "Removing 40 would leave the mean unchanged."
+        correct: false
+        rationale: >
+          Removing the outlier drops the mean from 11 to (2+4+4+5)/4 = 3.75 --
+          which is the whole reason a single extreme value is worth noticing.
+
+  - id: math-133
+    type: drag_drop
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [functions, graph-interpretation]
+    difficulty: 2
+    stem: |
+      Sort each equation by the shape of its graph.
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    categories:
+      - id: line
+        label: "Line"
+      - id: parabola
+        label: "Parabola"
+      - id: circle
+        label: "Circle"
+    items:
+      - text: "y = 3x − 7"
+        category: line
+        rationale: "Degree 1 in both variables with no products or squares -- a line."
+      - text: "y = x² − 4x + 1"
+        category: parabola
+        rationale: "A squared x with a linear y gives a parabola."
+      - text: "x² + y² = 16"
+        category: circle
+        rationale: "Both variables squared with equal positive coefficients and no xy term -- a circle of radius 4."
+      - text: "2x + 5y = 10"
+        category: line
+        rationale: "Standard form of a line."
+      - text: "y = −2(x + 3)² + 5"
+        category: parabola
+        rationale: "Vertex form of a downward-opening parabola."
+      - text: "(x − 2)² + (y + 1)² = 9"
+        category: circle
+        rationale: "Center-radius form of a circle."
+
+  - id: math-134
+    type: drag_drop
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, rates-and-unit-conversion]
+    difficulty: 2
+    stem: |
+      Sort each quantity by whether the conversion to the target unit requires
+      MULTIPLYING or DIVIDING by the conversion factor.
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    categories:
+      - id: multiply
+        label: "Multiply"
+      - id: divide
+        label: "Divide"
+    items:
+      - text: "Feet to inches (factor 12)"
+        category: multiply
+        rationale: "Inches are smaller, so the number gets larger."
+      - text: "Inches to feet (factor 12)"
+        category: divide
+        rationale: "Feet are larger, so the number gets smaller."
+      - text: "Kilometers to meters (factor 1,000)"
+        category: multiply
+        rationale: "Meters are smaller, so the count goes up."
+      - text: "Grams to kilograms (factor 1,000)"
+        category: divide
+        rationale: "Kilograms are larger, so the count goes down."
+      - text: "Hours to minutes (factor 60)"
+        category: multiply
+        rationale: "Minutes are smaller units, so there are more of them."
+
+  - id: math-135
+    type: drag_drop
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [number-and-quantity, integers-and-factors]
+    difficulty: 1
+    stem: |
+      Sort each number by whether it is prime or composite.
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    categories:
+      - id: prime
+        label: "Prime"
+      - id: composite
+        label: "Composite"
+    items:
+      - text: "17"
+        category: prime
+        rationale: "Divisible only by 1 and 17."
+      - text: "51"
+        category: composite
+        rationale: "51 = 3 × 17. A common trap -- it looks prime but is not."
+      - text: "29"
+        category: prime
+        rationale: "No factor up to √29 ≈ 5.4 divides it."
+      - text: "91"
+        category: composite
+        rationale: "91 = 7 × 13, another number that reads as prime at a glance."
+      - text: "2"
+        category: prime
+        rationale: "The only even prime."
+      - text: "87"
+        category: composite
+        rationale: >
+          87 = 3 × 29. Its digits sum to 15, which is divisible by 3 -- the
+          fastest way to spot this one.
+
+  - id: math-136
+    type: drag_drop
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [geometry, triangles]
+    difficulty: 2
+    stem: |
+      Sort each set of three side lengths by whether it can form a triangle.
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    categories:
+      - id: valid
+        label: "Forms a triangle"
+      - id: invalid
+        label: "Cannot form a triangle"
+    items:
+      - text: "3, 4, 5"
+        category: valid
+        rationale: "3 + 4 > 5, and the other two sums hold easily."
+      - text: "2, 3, 6"
+        category: invalid
+        rationale: "2 + 3 = 5 < 6, so the two shorter sides cannot reach across the longest."
+      - text: "7, 10, 15"
+        category: valid
+        rationale: "7 + 10 = 17 > 15."
+      - text: "5, 5, 11"
+        category: invalid
+        rationale: "5 + 5 = 10 < 11."
+      - text: "8, 8, 8"
+        category: valid
+        rationale: "An equilateral triangle always satisfies the inequality."
+      - text: "1, 2, 3"
+        category: invalid
+        rationale: "1 + 2 = 3 exactly, which is degenerate -- the three points fall on a line."
+
+  - id: math-137
+    type: options_table
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, quadratics]
+    difficulty: 3
+    stem: |
+      For each equation, decide how many REAL solutions it has.
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    columns:
+      - id: none
+        label: "0 real solutions"
+      - id: one
+        label: "1 real solution"
+      - id: two
+        label: "2 real solutions"
+    rows:
+      - text: "x² + 2x + 5 = 0"
+        answer: none
+        rationale: "Discriminant 4 − 20 = −16 < 0."
+      - text: "x² − 6x + 9 = 0"
+        answer: one
+        rationale: "Discriminant 36 − 36 = 0; the root x = 3 is repeated."
+      - text: "x² − 3x − 10 = 0"
+        answer: two
+        rationale: "Discriminant 9 + 40 = 49 > 0; the roots are 5 and −2."
+      - text: "2x² + 8 = 0"
+        answer: none
+        rationale: "x² = −4 has no real solution."
+      - text: "4x² − 12x + 9 = 0"
+        answer: one
+        rationale: "Discriminant 144 − 144 = 0; this is (2x − 3)²."
+
+  - id: math-138
+    type: options_table
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, ratios-and-proportions]
+    difficulty: 2
+    stem: |
+      For each situation, decide whether the two quantities vary DIRECTLY or
+      INVERSELY.
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    columns:
+      - id: direct
+        label: "Direct variation"
+      - id: inverse
+        label: "Inverse variation"
+    rows:
+      - text: "Hours worked and total pay, at a fixed hourly rate"
+        answer: direct
+        rationale: "Doubling the hours doubles the pay; their ratio is constant."
+      - text: "Number of workers and days needed to finish a fixed job"
+        answer: inverse
+        rationale: "Doubling the crew halves the time; their product is constant."
+      - text: "Speed and time to cover a fixed distance"
+        answer: inverse
+        rationale: "distance = speed × time, so with distance fixed the product is constant."
+      - text: "Side length of a square and its perimeter"
+        answer: direct
+        rationale: "Perimeter is 4 times the side; the ratio never changes."
+      - text: "Number of people sharing a fixed prize and each person's share"
+        answer: inverse
+        rationale: "The total is fixed, so the product of headcount and share is constant."
+
+  - id: math-139
+    type: build_list
+    domain: math
+    job_task: preparing-for-higher-math
+    knowledge: [algebra, linear-equations]
+    difficulty: 1
+    stem: |
+      Put these steps in the order that solves 3(x − 4) = 2x + 5.
+    reference: "ACT test description — Mathematics, Preparing for Higher Math"
+    rationale: >
+      Distribute before you can collect anything, collect the variable terms
+      before the constants (either order works arithmetically, but doing the
+      variables first keeps the coefficient positive here), then isolate. The
+      final check is not optional busywork on a timed test -- it is the only
+      step that catches a sign slip made three lines earlier.
+    steps:
+      - text: "Distribute the 3: 3x − 12 = 2x + 5"
+      - text: "Subtract 2x from both sides: x − 12 = 5"
+      - text: "Add 12 to both sides: x = 17"
+      - text: "Check: 3(17 − 4) = 39 and 2(17) + 5 = 39"
+
+  - id: math-140
+    type: build_list
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, multi-step-word-problems]
+    difficulty: 2
+    stem: |
+      Order these steps for solving a mixture problem such as "how much 20%
+      solution must be added to 30 L of 50% solution to get 30%?"
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    rationale: >
+      Mixture problems go wrong when the solver tracks VOLUME instead of the
+      dissolved substance. Naming the unknown first, then writing an equation
+      in the substance rather than the liquid, is what makes the algebra
+      trivial. Verifying against the target concentration catches the common
+      error of putting the final volume on only one side of the equation.
+    steps:
+      - text: "Name the unknown: let x be the liters of 20% solution added."
+      - text: "Express the acid in each part: 0.20x from one, 0.50(30) from the other."
+      - text: "Express the acid in the mixture: 0.30(x + 30)."
+      - text: "Set the acid before equal to the acid after and solve for x."
+      - text: "Check the result against the target concentration."

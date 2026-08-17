@@ -1,0 +1,351 @@
+# Reading -- drill formats.
+#
+# Not ACT item types (see english/drills.yaml). Reading is the section where
+# these earn their keep most clearly: sorting eight statements into "stated"
+# versus "inferred" versus "not supported" teaches the single distinction that
+# most Reading questions turn on, and does it in one screen instead of eight.
+
+questions:
+  - id: read-101
+    type: multiple_response
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, explicit-detail, passage-genres, social-science-passage]
+    difficulty: 2
+    stem: |
+      "The library extended its hours in September. Circulation rose 14
+      percent that autumn, and the study rooms were fully booked most
+      evenings. The branch manager attributes both to the new schedule."
+
+      Which TWO statements are directly SUPPORTED by the passage?
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    options:
+      - text: "Circulation rose after the hours were extended."
+        correct: true
+        rationale: "Stated directly, including the figure."
+      - text: "The branch manager credits the schedule change for the increase."
+        correct: true
+        rationale: "The final sentence attributes this view to the manager explicitly."
+      - text: "The extended hours caused the rise in circulation."
+        correct: false
+        rationale: >
+          The passage reports the manager's ATTRIBUTION, which is a claim about
+          what someone believes, not an established cause.
+      - text: "The library had been considering the change for years."
+        correct: false
+        rationale: "Nothing about the decision's history appears."
+      - text: "Study room bookings were higher than the previous autumn."
+        correct: false
+        rationale: >
+          The passage says the rooms were fully booked, but gives no prior-year
+          comparison for them.
+
+  - id: read-102
+    type: multiple_response
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, point-of-view-and-tone, passage-genres, humanities-passage]
+    difficulty: 3
+    stem: |
+      "The exhibition is comprehensive, well lit, and thoroughly labeled. It
+      is also, from first room to last, entirely without a point of view --
+      as though someone had been asked to make a case and had instead made an
+      inventory."
+
+      Which THREE words describe the author's tone?
+    reference: "ACT test description — Reading, Craft and Structure"
+    options:
+      - text: "measured"
+        correct: true
+        rationale: >
+          The criticism is delivered calmly, and the first sentence concedes
+          real virtues before the objection arrives.
+      - text: "critical"
+        correct: true
+        rationale: >
+          "Entirely without a point of view" is a substantive complaint, not a
+          neutral observation.
+      - text: "wry"
+        correct: true
+        rationale: >
+          The inventory-versus-case comparison is dryly amusing at the
+          exhibition's expense.
+      - text: "enthusiastic"
+        correct: false
+        rationale: >
+          The concessions are perfunctory; nothing in the passage is
+          enthusiastic.
+      - text: "bewildered"
+        correct: false
+        rationale: >
+          The author understands the exhibition perfectly well and objects to
+          what he understands.
+      - text: "indifferent"
+        correct: false
+        rationale: >
+          An indifferent writer would not bother with the closing comparison.
+
+  - id: read-103
+    type: drag_drop
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, explicit-detail, inference-and-reasoning, drawing-inferences, passage-genres, natural-science-passage]
+    difficulty: 2
+    stem: |
+      "The colony was founded in 1911 and abandoned in 1934. Supply ships
+      called twice a year until 1928, then once. The last resident to leave
+      was the schoolteacher, who stayed eight months after everyone else."
+
+      Sort each statement by how the passage supports it.
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    categories:
+      - id: stated
+        label: "Stated in the passage"
+      - id: inferred
+        label: "Reasonably inferred"
+      - id: unsupported
+        label: "Not supported"
+    items:
+      - text: "The colony existed for 23 years."
+        category: stated
+        rationale: "1911 to 1934 is given directly; the subtraction is arithmetic, not inference."
+      - text: "Supply visits became less frequent after 1928."
+        category: stated
+        rationale: "The passage says twice a year until 1928, then once."
+      - text: "Conditions in the colony grew harder in its final years."
+        category: inferred
+        rationale: >
+          Halved supply visits plus eventual abandonment support this, but the
+          passage never states it.
+      - text: "The schoolteacher was the last person to leave."
+        category: stated
+        rationale: "Said outright in the final sentence."
+      - text: "The colony was abandoned because of the reduced supply schedule."
+        category: unsupported
+        rationale: >
+          The two facts sit near each other but the passage asserts no causal
+          link, and six years separate them.
+      - text: "The schoolteacher was the colony's only educator."
+        category: unsupported
+        rationale: "Nothing about the number of teachers appears in the passage."
+
+  - id: read-104
+    type: drag_drop
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, authors-purpose, passage-genres, social-science-passage]
+    difficulty: 2
+    stem: |
+      Sort each sentence by the function it most likely performs in an
+      argumentative passage.
+    reference: "ACT test description — Reading, Craft and Structure"
+    categories:
+      - id: claim
+        label: "States the claim"
+      - id: evidence
+        label: "Supplies evidence"
+      - id: concession
+        label: "Concedes a point"
+    items:
+      - text: "The policy has not achieved what its supporters promised."
+        category: claim
+        rationale: "An assertion the rest of the passage would need to support."
+      - text: "Enrollment fell in seven of the nine districts that adopted it."
+        category: evidence
+        rationale: "A specific measured result offered in support."
+      - text: "Its defenders are right that the first two years were disrupted by the strike."
+        category: concession
+        rationale: "Grants a point to the other side before continuing."
+      - text: "Even the districts that stayed with it report no measurable gain."
+        category: evidence
+        rationale: "Another factual finding brought in support of the claim."
+      - text: "Nobody disputes that the program was well intentioned."
+        category: concession
+        rationale: "Yields a favorable point about motive while leaving the claim intact."
+
+  - id: read-105
+    type: drag_drop
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, vocabulary-in-context, passage-genres, literary-narrative]
+    difficulty: 3
+    stem: |
+      The word "check" appears in four sentences. Sort each by the sense in
+      which it is used.
+    reference: "ACT test description — Reading, Craft and Structure"
+    categories:
+      - id: restrain
+        label: "To restrain or halt"
+      - id: verify
+        label: "To verify"
+      - id: mark
+        label: "A mark or token"
+    items:
+      - text: "She checked her temper before answering."
+        category: restrain
+        rationale: "Holding something back -- the sense of arresting an impulse."
+      - text: "He checked the figures twice before signing."
+        category: verify
+        rationale: "Confirming accuracy."
+      - text: "A check in the margin marked each verified entry."
+        category: mark
+        rationale: "A physical mark on the page."
+      - text: "The seawall checked the worst of the surge."
+        category: restrain
+        rationale: "Stopping or blunting a force."
+      - text: "The porter handed her a check for the trunk."
+        category: mark
+        rationale: "A token exchanged for stored property."
+
+  - id: read-106
+    type: options_table
+    domain: reading
+    job_task: integration-of-knowledge-and-ideas
+    knowledge: [argument-and-evidence, evaluating-reasoning, passage-genres, social-science-passage]
+    difficulty: 3
+    stem: |
+      A passage argues that a town's new streetlights reduced nighttime
+      collisions.
+
+      For each finding, decide whether it strengthens or weakens that
+      argument.
+    reference: "ACT test description — Reading, Integration of Knowledge and Ideas"
+    columns:
+      - id: strengthens
+        label: "Strengthens"
+      - id: weakens
+        label: "Weakens"
+    rows:
+      - text: "Neighboring towns without new lighting saw no change over the same period."
+        answer: strengthens
+        rationale: "A comparison group rules out a region-wide trend as the explanation."
+      - text: "The town also lowered its speed limit the same month."
+        answer: weakens
+        rationale: "A second change at the same time offers a rival cause for the improvement."
+      - text: "Collisions fell only on the streets that received new lights."
+        answer: strengthens
+        rationale: "The effect tracks the treatment street by street, which is hard to explain otherwise."
+      - text: "Daytime collisions fell by the same proportion."
+        answer: weakens
+        rationale: >
+          Lighting cannot affect daylight hours, so a matching daytime drop
+          points to some other cause acting on both.
+      - text: "The decline persisted for four years after installation."
+        answer: strengthens
+        rationale: "Durability argues against a short-term fluctuation being mistaken for an effect."
+
+  - id: read-107
+    type: options_table
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, main-idea-and-summary, passage-genres, humanities-passage]
+    difficulty: 2
+    stem: |
+      "The novel was a commercial failure, went out of print within four
+      years, and was rediscovered in the 1960s by a generation of writers who
+      treated it as a founding document. It has not been out of print since."
+
+      For each statement, decide whether it is a MAIN idea of the passage or a
+      SUPPORTING detail.
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    columns:
+      - id: main
+        label: "Main idea"
+      - id: detail
+        label: "Supporting detail"
+    rows:
+      - text: "The novel's reputation was reversed long after its publication."
+        answer: main
+        rationale: "This is the arc the whole passage traces, from failure to permanent print."
+      - text: "It went out of print within four years."
+        answer: detail
+        rationale: "One specific fact establishing how completely it failed at first."
+      - text: "Writers in the 1960s rediscovered it."
+        answer: detail
+        rationale: "The mechanism of the reversal, subordinate to the reversal itself."
+      - text: "It has remained in print ever since."
+        answer: detail
+        rationale: "Evidence that the reversal held, rather than the point being made."
+
+  - id: read-108
+    type: options_table
+    domain: reading
+    job_task: craft-and-structure
+    knowledge: [craft-and-language, figurative-language, passage-genres, literary-narrative]
+    difficulty: 2
+    stem: |
+      For each phrase, decide whether it is used literally or figuratively.
+    reference: "ACT test description — Reading, Craft and Structure"
+    columns:
+      - id: literal
+        label: "Literal"
+      - id: figurative
+        label: "Figurative"
+    rows:
+      - text: "The river froze solid by the second week of January."
+        answer: literal
+        rationale: "A direct statement of a physical event."
+      - text: "The room froze when he said her name."
+        answer: figurative
+        rationale: "Nobody's temperature changed; the word describes a social stillness."
+      - text: "She carried the ladder up two flights of stairs."
+        answer: literal
+        rationale: "A physical action described plainly."
+      - text: "She carried the whole department for a decade."
+        answer: figurative
+        rationale: "The burden is responsibility, not weight."
+      - text: "The bridge groaned under the truck's weight."
+        answer: figurative
+        rationale: >
+          The bridge made a sound, but "groaned" attributes a human expression
+          of strain to a structure.
+
+  - id: read-109
+    type: build_list
+    domain: reading
+    job_task: key-ideas-and-details
+    knowledge: [comprehension, sequence-of-events, passage-genres, natural-science-passage]
+    difficulty: 2
+    stem: |
+      "The seed lies dormant until fire clears the canopy. Heat cracks its
+      coat; the first rain after the burn soaks the exposed embryo; the
+      seedling establishes in the open ground before competitors return."
+
+      Put the stages in order.
+    reference: "ACT test description — Reading, Key Ideas and Details"
+    rationale: >
+      Each stage is a precondition for the next, which is what makes the
+      sequence recoverable from the passage even though it runs across a
+      semicolon rather than a numbered list. Fire is required before heat can
+      crack the coat, the crack is required before water can reach the embryo,
+      and the open ground exists only in the window after the burn.
+    steps:
+      - text: "Fire clears the canopy."
+      - text: "Heat cracks the seed coat."
+      - text: "The first rain after the burn soaks the embryo."
+      - text: "The seedling establishes in open ground."
+
+  - id: read-110
+    type: build_list
+    domain: reading
+    job_task: integration-of-knowledge-and-ideas
+    knowledge: [argument-and-evidence, claims-and-support, passage-genres, social-science-passage]
+    difficulty: 3
+    stem: |
+      Order these steps for answering a Reading question that asks which
+      choice is best supported by the passage.
+    reference: "ACT test description — Reading, Integration of Knowledge and Ideas"
+    rationale: >
+      The order matters more than any single step. Reading the question first
+      tells you what to look for; returning to the passage BEFORE looking at
+      the choices is what stops a plausible-sounding wrong answer from
+      colonizing your memory of what the text said. Eliminating on
+      unsupported content rather than on what "sounds wrong" is the discipline
+      that makes the last step -- checking the survivor against the text --
+      a verification rather than a guess.
+    steps:
+      - text: "Read the question and identify exactly what it asks for."
+      - text: "Return to the relevant lines of the passage before reading any choice."
+      - text: "Eliminate choices that add content the passage does not contain."
+      - text: "Eliminate choices that overstate what the passage says."
+      - text: "Confirm the surviving choice against a specific phrase in the text."

@@ -1,0 +1,1276 @@
+# Mathematics -- Integrating Essential Skills.
+#
+# The largest single reporting category in ACT Math, and the one most often
+# underestimated: rates, percentages, proportions, and area applied inside
+# multi-step problems. The content is middle-school arithmetic; the difficulty
+# is entirely in the number of steps and in noticing which quantity the
+# question actually asks for.
+
+questions:
+  - id: math-075
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, rates-and-unit-conversion]
+    difficulty: 1
+    stem: |
+      A car travels 210 miles in 3.5 hours.
+
+      What is its average speed, in miles per hour?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "50"
+        correct: false
+        rationale: "50 mph over 3.5 hours covers only 175 miles."
+      - text: "55"
+        correct: false
+        rationale: "55 mph over 3.5 hours covers 192.5 miles."
+      - text: "60"
+        correct: true
+        rationale: >
+          Average speed is distance ÷ time: 210 ÷ 3.5 = 60 mph.
+      - text: "65"
+        correct: false
+        rationale: "65 mph over 3.5 hours covers 227.5 miles."
+      - text: "70"
+        correct: false
+        rationale: "This divides 210 by 3 rather than 3.5."
+
+  - id: math-076
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, rates-and-unit-conversion]
+    difficulty: 1
+    stem: |
+      A printer produces 18 pages per minute.
+
+      How many pages does it produce in 40 minutes?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "580"
+        correct: false
+        rationale: "This is short of 18 × 40."
+      - text: "640"
+        correct: false
+        rationale: "This corresponds to 16 pages per minute."
+      - text: "700"
+        correct: false
+        rationale: "This corresponds to 17.5 pages per minute."
+      - text: "720"
+        correct: true
+        rationale: >
+          Rate × time = 18 × 40 = 720 pages.
+      - text: "760"
+        correct: false
+        rationale: "This corresponds to 19 pages per minute."
+
+  - id: math-077
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, rates-and-unit-conversion]
+    difficulty: 2
+    stem: |
+      A train covers 300 km at 75 km/h, then 200 km at 100 km/h.
+
+      What is the total travel time, in hours?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "4"
+        correct: false
+        rationale: "This is the first leg alone."
+      - text: "5"
+        correct: false
+        rationale: "This uses 100 km/h for both legs."
+      - text: "5.5"
+        correct: false
+        rationale: "This averages the two speeds before dividing, which is not valid when the distances differ."
+      - text: "6"
+        correct: true
+        rationale: >
+          Each leg must be timed separately: 300/75 = 4 hours and
+          200/100 = 2 hours, for 6 hours total.
+      - text: "6.5"
+        correct: false
+        rationale: "This uses 400 km for the second leg."
+
+  - id: math-078
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, rates-and-unit-conversion]
+    difficulty: 2
+    stem: |
+      Five gallons of paint cover 1,750 square feet.
+
+      At the same rate, how many gallons are needed to cover 4,200 square
+      feet?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "10"
+        correct: false
+        rationale: "10 gallons cover 3,500 square feet."
+      - text: "11"
+        correct: false
+        rationale: "11 gallons cover 3,850 square feet."
+      - text: "12"
+        correct: true
+        rationale: >
+          One gallon covers 1,750 ÷ 5 = 350 square feet, and
+          4,200 ÷ 350 = 12 gallons.
+      - text: "14"
+        correct: false
+        rationale: "14 gallons cover 4,900 square feet."
+      - text: "15"
+        correct: false
+        rationale: "This triples the original five gallons without checking the area."
+
+  - id: math-079
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, rates-and-unit-conversion]
+    difficulty: 2
+    stem: |
+      Convert 15 meters per second to kilometers per hour.
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "4.17"
+        correct: false
+        rationale: "This converts in the wrong direction, dividing by 3.6 instead of multiplying."
+      - text: "25"
+        correct: false
+        rationale: "This multiplies by 5/3 rather than 3.6."
+      - text: "45"
+        correct: false
+        rationale: "This multiplies by 3, forgetting the extra factor of 1.2."
+      - text: "54"
+        correct: true
+        rationale: >
+          15 m/s × 3,600 s/h = 54,000 m/h, and 54,000 m = 54 km. (Equivalently,
+          multiply m/s by 3.6.)
+      - text: "90"
+        correct: false
+        rationale: "This multiplies by 6."
+
+  - id: math-080
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, rates-and-unit-conversion]
+    difficulty: 3
+    stem: |
+      A cyclist rides 20 km out at 20 km/h and returns along the same route at
+      30 km/h.
+
+      What is her average speed for the whole trip, in km/h?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "22"
+        correct: false
+        rationale: "Too low; the slower leg does not dominate this much."
+      - text: "24"
+        correct: true
+        rationale: >
+          Average speed is TOTAL distance over TOTAL time, not the average of
+          the two speeds. Time out = 1 h, time back = 20/30 = 2/3 h, so
+          40 km ÷ (5/3) h = 24 km/h.
+      - text: "25"
+        correct: false
+        rationale: >
+          This averages the two speeds. That shortcut only works when equal
+          TIME is spent at each speed, and here equal distance is.
+      - text: "26"
+        correct: false
+        rationale: "Higher than either weighted result."
+      - text: "50"
+        correct: false
+        rationale: "This adds the speeds rather than combining them."
+
+  - id: math-081
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, rates-and-unit-conversion]
+    difficulty: 1
+    stem: |
+      A faucet fills a 60-liter tub in 4 minutes.
+
+      What is its flow rate, in liters per minute?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "4"
+        correct: false
+        rationale: "This is the time, not the rate."
+      - text: "12"
+        correct: false
+        rationale: "This divides 60 by 5."
+      - text: "15"
+        correct: true
+        rationale: >
+          60 liters ÷ 4 minutes = 15 liters per minute.
+      - text: "20"
+        correct: false
+        rationale: "This divides 60 by 3."
+      - text: "240"
+        correct: false
+        rationale: "This multiplies rather than divides."
+
+  - id: math-082
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, rates-and-unit-conversion]
+    difficulty: 3
+    stem: |
+      Machine A produces 120 widgets per hour and machine B produces 80 per
+      hour.
+
+      Running together, how many widgets do they produce in 4.5 hours?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "540"
+        correct: false
+        rationale: "This is machine A alone."
+      - text: "720"
+        correct: false
+        rationale: "This uses a combined rate of 160 per hour."
+      - text: "800"
+        correct: false
+        rationale: "This rounds the combined rate down."
+      - text: "880"
+        correct: false
+        rationale: "This uses 4.4 hours."
+      - text: "900"
+        correct: true
+        rationale: >
+          Rates add when machines run simultaneously: 120 + 80 = 200 per hour,
+          and 200 × 4.5 = 900.
+
+  - id: math-083
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, rates-and-unit-conversion]
+    difficulty: 2
+    stem: |
+      A recipe for 4 servings uses 300 grams of flour.
+
+      At the same ratio, how much flour is needed for 10 servings?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "400 g"
+        correct: false
+        rationale: "This adds 100 g rather than scaling proportionally."
+      - text: "500 g"
+        correct: false
+        rationale: "This corresponds to about 6.7 servings."
+      - text: "600 g"
+        correct: false
+        rationale: "This doubles the recipe, which serves 8, not 10."
+      - text: "700 g"
+        correct: false
+        rationale: "This is short by one serving's worth."
+      - text: "750 g"
+        correct: true
+        rationale: >
+          One serving takes 300 ÷ 4 = 75 g, so 10 servings take 750 g.
+
+  - id: math-084
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, percentages]
+    difficulty: 1
+    stem: |
+      What is 15% of 240?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "16"
+        correct: false
+        rationale: "This divides 240 by 15 instead of taking 15% of it."
+      - text: "24"
+        correct: false
+        rationale: "This is 10% of 240."
+      - text: "30"
+        correct: false
+        rationale: "This is 12.5% of 240."
+      - text: "36"
+        correct: true
+        rationale: >
+          10% of 240 is 24 and 5% is 12, so 15% is 24 + 12 = 36.
+      - text: "40"
+        correct: false
+        rationale: "This is about 16.7% of 240."
+
+  - id: math-085
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, percentages]
+    difficulty: 1
+    stem: |
+      45 is what percent of 180?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "20%"
+        correct: false
+        rationale: "20% of 180 is 36."
+      - text: "22.5%"
+        correct: false
+        rationale: "This treats the base as 200."
+      - text: "25%"
+        correct: true
+        rationale: >
+          45/180 = 1/4 = 25%.
+      - text: "30%"
+        correct: false
+        rationale: "30% of 180 is 54."
+      - text: "40%"
+        correct: false
+        rationale: "40% of 180 is 72."
+
+  - id: math-086
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, percentages]
+    difficulty: 2
+    stem: |
+      A jacket is marked down 20% and now sells for $80.
+
+      What was the original price?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "$96"
+        correct: false
+        rationale: "This adds 20% to $80, but the discount was 20% of the ORIGINAL, not of the sale price."
+      - text: "$100"
+        correct: true
+        rationale: >
+          The sale price is 80% of the original: 0.80p = 80, so p = $100.
+          Check: 20% of $100 is $20, and $100 − $20 = $80.
+      - text: "$104"
+        correct: false
+        rationale: "This applies a 30% markup partially."
+      - text: "$120"
+        correct: false
+        rationale: "This adds 50% to the sale price."
+      - text: "$160"
+        correct: false
+        rationale: "This doubles the sale price, which would correspond to a 50% discount."
+
+  - id: math-087
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, percentages]
+    difficulty: 2
+    stem: |
+      A price increases by 20% and then decreases by 20%.
+
+      What is the net effect on the original price?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "A 4% decrease"
+        correct: true
+        rationale: >
+          Multiplying by 1.20 and then by 0.80 gives 0.96 -- a 4% decrease. The
+          second percentage is taken from the LARGER intermediate price, so the
+          two changes do not cancel.
+      - text: "No change"
+        correct: false
+        rationale: >
+          This is the intuitive answer and the wrong one: equal percentage
+          changes in opposite directions never cancel, because they are
+          percentages of different bases.
+      - text: "A 4% increase"
+        correct: false
+        rationale: "The order does not matter; the result is below the original either way."
+      - text: "A 0.4% decrease"
+        correct: false
+        rationale: "A factor-of-ten slip: 0.96 is 4% below 1, not 0.4%."
+      - text: "A 40% decrease"
+        correct: false
+        rationale: "This adds the two percentages rather than compounding them."
+
+  - id: math-088
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, percentages]
+    difficulty: 2
+    stem: |
+      30% of the students in a school are seniors, and there are 48 seniors.
+
+      How many students are in the school?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "120"
+        correct: false
+        rationale: "30% of 120 is 36, not 48."
+      - text: "144"
+        correct: false
+        rationale: "30% of 144 is 43.2."
+      - text: "160"
+        correct: true
+        rationale: >
+          0.30t = 48, so t = 48 ÷ 0.30 = 160. Check: 30% of 160 is 48.
+      - text: "180"
+        correct: false
+        rationale: "30% of 180 is 54."
+      - text: "240"
+        correct: false
+        rationale: "This treats 48 as 20% of the total."
+
+  - id: math-089
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, percentages]
+    difficulty: 3
+    stem: |
+      $1,200 is invested at 4% simple annual interest.
+
+      After how many years will the interest earned total $288?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "2"
+        correct: false
+        rationale: "Two years yields $96."
+      - text: "3"
+        correct: false
+        rationale: "Three years yields $144."
+      - text: "4"
+        correct: false
+        rationale: "Four years yields $192."
+      - text: "5"
+        correct: false
+        rationale: "Five years yields $240."
+      - text: "6"
+        correct: true
+        rationale: >
+          Simple interest is P·r·t: 1,200 × 0.04 = $48 per year, and
+          288 ÷ 48 = 6 years.
+
+  - id: math-090
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, percentages]
+    difficulty: 2
+    stem: |
+      A shirt's price rose from $24 to $30.
+
+      What was the percent increase?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "6%"
+        correct: false
+        rationale: "This reports the dollar change as a percentage."
+      - text: "20%"
+        correct: false
+        rationale: >
+          This divides the $6 change by the NEW price. Percent change always
+          uses the ORIGINAL as the base.
+      - text: "24%"
+        correct: false
+        rationale: "This uses the original price as the percentage itself."
+      - text: "25%"
+        correct: true
+        rationale: >
+          The change is $6, and 6/24 = 0.25 = 25%.
+      - text: "30%"
+        correct: false
+        rationale: "This uses the new price as the percentage."
+
+  - id: math-091
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, percentages]
+    difficulty: 3
+    stem: |
+      A 50-liter solution is 40% acid.
+
+      How many liters of pure water must be added to make the solution 25%
+      acid?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "10"
+        correct: false
+        rationale: "20/60 is about 33%, still above the target."
+      - text: "15"
+        correct: false
+        rationale: "20/65 is about 31%."
+      - text: "20"
+        correct: false
+        rationale: "20/70 is about 29%."
+      - text: "25"
+        correct: false
+        rationale: "20/75 is about 27%."
+      - text: "30"
+        correct: true
+        rationale: >
+          The acid never changes: 40% of 50 is 20 liters. Adding x liters of
+          water gives 20/(50 + x) = 0.25, so 50 + x = 80 and x = 30.
+
+  - id: math-092
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, percentages]
+    difficulty: 1
+    stem: |
+      A test has 60 questions and a student answers 51 of them correctly.
+
+      What percent of the questions did the student MISS?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "9%"
+        correct: false
+        rationale: "9 is the NUMBER missed, not the percentage."
+      - text: "10%"
+        correct: false
+        rationale: "10% of 60 is 6 questions."
+      - text: "12%"
+        correct: false
+        rationale: "12% of 60 is 7.2 questions."
+      - text: "15%"
+        correct: true
+        rationale: >
+          The student missed 60 − 51 = 9 questions, and 9/60 = 0.15 = 15%.
+      - text: "85%"
+        correct: false
+        rationale: "This is the percentage answered CORRECTLY."
+
+  - id: math-093
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, ratios-and-proportions]
+    difficulty: 1
+    stem: |
+      The ratio of cats to dogs at a shelter is 3:5. There are 40 dogs.
+
+      How many cats are there?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "15"
+        correct: false
+        rationale: "This uses a ratio of 3:8."
+      - text: "20"
+        correct: false
+        rationale: "This halves the number of dogs rather than applying the ratio."
+      - text: "24"
+        correct: true
+        rationale: >
+          3/5 = c/40, so 5c = 120 and c = 24.
+      - text: "25"
+        correct: false
+        rationale: "This uses a ratio of 5:8."
+      - text: "30"
+        correct: false
+        rationale: "This uses a ratio of 3:4."
+
+  - id: math-094
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, ratios-and-proportions]
+    difficulty: 1
+    stem: |
+      Three notebooks cost $7.50.
+
+      At the same price, what do eight notebooks cost?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "$12.50"
+        correct: false
+        rationale: "This is the cost of five notebooks."
+      - text: "$15.00"
+        correct: false
+        rationale: "This is the cost of six notebooks."
+      - text: "$17.50"
+        correct: false
+        rationale: "This is the cost of seven notebooks."
+      - text: "$18.75"
+        correct: false
+        rationale: "This is the cost of seven and a half notebooks."
+      - text: "$20.00"
+        correct: true
+        rationale: >
+          One notebook costs 7.50 ÷ 3 = $2.50, so eight cost $20.00.
+
+  - id: math-095
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, ratios-and-proportions]
+    difficulty: 2
+    stem: |
+      On a map, 1 inch represents 25 miles. Two cities are 3.5 inches apart on
+      the map.
+
+      What is the actual distance between them, in miles?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "71.4"
+        correct: false
+        rationale: "This divides 25 by 3.5 instead of multiplying."
+      - text: "75"
+        correct: false
+        rationale: "This uses 3 inches."
+      - text: "82.5"
+        correct: false
+        rationale: "This uses a scale of about 23.6 miles per inch."
+      - text: "87.5"
+        correct: true
+        rationale: >
+          3.5 × 25 = 87.5 miles.
+      - text: "90"
+        correct: false
+        rationale: "This rounds up past the exact product."
+
+  - id: math-096
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, ratios-and-proportions]
+    difficulty: 2
+    stem: |
+      A recipe calls for flour and sugar in a 5:2 ratio.
+
+      If 15 cups of flour are used, how many cups of sugar are needed?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "4"
+        correct: false
+        rationale: "This uses a 5:2 ratio scaled by 2 rather than 3."
+      - text: "5"
+        correct: false
+        rationale: "This is one part of the flour side of the ratio."
+      - text: "6"
+        correct: true
+        rationale: >
+          15 cups of flour is 3 times the 5 in the ratio, so the sugar is
+          3 × 2 = 6 cups.
+      - text: "7.5"
+        correct: false
+        rationale: "This halves the flour, which is a 2:1 ratio, not 5:2."
+      - text: "8"
+        correct: false
+        rationale: "This scales by 4 on the sugar side only."
+
+  - id: math-097
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, ratios-and-proportions]
+    difficulty: 3
+    stem: |
+      Three partners split $6,000 in the ratio 3:4:5.
+
+      What is the largest share?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "$1,000"
+        correct: false
+        rationale: "This is one ratio unit ($500) doubled, not the largest share."
+      - text: "$1,500"
+        correct: false
+        rationale: "This is the SMALLEST share, 3 units of $500."
+      - text: "$2,000"
+        correct: false
+        rationale: "This is the middle share, 4 units of $500."
+      - text: "$2,250"
+        correct: false
+        rationale: "This uses a total of 12 units but divides the money unevenly."
+      - text: "$2,500"
+        correct: true
+        rationale: >
+          The ratio has 3 + 4 + 5 = 12 parts, so one part is $500. The largest
+          share is 5 parts, or $2,500.
+
+  - id: math-098
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, ratios-and-proportions]
+    difficulty: 2
+    stem: |
+      y varies directly with x, and y = 18 when x = 4.
+
+      What is y when x = 10?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "24"
+        correct: false
+        rationale: "This adds 6 rather than scaling."
+      - text: "30"
+        correct: false
+        rationale: "This uses a constant of 3."
+      - text: "40"
+        correct: false
+        rationale: "This uses a constant of 4."
+      - text: "45"
+        correct: true
+        rationale: >
+          Direct variation means y = kx. From 18 = 4k, k = 4.5, so
+          y = 4.5 × 10 = 45.
+      - text: "50"
+        correct: false
+        rationale: "This uses a constant of 5."
+
+  - id: math-099
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, ratios-and-proportions]
+    difficulty: 3
+    stem: |
+      y varies INVERSELY with x, and y = 12 when x = 3.
+
+      What is y when x = 9?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "4"
+        correct: true
+        rationale: >
+          Inverse variation means xy = k. Here k = 3 × 12 = 36, so when x = 9,
+          y = 36/9 = 4.
+      - text: "6"
+        correct: false
+        rationale: "This halves y while tripling x, which is not the inverse relationship."
+      - text: "9"
+        correct: false
+        rationale: "This is the new x value, not y."
+      - text: "27"
+        correct: false
+        rationale: "This applies DIRECT variation, tripling y along with x."
+      - text: "36"
+        correct: false
+        rationale: "This is the constant k, not a value of y."
+
+  - id: math-100
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, ratios-and-proportions]
+    difficulty: 2
+    stem: |
+      A crew of 12 people finishes a job in 15 days.
+
+      At the same rate per person, how long would 20 people take?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "9 days"
+        correct: true
+        rationale: >
+          The job takes 12 × 15 = 180 person-days. With 20 people that is
+          180 ÷ 20 = 9 days.
+      - text: "10 days"
+        correct: false
+        rationale: "This corresponds to 18 people."
+      - text: "12 days"
+        correct: false
+        rationale: "This corresponds to 15 people."
+      - text: "18 days"
+        correct: false
+        rationale: >
+          This applies DIRECT variation -- more workers taking longer, which
+          reverses the relationship.
+      - text: "25 days"
+        correct: false
+        rationale: "This scales in the wrong direction entirely."
+
+  - id: math-101
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, area-perimeter-volume-applications]
+    difficulty: 1
+    stem: |
+      A rectangular garden measures 12 meters by 9 meters.
+
+      What is its area, in square meters?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "21"
+        correct: false
+        rationale: "This adds the dimensions."
+      - text: "42"
+        correct: false
+        rationale: "This is the PERIMETER, 2(12 + 9)."
+      - text: "54"
+        correct: false
+        rationale: "This is half the area."
+      - text: "96"
+        correct: false
+        rationale: "This uses 12 × 8."
+      - text: "108"
+        correct: true
+        rationale: >
+          Area of a rectangle is length × width: 12 × 9 = 108 square meters.
+
+  - id: math-102
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, area-perimeter-volume-applications]
+    difficulty: 1
+    stem: |
+      A square has a perimeter of 36 centimeters.
+
+      What is its area, in square centimeters?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "9"
+        correct: false
+        rationale: "9 is the side length, not the area."
+      - text: "18"
+        correct: false
+        rationale: "This is half the perimeter."
+      - text: "36"
+        correct: false
+        rationale: "This is the perimeter restated as an area."
+      - text: "64"
+        correct: false
+        rationale: "This uses a side of 8."
+      - text: "81"
+        correct: true
+        rationale: >
+          Each side is 36 ÷ 4 = 9 cm, and the area is 9² = 81 square cm.
+
+  - id: math-103
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, area-perimeter-volume-applications]
+    difficulty: 2
+    stem: |
+      A room measures 15 feet by 12 feet. Carpet costs $8 per square YARD.
+
+      What is the cost to carpet the room?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "$120"
+        correct: false
+        rationale: "This uses 15 square yards."
+      - text: "$140"
+        correct: false
+        rationale: "This uses 17.5 square yards."
+      - text: "$160"
+        correct: true
+        rationale: >
+          The area is 180 square feet. One square yard is 9 square feet, so the
+          room is 180 ÷ 9 = 20 square yards, and 20 × $8 = $160.
+      - text: "$180"
+        correct: false
+        rationale: "This is the area in square feet, not the cost."
+      - text: "$1,440"
+        correct: false
+        rationale: >
+          This multiplies 180 square FEET by $8, skipping the conversion to
+          square yards.
+
+  - id: math-104
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, area-perimeter-volume-applications]
+    difficulty: 2
+    stem: |
+      A cylindrical tank has a radius of 3 feet and a height of 8 feet.
+
+      What is its volume, in cubic feet?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "24π"
+        correct: false
+        rationale: "This uses r rather than r², giving 3 × 8."
+      - text: "48π"
+        correct: false
+        rationale: "This uses a radius of 6, the diameter."
+      - text: "72π"
+        correct: true
+        rationale: >
+          V = πr²h = π(3²)(8) = 72π cubic feet.
+      - text: "96π"
+        correct: false
+        rationale: "This uses a height of about 10.7."
+      - text: "144π"
+        correct: false
+        rationale: "This doubles the correct volume."
+
+  - id: math-105
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, area-perimeter-volume-applications]
+    difficulty: 3
+    stem: |
+      A circular pool 20 feet in diameter is surrounded by a walkway 3 feet
+      wide.
+
+      What is the AREA of the walkway alone, in square feet?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "9π"
+        correct: false
+        rationale: "This is the area of a circle of radius 3, which is not the walkway."
+      - text: "39π"
+        correct: false
+        rationale: "This uses an outer radius of 13 and an inner radius of √130."
+      - text: "60π"
+        correct: false
+        rationale: "This uses 2πr × width, which approximates the ring but is not exact."
+      - text: "69π"
+        correct: true
+        rationale: >
+          The pool's radius is 10 and the outer edge of the walkway is at
+          radius 13. The walkway is the difference of the two circles:
+          π(13²) − π(10²) = π(169 − 100) = 69π.
+      - text: "169π"
+        correct: false
+        rationale: "This is the area of the whole outer circle, pool included."
+
+  - id: math-106
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, area-perimeter-volume-applications]
+    difficulty: 2
+    stem: |
+      A rectangular pool measures 25 meters by 10 meters and is bordered on
+      all sides by a walkway 2 meters wide.
+
+      What is the perimeter of the OUTER edge of the walkway, in meters?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "70"
+        correct: false
+        rationale: "This is the pool's own perimeter."
+      - text: "74"
+        correct: false
+        rationale: "This adds 2 to only one dimension."
+      - text: "78"
+        correct: false
+        rationale: "This adds 2 to each dimension rather than 4."
+      - text: "82"
+        correct: false
+        rationale: "This adds the walkway on three sides only."
+      - text: "86"
+        correct: true
+        rationale: >
+          The walkway adds 2 m to EACH end, so the outer rectangle is 29 by 14.
+          Its perimeter is 2(29 + 14) = 86 meters.
+
+  - id: math-107
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, area-perimeter-volume-applications]
+    difficulty: 3
+    stem: |
+      A sphere has a radius of 3.
+
+      What is its volume?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "9π"
+        correct: false
+        rationale: "This is the area of a circle of radius 3."
+      - text: "12π"
+        correct: false
+        rationale: "This is (4/3)π(3), using r rather than r³."
+      - text: "27π"
+        correct: false
+        rationale: "This is πr³, omitting the factor of 4/3."
+      - text: "36π"
+        correct: true
+        rationale: >
+          V = (4/3)πr³ = (4/3)π(27) = 36π.
+      - text: "108π"
+        correct: false
+        rationale: "This is 4πr³, using 4 instead of 4/3."
+
+  - id: math-108
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, area-perimeter-volume-applications]
+    difficulty: 1
+    stem: |
+      A rectangular box measures 2 feet by 3 feet by 4 feet.
+
+      What is its volume, in cubic feet?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "9"
+        correct: false
+        rationale: "This adds the three dimensions."
+      - text: "12"
+        correct: false
+        rationale: "This multiplies only two of the three dimensions."
+      - text: "18"
+        correct: false
+        rationale: "This uses 3 × 3 × 2."
+      - text: "20"
+        correct: false
+        rationale: "This uses 2 × 2 × 5."
+      - text: "24"
+        correct: true
+        rationale: >
+          Volume of a box is length × width × height: 2 × 3 × 4 = 24 cubic
+          feet.
+
+  - id: math-109
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, multi-step-word-problems]
+    difficulty: 2
+    stem: |
+      A theater sells adult tickets for $12 and child tickets for $7. It sold
+      80 tickets and collected $760.
+
+      How many CHILD tickets were sold?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "24"
+        correct: false
+        rationale: "24 child tickets would give 56 adult tickets and $840."
+      - text: "28"
+        correct: false
+        rationale: "28 child tickets would yield $820."
+      - text: "32"
+        correct: false
+        rationale: "32 child tickets would yield $800."
+      - text: "36"
+        correct: false
+        rationale: "36 child tickets would yield $780."
+      - text: "40"
+        correct: true
+        rationale: >
+          With a + c = 80, substitute a = 80 − c into 12a + 7c = 760:
+          960 − 12c + 7c = 760, so 5c = 200 and c = 40. Check:
+          40 adults × $12 + 40 children × $7 = $480 + $280 = $760.
+
+  - id: math-110
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, multi-step-word-problems]
+    difficulty: 2
+    stem: |
+      A phone plan charges $30 per month plus $0.10 for each minute over 500.
+      One month's bill was $47.
+
+      How many minutes were used?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "500"
+        correct: false
+        rationale: "500 minutes would produce a $30 bill with no overage."
+      - text: "620"
+        correct: false
+        rationale: "620 minutes gives 120 over, or $12 -- a $42 bill."
+      - text: "650"
+        correct: false
+        rationale: "650 minutes gives 150 over, or $15 -- a $45 bill."
+      - text: "670"
+        correct: true
+        rationale: >
+          The overage charge is $47 − $30 = $17, which buys 17 ÷ 0.10 = 170
+          minutes beyond the first 500. Total: 670 minutes.
+      - text: "700"
+        correct: false
+        rationale: "700 minutes gives 200 over, or $20 -- a $50 bill."
+
+  - id: math-111
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, multi-step-word-problems]
+    difficulty: 3
+    stem: |
+      Two trains 300 miles apart travel toward each other, one at 50 mph and
+      the other at 70 mph.
+
+      How long until they meet, in hours?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "2"
+        correct: false
+        rationale: "In 2 hours they close only 240 miles."
+      - text: "2.25"
+        correct: false
+        rationale: "This closes 270 miles."
+      - text: "2.5"
+        correct: true
+        rationale: >
+          Approaching each other, their closing speed is 50 + 70 = 120 mph.
+          Then 300 ÷ 120 = 2.5 hours.
+      - text: "3"
+        correct: false
+        rationale: "This uses a closing speed of 100 mph."
+      - text: "5"
+        correct: false
+        rationale: "This uses only the slower train's speed."
+
+  - id: math-112
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, multi-step-word-problems]
+    difficulty: 2
+    stem: |
+      A worker earns $18 per hour for the first 40 hours in a week and 1.5
+      times that rate for every hour beyond 40. One week she earned $828.
+
+      How many hours did she work in total?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "41"
+        correct: false
+        rationale: "41 hours pays $720 + $27 = $747."
+      - text: "42"
+        correct: false
+        rationale: "42 hours pays $720 + $54 = $774."
+      - text: "43"
+        correct: false
+        rationale: "43 hours pays $720 + $81 = $801."
+      - text: "44"
+        correct: true
+        rationale: >
+          The first 40 hours pay 40 × $18 = $720, leaving $108 of overtime.
+          Overtime pays $27 per hour, so 108 ÷ 27 = 4 overtime hours, for 44
+          total.
+      - text: "46"
+        correct: false
+        rationale: "46 hours pays $720 + $162 = $882."
+
+  - id: math-113
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, multi-step-word-problems]
+    difficulty: 3
+    stem: |
+      A tank is 3/8 full. After 45 gallons are added, it is 3/4 full.
+
+      What is the tank's total capacity, in gallons?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "60"
+        correct: false
+        rationale: "3/8 of 60 is 22.5, and adding 45 would overflow a 60-gallon tank."
+      - text: "90"
+        correct: false
+        rationale: "3/8 of 90 is 33.75; adding 45 gives 78.75, which is 7/8 full."
+      - text: "120"
+        correct: true
+        rationale: >
+          The 45 gallons account for 3/4 − 3/8 = 3/8 of the tank. So
+          (3/8)c = 45 and c = 120. Check: 45 to start, 90 after, and 90 is 3/4
+          of 120.
+      - text: "150"
+        correct: false
+        rationale: "3/8 of the difference would be 56.25 gallons, not 45."
+      - text: "180"
+        correct: false
+        rationale: "This treats 45 as 1/4 of the tank."
+
+  - id: math-114
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, multi-step-word-problems]
+    difficulty: 2
+    stem: |
+      The sum of three consecutive EVEN integers is 84.
+
+      What is the largest of the three?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "20"
+        correct: false
+        rationale: "20 + 22 + 24 = 66."
+      - text: "24"
+        correct: false
+        rationale: "20 + 22 + 24 = 66, so 24 is too small to be the largest."
+      - text: "28"
+        correct: false
+        rationale: "24 + 26 + 28 = 78."
+      - text: "30"
+        correct: true
+        rationale: >
+          Let the integers be n, n + 2, n + 4. Then 3n + 6 = 84, so n = 26 and
+          the three are 26, 28, 30.
+      - text: "42"
+        correct: false
+        rationale: "This halves 84, which is the middle of a different problem."
+
+  - id: math-115
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, multi-step-word-problems]
+    difficulty: 3
+    stem: |
+      A rectangle's length is 3 more than twice its width, and its perimeter
+      is 42.
+
+      What is its length?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "6"
+        correct: false
+        rationale: "6 is the WIDTH, not the length."
+      - text: "9"
+        correct: false
+        rationale: "A length of 9 would require a width of 3 and a perimeter of 24."
+      - text: "12"
+        correct: false
+        rationale: "A length of 12 would require a width of 4.5 and a perimeter of 33."
+      - text: "13.5"
+        correct: false
+        rationale: "This does not satisfy the length-width relationship at any integer width."
+      - text: "15"
+        correct: true
+        rationale: >
+          With l = 2w + 3, the perimeter gives 2(2w + 3) + 2w = 42, so
+          6w + 6 = 42 and w = 6. Then l = 2(6) + 3 = 15. Check:
+          2(15) + 2(6) = 42.
+
+  - id: math-116
+    type: multiple_choice
+    domain: math
+    job_task: integrating-essential-skills
+    knowledge: [essential-skills, multi-step-word-problems]
+    difficulty: 3
+    stem: |
+      How many liters of a 20% acid solution must be mixed with 30 liters of a
+      50% acid solution to produce a 30% solution?
+    reference: "ACT test description — Mathematics, Integrating Essential Skills"
+    options:
+      - text: "15"
+        correct: false
+        rationale: "15 liters gives 18 L of acid in 45 L of solution, or 40%."
+      - text: "20"
+        correct: false
+        rationale: "20 liters gives 19 L of acid in 50 L, or 38%."
+      - text: "30"
+        correct: false
+        rationale: "30 liters gives 21 L of acid in 60 L, or 35%."
+      - text: "45"
+        correct: false
+        rationale: "45 liters gives 24 L of acid in 75 L, or 32%."
+      - text: "60"
+        correct: true
+        rationale: >
+          Track the acid: 0.20x + 0.50(30) = 0.30(x + 30). That is
+          0.20x + 15 = 0.30x + 9, so 6 = 0.10x and x = 60. Check: 12 + 15 = 27
+          L of acid in 90 L, which is 30%.

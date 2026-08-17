@@ -1,0 +1,470 @@
+# English -- drill formats.
+#
+# NOT ACT item types. The real test is four-choice multiple choice and nothing
+# else, and src/sessions.js keeps everything in this file out of blueprint and
+# mock draws for exactly that reason. These exist because sorting twenty
+# clauses into "fragment / complete" teaches the boundary faster than twenty
+# separate four-choice questions do -- they are a study tool, not a simulation.
+
+questions:
+  - id: eng-136
+    type: multiple_response
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, run-ons-and-comma-splices]
+    difficulty: 2
+    stem: |
+      Which TWO of the following are comma splices?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "The tide was out, we walked to the sandbar."
+        correct: true
+        rationale: >
+          Two independent clauses joined by a comma alone -- the definition of
+          a comma splice.
+      - text: "The tide was out, so we walked to the sandbar."
+        correct: false
+        rationale: >
+          A comma plus the coordinating conjunction "so" is the correct way to
+          join two independent clauses.
+      - text: "Because the tide was out, we walked to the sandbar."
+        correct: false
+        rationale: >
+          The first clause is dependent, so no splice is possible.
+      - text: "The tide was out, the sandbar was exposed for an hour."
+        correct: true
+        rationale: >
+          Two complete clauses with only a comma between them.
+      - text: "With the tide out, the sandbar was exposed for an hour."
+        correct: false
+        rationale: >
+          The opening is a prepositional phrase, not a clause.
+      - text: "The tide was out; the sandbar was exposed for an hour."
+        correct: false
+        rationale: >
+          A semicolon is the correct mark here.
+
+  - id: eng-137
+    type: multiple_response
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, subject-verb-agreement]
+    difficulty: 3
+    stem: |
+      Which THREE of the following subjects take a SINGULAR verb?
+    reference: "ACT test description — English, Conventions of Standard English"
+    options:
+      - text: "Each of the applicants"
+        correct: true
+        rationale: >
+          "Each" is always singular; "of the applicants" is a prepositional
+          phrase that cannot change the subject's number.
+      - text: "The number of applicants"
+        correct: true
+        rationale: >
+          "The number of X" is singular -- it names one quantity.
+      - text: "A number of applicants"
+        correct: false
+        rationale: >
+          "A number of X" is plural; it means "several".
+      - text: "Physics, along with two lab courses,"
+        correct: true
+        rationale: >
+          "Physics" is singular despite the -s, and "along with" adds a
+          nonessential interrupter, not a second subject.
+      - text: "Both of the proposals"
+        correct: false
+        rationale: >
+          "Both" is inherently plural.
+      - text: "The committee members"
+        correct: false
+        rationale: >
+          A plural noun as the head of the subject.
+
+  - id: eng-138
+    type: multiple_response
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, concision-and-redundancy]
+    difficulty: 2
+    stem: |
+      Which TWO phrases are redundant as written?
+    reference: "ACT test description — English, Knowledge of Language"
+    options:
+      - text: "revert back to the original design"
+        correct: true
+        rationale: >
+          "Revert" already means to go back.
+      - text: "collaborate together on the report"
+        correct: true
+        rationale: >
+          "Collaborate" already means to work together.
+      - text: "return the samples to the lab"
+        correct: false
+        rationale: >
+          "Return" here has an explicit destination and adds no duplicate
+          word.
+      - text: "postpone the vote until spring"
+        correct: false
+        rationale: >
+          Nothing in the phrase repeats itself.
+      - text: "revise the second draft"
+        correct: false
+        rationale: >
+          "Revise" and "second draft" carry distinct information.
+
+  - id: eng-139
+    type: multiple_response
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, transitions]
+    difficulty: 2
+    stem: |
+      A sentence needs a transition signaling CONTRAST with what came before.
+
+      Which THREE choices would serve?
+    reference: "ACT test description — English, Production of Writing"
+    options:
+      - text: "However,"
+        correct: true
+        rationale: >
+          The standard contrastive conjunctive adverb.
+      - text: "Nonetheless,"
+        correct: true
+        rationale: >
+          Concessive contrast -- it grants the prior point and pushes against
+          it.
+      - text: "On the other hand,"
+        correct: true
+        rationale: >
+          Explicitly sets one consideration against another.
+      - text: "Consequently,"
+        correct: false
+        rationale: >
+          Signals a result, not a contrast.
+      - text: "Similarly,"
+        correct: false
+        rationale: >
+          Signals likeness, the opposite of contrast.
+      - text: "Furthermore,"
+        correct: false
+        rationale: >
+          Adds a point in the same direction.
+
+  - id: eng-140
+    type: drag_drop
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, fragments]
+    difficulty: 1
+    stem: |
+      Sort each word group by whether it is a complete sentence or a fragment.
+    reference: "ACT test description — English, Conventions of Standard English"
+    categories:
+      - id: complete
+        label: "Complete sentence"
+      - id: fragment
+        label: "Fragment"
+    items:
+      - text: "The ferry docked at noon."
+        category: complete
+        rationale: "Subject 'ferry', finite verb 'docked' -- a complete thought."
+      - text: "Although the ferry docked at noon."
+        category: fragment
+        rationale: "'Although' makes the clause dependent; it cannot stand alone."
+      - text: "The ferry docking at noon."
+        category: fragment
+        rationale: "'docking' is a participle, not a finite verb, so there is no predicate."
+      - text: "It docked at noon."
+        category: complete
+        rationale: "Pronoun subject plus finite verb is enough for a sentence."
+      - text: "Which docked at noon."
+        category: fragment
+        rationale: "A relative clause needs a main clause to attach to."
+      - text: "Docked at noon, the ferry unloaded quickly."
+        category: complete
+        rationale: "The participial phrase modifies 'ferry', which has the finite verb 'unloaded'."
+
+  - id: eng-141
+    type: drag_drop
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, semicolons-and-colons]
+    difficulty: 2
+    stem: |
+      Sort each sentence by which mark correctly fills the blank.
+    reference: "ACT test description — English, Conventions of Standard English"
+    categories:
+      - id: semicolon
+        label: "Semicolon"
+      - id: colon
+        label: "Colon"
+      - id: nothing
+        label: "No punctuation"
+    items:
+      - text: "The vote was close ___ it came down to three ballots."
+        category: semicolon
+        rationale: "Two independent clauses, closely related, with no conjunction."
+      - text: "She packed three things ___ a map, a compass, and a whistle."
+        category: colon
+        rationale: "A complete clause precedes, and a list follows -- the colon's job."
+      - text: "The kit contains ___ a map, a compass, and a whistle."
+        category: nothing
+        rationale: "'The kit contains' is incomplete, so the list is its direct object and takes no mark."
+      - text: "The rehearsal ran long ___ nobody minded."
+        category: semicolon
+        rationale: "Independent clauses on both sides, joined without a conjunction."
+      - text: "One thing explained the delay ___ the shipment had gone to the wrong port."
+        category: colon
+        rationale: "The second clause explains the first, which is a colon's other legitimate use."
+      - text: "The crew consisted of ___ two riggers and an electrician."
+        category: nothing
+        rationale: "'consisted of' ends on a preposition; its object follows directly."
+
+  - id: eng-142
+    type: drag_drop
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, commonly-confused-words]
+    difficulty: 2
+    stem: |
+      Sort each sentence by which word correctly fills the blank.
+    reference: "ACT test description — English, Conventions of Standard English"
+    categories:
+      - id: fewer
+        label: "fewer"
+      - id: less
+        label: "less"
+    items:
+      - text: "There were ___ applicants than last year."
+        category: fewer
+        rationale: "Applicants are countable."
+      - text: "The new route uses ___ fuel."
+        category: less
+        rationale: "Fuel is measured, not counted."
+      - text: "She made ___ errors on the second draft."
+        category: fewer
+        rationale: "Errors are individually countable."
+      - text: "The delay caused ___ disruption than expected."
+        category: less
+        rationale: "Disruption is an uncountable abstraction."
+      - text: "Fill the tank with ___ than ten gallons."
+        category: less
+        rationale: "A measured quantity takes 'less' even when a number appears."
+
+  - id: eng-143
+    type: drag_drop
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, tone-and-register]
+    difficulty: 2
+    stem: |
+      Sort each phrase by the register it belongs to.
+    reference: "ACT test description — English, Knowledge of Language"
+    categories:
+      - id: formal
+        label: "Formal / academic"
+      - id: informal
+        label: "Informal / conversational"
+    items:
+      - text: "demonstrated a marked improvement"
+        category: formal
+        rationale: "Precise, unhedged, and typical of written academic prose."
+      - text: "got way better"
+        category: informal
+        rationale: "'way' as an intensifier is conversational."
+      - text: "the findings warrant further investigation"
+        category: formal
+        rationale: "Standard hedging in the register of a research paper."
+      - text: "we should probably look into it more"
+        category: informal
+        rationale: "'probably' plus 'look into it' is the spoken equivalent."
+      - text: "a whole bunch of samples"
+        category: informal
+        rationale: "'a whole bunch' is colloquial quantification."
+
+  - id: eng-144
+    type: options_table
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [punctuation, commas]
+    difficulty: 3
+    stem: |
+      For each sentence, decide whether the clause in brackets is essential
+      (no commas) or nonessential (set off by commas).
+    reference: "ACT test description — English, Conventions of Standard English"
+    columns:
+      - id: essential
+        label: "Essential -- no commas"
+      - id: nonessential
+        label: "Nonessential -- use commas"
+    rows:
+      - text: "The violinist [who won the competition] will record next month."
+        answer: essential
+        rationale: "The clause identifies WHICH violinist; removing it leaves the sentence unable to say who."
+      - text: "Ana Petrov [who won the competition] will record next month."
+        answer: nonessential
+        rationale: "The name already identifies her, so the clause only adds information."
+      - text: "Every bridge [that was built before 1950] is being reinspected."
+        answer: essential
+        rationale: "It restricts the set of bridges being reinspected."
+      - text: "The Fremont Bridge [which was built in 1926] is being reinspected."
+        answer: nonessential
+        rationale: "The bridge is already named; the date is extra."
+      - text: "The only road [that reaches the summit] closes in November."
+        answer: essential
+        rationale: "'The only road' still needs the clause to say which road it is."
+
+  - id: eng-145
+    type: options_table
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [grammar-and-usage, pronoun-agreement-and-case]
+    difficulty: 2
+    stem: |
+      For each sentence, decide whether the bracketed pronoun should be the
+      subject form or the object form.
+    reference: "ACT test description — English, Conventions of Standard English"
+    columns:
+      - id: subject
+        label: "Subject form (I / she / who)"
+      - id: object
+        label: "Object form (me / her / whom)"
+    rows:
+      - text: "The grant was awarded to Dev and [___]."
+        answer: object
+        rationale: "Object of the preposition 'to' -- drop the other name and 'to me' is obvious."
+      - text: "Dev and [___] submitted the proposal together."
+        answer: subject
+        rationale: "The pronoun is part of the compound subject performing 'submitted'."
+      - text: "The reviewer [___] we consulted had no conflict of interest."
+        answer: object
+        rationale: "The pronoun is the object of 'consulted' inside the relative clause."
+      - text: "The reviewer [___] raised the objection has since recused herself."
+        answer: subject
+        rationale: "The pronoun is the subject of 'raised'."
+      - text: "No one was more surprised than [___]."
+        answer: object
+        rationale: "In American usage 'than' here functions as a preposition, taking the object form."
+
+  - id: eng-146
+    type: options_table
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, add-delete-revise]
+    difficulty: 3
+    stem: |
+      A paragraph argues that the town's recycling rate rose after the
+      switch to single-stream collection.
+
+      For each proposed sentence, decide whether it supports the argument or
+      is irrelevant to it.
+    reference: "ACT test description — English, Production of Writing"
+    columns:
+      - id: supports
+        label: "Supports the argument"
+      - id: irrelevant
+        label: "Irrelevant to the argument"
+    rows:
+      - text: "Tonnage diverted from landfill rose 31 percent in the two years after the switch."
+        answer: supports
+        rationale: "Directly measures the outcome the argument claims."
+      - text: "The new trucks were painted green."
+        answer: irrelevant
+        rationale: "A cosmetic detail with no bearing on the recycling rate."
+      - text: "Participation surveys showed household sorting rates climbing every quarter after the change."
+        answer: supports
+        rationale: "Independent evidence of the behavior change the argument depends on."
+      - text: "The collection contract was awarded in March."
+        answer: irrelevant
+        rationale: "Procurement timing says nothing about whether the rate rose."
+      - text: "Neighboring towns without single-stream collection saw no comparable increase."
+        answer: supports
+        rationale: "A comparison group is strong evidence that the switch, not some region-wide trend, caused the rise."
+
+  - id: eng-147
+    type: build_list
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, sentence-and-paragraph-order]
+    difficulty: 2
+    stem: |
+      Put these sentences in the order that makes the most logical paragraph.
+    reference: "ACT test description — English, Production of Writing"
+    rationale: >
+      The paragraph moves from the condition, to the discovery it made
+      possible, to the analysis of what was found, to the conclusion drawn.
+      Each sentence depends on the one before it: nothing can be excavated
+      until the drought exposes it, nothing can be dated until it is
+      excavated, and no conclusion can be drawn until the dating is done.
+    steps:
+      - text: "A three-year drought dropped the reservoir to its lowest level on record."
+      - text: "The foundations of the flooded village reappeared along the north shore."
+      - text: "Archaeologists dated the timbers to the early sixteenth century."
+      - text: "The find pushed the village's founding back nearly a hundred years."
+
+  - id: eng-148
+    type: build_list
+    domain: english
+    job_task: production-of-writing
+    knowledge: [rhetorical-skills, opening-and-closing]
+    difficulty: 3
+    stem: |
+      Put these sentences in the order that builds a coherent argumentative
+      paragraph.
+    reference: "ACT test description — English, Production of Writing"
+    rationale: >
+      Standard argumentative shape: claim, evidence, acknowledgment of a
+      limitation, and a response that leaves the claim standing. Putting the
+      concession before the evidence would undercut the argument before it had
+      been made, and ending on the concession rather than the response would
+      leave the reader with the objection as the final word.
+    steps:
+      - text: "The bus lanes have measurably shortened crosstown trips."
+      - text: "Average travel time fell from 41 minutes to 29 over the first year."
+      - text: "Skeptics point out that the year also saw a drop in total vehicle traffic."
+      - text: "But the improvement held on corridors where traffic volumes were unchanged."
+
+  - id: eng-149
+    type: build_list
+    domain: english
+    job_task: conventions-of-standard-english
+    knowledge: [sentence-structure, clause-relationships]
+    difficulty: 2
+    stem: |
+      Order these steps for deciding whether a comma belongs before "and" in
+      a sentence.
+    reference: "ACT test description — English, Conventions of Standard English"
+    rationale: >
+      The test is mechanical and must be run in this order: you cannot judge
+      whether the material after "and" stands alone until you have located the
+      "and", and the series question only arises once you have established that
+      it is not joining two independent clauses.
+    steps:
+      - text: "Find the 'and' and read everything that follows it."
+      - text: "Ask whether that material could stand alone as its own sentence."
+      - text: "If it could, use a comma before 'and' -- it joins two independent clauses."
+      - text: "If it could not, check whether 'and' is closing a series of three or more items."
+      - text: "If it is neither, use no comma at all."
+
+  - id: eng-150
+    type: build_list
+    domain: english
+    job_task: knowledge-of-language
+    knowledge: [style-and-word-choice, concision-and-redundancy]
+    difficulty: 1
+    stem: |
+      Order these revisions from the wordiest to the most concise.
+    reference: "ACT test description — English, Knowledge of Language"
+    rationale: >
+      Each step strips one layer of padding while preserving the meaning
+      exactly: the nominalization "made the decision" becomes the verb
+      "decided", the redundant "in order" disappears, and finally the
+      unnecessary infinitive frame goes with it. Seeing the same sentence
+      shrink in stages is the fastest way to recognize the pattern on a timed
+      test.
+    steps:
+      - text: "The committee made the decision that it would be best in order to postpone the vote."
+      - text: "The committee decided that it would be best in order to postpone the vote."
+      - text: "The committee decided in order to postpone the vote."
+      - text: "The committee decided to postpone the vote."
